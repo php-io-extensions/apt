@@ -1,3 +1,21 @@
+Package: php8.4-epoll
+Source: php-epoll
+Version: 0.12.1-1+ubuntu26.04
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 89
+Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.35)
+Homepage: https://github.com/php-io-extensions/epoll
+Priority: optional
+Section: php
+Filename: pool/main/p/php-epoll/php8.4-epoll_0.12.1-1+ubuntu26.04_arm64.deb
+Size: 8972
+SHA256: 2a772596ae85b4e052082b4cd156d97f48ac4f999d198c223b86294fec87af86
+SHA1: 9b2a79636df70d75bcd77918b73feaf374f56752
+MD5sum: 529e0a77d8ed5de9beaac48137307f6d
+Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.4
+ The epoll extension, compiled for PHP 8.4 and enabled on install.
+
 Package: php8.4-zts
 Version: 8.4.28-1+ubuntu26.04
 Architecture: arm64
@@ -187,6 +205,24 @@ SHA1: d86f177681d5a1b2f42c55485f87aa77fb02e3fb
 MD5sum: e0e8c9c2ce8577aa85fe53b424c18310
 Description: libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles, for PHP 8.5, thread safe (ZTS)
  The multicurl extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
+
+Package: php8.6-epoll
+Source: php-epoll
+Version: 0.12.1-1+ubuntu26.04
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 89
+Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.35)
+Homepage: https://github.com/php-io-extensions/epoll
+Priority: optional
+Section: php
+Filename: pool/main/p/php-epoll/php8.6-epoll_0.12.1-1+ubuntu26.04_arm64.deb
+Size: 8986
+SHA256: f419d00481028194acc525e5e037961cc0eaad3aa26ed79594408c54b5e373e2
+SHA1: 09c6da870be24f77758d766e687c846d736fbba2
+MD5sum: 0192e78ba048f4efb647871cdeb64b89
+Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.6
+ The epoll extension, compiled for PHP 8.6 and enabled on install.
 
 Package: php8.6-zts
 Version: 8.6.1-1+ubuntu26.04
