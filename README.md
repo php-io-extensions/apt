@@ -34,8 +34,10 @@ package versions):
 | Release | Codename | Where its PHP comes from |
 |---|---|---|
 | Debian 13 | `trixie` | 8.4 from Debian; 8.5 and 8.6 from packages.sury.org |
-| Ubuntu 24.04 | `noble` | 8.4, 8.5 and 8.6 from `ppa:ondrej/php` |
-| Ubuntu 26.04 | `resolute` | 8.5 from Ubuntu; no 8.4 or 8.6 |
+| Ubuntu 24.04 | `noble` | 8.4, 8.5 and 8.6 from packages.sury.org |
+| Ubuntu 26.04 | `resolute` | 8.5 from Ubuntu; 8.4 and 8.6 from packages.sury.org |
+
+packages.sury.org serves Debian and Ubuntu. `ppa:ondrej/php`, where Ubuntu's used to come from, is frozen.
 
 Every release has the thread-safe PHP and the `-zts` extension packages for every series. The NTS package
 of an extension (`php8.5-<ext>`) exists where the release has that PHP, from itself or from the archive
