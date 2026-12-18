@@ -1,0 +1,91 @@
+#!/usr/bin/make -f
+
+export DEB_BUILD_MAINT_OPTIONS = hardening=+all optimize=-lto
+DPKG_EXPORT_BUILDFLAGS = 1
+include /usr/share/dpkg/default.mk
+
+PHP_SERIES := @PHP_SERIES@
+PREFIX := /opt/php$(PHP_SERIES)-zts
+ETC    := /etc/php-zts/$(PHP_SERIES)
+MAIN   := $(CURDIR)/debian/php$(PHP_SERIES)-zts
+DEV    := $(CURDIR)/debian/php$(PHP_SERIES)-zts-dev
+API    := $(shell sed -n 's/^\#define ZEND_MODULE_API_NO //p' Zend/zend_modules.h)
+
+# The release ships a generated configure with its own libtool, which autoreconf would mix with Debian's
+%:
+	dh $@ --without autoreconf
+
+override_dh_auto_configure:
+	./configure \
+		--build=$(DEB_BUILD_GNU_TYPE) \
+		--host=$(DEB_HOST_GNU_TYPE) \
+		--prefix=$(PREFIX) \
+		--with-config-file-path=$(ETC) \
+		--with-config-file-scan-dir=$(ETC)/conf.d \
+		--enable-zts \
+		--disable-cgi \
+		--disable-phpdbg \
+		--without-pear \
+		--enable-bcmath \
+		--enable-calendar \
+		--enable-exif \
+		--enable-ftp \
+		--enable-gd --with-freetype --with-jpeg --with-webp \
+		--enable-intl \
+		--enable-mbstring \
+		--enable-opcache \
+		--enable-pcntl \
+		--enable-shmop \
+		--enable-soap \
+		--enable-sockets \
+		--enable-sysvmsg \
+		--enable-sysvsem \
+		--enable-sysvshm \
+		--with-bz2 \
+		--with-curl \
+		--with-ffi \
+		--with-gettext \
+		--with-gmp \
+		--with-mhash \
+		--with-mysqli=mysqlnd \
+		--with-openssl \
+		--with-password-argon2 \
+		--with-pdo-mysql=mysqlnd \
+		--with-pdo-pgsql \
+		--with-pgsql \
+		--with-readline \
+		--with-sodium \
+		--with-xsl \
+		--with-zip \
+		--with-zlib
+
+override_dh_auto_build:
+	$(MAKE) $(patsubst parallel=%,-j%,$(filter parallel=%,$(DEB_BUILD_OPTIONS)))
+
+# The image's test stage installs the packages and runs what was built.
+override_dh_auto_test:
+
+override_dh_auto_install:
+	$(MAKE) install INSTALL_ROOT=$(MAIN)
+	rm -rf $(MAIN)/.channels $(MAIN)/.registry $(MAIN)/.lock
+
+	# What only building an extension needs goes to the -dev package
+	install -d $(DEV)$(PREFIX)/bin $(DEV)$(PREFIX)/lib/php $(DEV)$(PREFIX)/php/man/man1 $(DEV)/usr/bin
+	mv $(MAIN)$(PREFIX)/bin/phpize $(MAIN)$(PREFIX)/bin/php-config $(DEV)$(PREFIX)/bin/
+	mv $(MAIN)$(PREFIX)/include $(DEV)$(PREFIX)/
+	mv $(MAIN)$(PREFIX)/lib/php/build $(DEV)$(PREFIX)/lib/php/
+	mv $(MAIN)$(PREFIX)/php/man/man1/phpize.1 $(MAIN)$(PREFIX)/php/man/man1/php-config.1 $(DEV)$(PREFIX)/php/man/man1/
+	ln -s $(PREFIX)/bin/phpize $(DEV)/usr/bin/phpize$(PHP_SERIES)-zts
+	ln -s $(PREFIX)/bin/php-config $(DEV)/usr/bin/php-config$(PHP_SERIES)-zts
+
+	install -d $(MAIN)/usr/bin $(MAIN)$(ETC)/conf.d
+	ln -s $(PREFIX)/bin/php $(MAIN)/usr/bin/php$(PHP_SERIES)-zts
+	install -m 644 php.ini-production $(MAIN)$(ETC)/php.ini
+
+	# OPcache is a shared module up to PHP 8.4 and built in from 8.5
+	if [ -n "$$(find $(MAIN)$(PREFIX) -name opcache.so)" ]; then \
+		echo 'zend_extension=opcache.so' > $(MAIN)$(ETC)/conf.d/10-opcache.ini; \
+	fi
+
+override_dh_gencontrol:
+	dh_gencontrol -- "-Vphp:Api=phpapi-$(API)-zts"

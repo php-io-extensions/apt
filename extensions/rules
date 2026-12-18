@@ -1,0 +1,50 @@
+#!/usr/bin/make -f
+
+export DEB_BUILD_MAINT_OPTIONS = hardening=+all
+DPKG_EXPORT_BUILDFLAGS = 1
+include /usr/share/dpkg/default.mk
+
+# EXTENSION, NAME, PRIORITY, OPTIONS and PHPS, written by debian.php
+include debian/extension.mk
+
+NTS := $(filter-out %-zts,$(PHPS))
+ZTS := $(filter %-zts,$(PHPS))
+
+# The module API number of a PHP, which is the same for all its patch releases
+api = $(shell sed -n 's/^\#define ZEND_MODULE_API_NO //p' $$(php-config$(1) --include-dir)/Zend/zend_modules.h)
+
+%:
+	dh $@ --with php --without autoreconf
+
+override_dh_auto_configure: $(addprefix configure-,$(PHPS))
+override_dh_auto_build: $(addprefix build-,$(PHPS))
+override_dh_auto_install: $(addprefix install-,$(PHPS))
+override_dh_auto_clean:
+
+# The Dockerfile's test stage runs the extension's suite against the installed packages.
+override_dh_auto_test:
+
+$(addprefix configure-,$(PHPS)): configure-%:
+	mkdir -p debian/build/$*
+	find . -mindepth 1 -maxdepth 1 ! -name debian -exec cp -a -t debian/build/$* {} +
+	cd debian/build/$* && phpize$* && ./configure --with-php-config=/usr/bin/php-config$* $(OPTIONS)
+
+$(addprefix build-,$(PHPS)): build-%:
+	$(MAKE) -C debian/build/$*
+
+$(addprefix install-,$(PHPS)): install-%:
+	install -d debian/php$*-$(NAME)$(shell php-config$* --extension-dir)
+	install -m 644 debian/build/$*/modules/$(EXTENSION).so debian/php$*-$(NAME)$(shell php-config$* --extension-dir)/
+
+# dh_php puts the .ini where Debian's PHP reads it and enables it. The ZTS PHP reads one folder.
+override_dh_php: $(addprefix register-,$(PHPS))
+
+$(addprefix register-,$(NTS)): register-%:
+	dh_php -p php$*-$(NAME) --php-version=$*
+
+$(addprefix register-,$(ZTS)): register-%:
+	install -D -m 644 debian/$(EXTENSION).ini \
+		debian/php$*-$(NAME)/etc/php-zts/$(patsubst %-zts,%,$*)/conf.d/$(PRIORITY)-$(EXTENSION).ini
+	echo "php:Depends=phpapi-$(call api,$*)-zts" >> debian/php$*-$(NAME).substvars
+
+.PHONY: $(foreach step,configure build install register,$(addprefix $(step)-,$(PHPS)))

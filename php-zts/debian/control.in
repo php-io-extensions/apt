@@ -1,0 +1,55 @@
+Source: php@PHP_SERIES@-zts
+Section: php
+Priority: optional
+Maintainer: Project Saturn Studios, LLC <info@projectsaturnstudios.com>
+Build-Depends: debhelper-compat (= 13),
+ libargon2-dev,
+ libbz2-dev,
+ libcurl4-openssl-dev,
+ libffi-dev,
+ libfreetype-dev,
+ libgmp-dev,
+ libicu-dev,
+ libjpeg-dev,
+ libonig-dev,
+ libpng-dev,
+ libpq-dev,
+ libreadline-dev,
+ libsodium-dev,
+ libsqlite3-dev,
+ libssl-dev,
+ libwebp-dev,
+ libxml2-dev,
+ libxslt1-dev,
+ libzip-dev,
+ pkgconf,
+ zlib1g-dev
+Standards-Version: 4.7.2
+Homepage: https://www.php.net/
+Rules-Requires-Root: no
+
+Package: php@PHP_SERIES@-zts
+Architecture: any
+Depends: ${misc:Depends}, ${shlibs:Depends}
+Provides: ${php:Api}
+Description: PHP @PHP_SERIES@ command line interpreter, thread safe (ZTS)
+ PHP @PHP_SERIES@ built with Zend Thread Safety, which extensions such as parallel
+ need. It is installed under /opt/php@PHP_SERIES@-zts and is run as php@PHP_SERIES@-zts, so it
+ sits beside the php@PHP_SERIES@ packages of the distribution without replacing them.
+ .
+ Its configuration is in /etc/php-zts/@PHP_SERIES@.
+
+Package: php@PHP_SERIES@-zts-dev
+Architecture: any
+Depends: ${misc:Depends},
+ php@PHP_SERIES@-zts (= ${binary:Version}),
+ autoconf,
+ file,
+ g++,
+ gcc,
+ libc6-dev,
+ make,
+ pkgconf
+Description: Files for building extensions for PHP @PHP_SERIES@ ZTS
+ The headers of PHP @PHP_SERIES@ built with Zend Thread Safety, with phpize and
+ php-config, run as phpize@PHP_SERIES@-zts and php-config@PHP_SERIES@-zts.

@@ -1,0 +1,34 @@
+# Builds an extension's packages, NTS against the distribution's PHP and ZTS against php-zts, then installs
+# them in a second clean Debian and runs the extension's test suite. Exported only if that passes.
+#
+# Contexts: the default one is this folder, "source" is the extension, "zts" holds the php-zts packages.
+ARG DEBIAN=trixie
+
+FROM debian:${DEBIAN} AS build
+ARG PHP_SERIES PACKAGE_VERSION BUILD_DATE
+ENV DEBIAN_FRONTEND=noninteractive
+COPY --from=zts php${PHP_SERIES}-zts*.deb /zts/
+RUN apt-get update && apt-get install -y --no-install-recommends \
+      build-essential debhelper dh-php "php${PHP_SERIES}-cli" "php${PHP_SERIES}-dev" /zts/*.deb
+COPY --from=source . /build/src
+WORKDIR /build/src
+COPY debian.php /build/
+COPY rules debian/rules
+RUN "php${PHP_SERIES}" /build/debian.php "${PACKAGE_VERSION}" "${BUILD_DATE}" "${PHP_SERIES}" "${PHP_SERIES}-zts" && chmod +x debian/rules
+RUN DEB_BUILD_OPTIONS=noautodbgsym dpkg-buildpackage -b -us -uc
+RUN mkdir /out && mv /build/*.deb /out/
+
+FROM debian:${DEBIAN} AS test
+ARG PHP_SERIES
+ENV DEBIAN_FRONTEND=noninteractive COMPOSER_ALLOW_SUPERUSER=1
+COPY --from=zts php${PHP_SERIES}-zts_*.deb /zts/
+COPY --from=build /out /out
+COPY test.sh /test.sh
+COPY --from=source . /src
+WORKDIR /src
+RUN apt-get update && apt-get install -y --no-install-recommends "php${PHP_SERIES}-cli" /zts/*.deb /out/*.deb
+RUN sh /test.sh "${PHP_SERIES}" && touch /passed
+
+FROM scratch AS packages
+COPY --from=test /passed /.passed
+COPY --from=build /out /

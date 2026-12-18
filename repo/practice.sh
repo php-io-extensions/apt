@@ -1,0 +1,52 @@
+#!/bin/bash
+# Serves public/ from a container and installs packages from it on each architecture, the way a user would:
+# practice.sh <distro> <package>... e.g. practice.sh trixie php8.4-epoll php8.4-zts-epoll
+# Each package must be an extension; the check is that `--ri` reports it in the PHP it was built for.
+set -euo pipefail
+
+DISTRO="${1:?usage: practice.sh <distro> <package>...}"
+shift
+[ "$#" -gt 0 ] || { echo "usage: practice.sh <distro> <package>..." >&2; exit 1; }
+PACKAGES="$*"
+DOCKER_CONTEXT_NAME="${DOCKER_CONTEXT_NAME:-gamingpc}"
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+ROOT="$HERE/.."
+SERVER="apt-repo-serve-$$"
+
+[ -f "$ROOT/public/key.gpg" ] || { echo "Build the repository first: repo/build.sh" >&2; exit 1; }
+
+docker() { command docker --context "$DOCKER_CONTEXT_NAME" "$@"; }
+trap 'docker stop -t 1 "$SERVER" > /dev/null 2>&1 || true' EXIT
+
+docker run -d --rm --name "$SERVER" python:3-slim python -m http.server 8000 --directory /repo > /dev/null
+docker exec "$SERVER" mkdir -p /repo
+docker cp "$ROOT/public/." "$SERVER:/repo/"
+
+failed=0
+for platform in linux/amd64 linux/arm64 linux/arm/v7; do
+    echo "== $platform"
+    if ! docker run --rm --platform "$platform" --network "container:$SERVER" \
+        -e DISTRO="$DISTRO" -e PACKAGES="$PACKAGES" debian:"$DISTRO" bash -c '
+            set -eu
+            export DEBIAN_FRONTEND=noninteractive
+            apt-get update -qq && apt-get install -y -qq --no-install-recommends curl ca-certificates > /dev/null
+            mkdir -p /etc/apt/keyrings
+            curl -fsSo /etc/apt/keyrings/php-io-extensions.gpg http://localhost:8000/key.gpg
+            echo "deb [signed-by=/etc/apt/keyrings/php-io-extensions.gpg] http://localhost:8000 $DISTRO main" \
+                > /etc/apt/sources.list.d/php-io-extensions.list
+            apt-get update -qq
+            apt-get install -y -qq $PACKAGES > /dev/null
+            for package in $PACKAGES; do
+                # php8.4-epoll, php8.4-zts-epoll: the PHP, then the extension with "-" for "_"
+                php="$(echo "$package" | sed -E "s/^(php[0-9.]+(-zts)?)-.*/\1/")"
+                extension="$(echo "${package#"$php"-}" | tr - _)"
+                printf "%s: " "$package"
+                "$php" -r "echo phpversion(\"$extension\") ?: \"NOT LOADED\", PHP_EOL;"
+                "$php" -r "exit(extension_loaded(\"$extension\") ? 0 : 1);"
+            done
+        '; then
+        failed=1
+    fi
+done
+
+exit "$failed"
