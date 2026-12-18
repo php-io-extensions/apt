@@ -1,3 +1,21 @@
+Package: php8.4-multicurl
+Source: php-multicurl
+Version: 0.12.0-1+ubuntu24.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 53
+Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.15), php8.4-curl
+Homepage: https://github.com/php-io-extensions/multicurl
+Priority: optional
+Section: php
+Filename: pool/main/p/php-multicurl/php8.4-multicurl_0.12.0-1+ubuntu24.04_amd64.deb
+Size: 11028
+SHA256: 09bad1d49f21bb725185a2f0033bb11bc4a4275a3110272b1fddbddf154a8550
+SHA1: b0e316936ca50b0e49fce9c111ee44e8213aa80c
+MD5sum: 903b97d05d35367eaa718d6a58e6557f
+Description: libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles, for PHP 8.4
+ The multicurl extension, compiled for PHP 8.4 and enabled on install.
+
 Package: php8.4-zts
 Version: 8.4.28-1+ubuntu24.04
 Architecture: amd64
@@ -38,6 +56,42 @@ MD5sum: e146d6986940f9cfcd077d9c7ca28faa
 Description: Files for building extensions for PHP 8.4 ZTS
  The headers of PHP 8.4 built with Zend Thread Safety, with phpize and
  php-config, run as phpize8.4-zts and php-config8.4-zts.
+
+Package: php8.4-zts-multicurl
+Source: php-multicurl
+Version: 0.12.0-1+ubuntu24.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 56
+Depends: phpapi-20240924-zts, libc6 (>= 2.15)
+Homepage: https://github.com/php-io-extensions/multicurl
+Priority: optional
+Section: php
+Filename: pool/main/p/php-multicurl/php8.4-zts-multicurl_0.12.0-1+ubuntu24.04_amd64.deb
+Size: 10674
+SHA256: e9984b5bb56366796045ca8bfe0b64f26c095fe323783ca54fd152f6f20b06c6
+SHA1: e0ac6ae430471dffa1f35fd2775d74995bd149e8
+MD5sum: b6e1478d5bf5f9684b7cdcce00a29e67
+Description: libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles, for PHP 8.4, thread safe (ZTS)
+ The multicurl extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
+
+Package: php8.5-multicurl
+Source: php-multicurl
+Version: 0.12.0-1+ubuntu24.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 53
+Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.15), php8.5-curl
+Homepage: https://github.com/php-io-extensions/multicurl
+Priority: optional
+Section: php
+Filename: pool/main/p/php-multicurl/php8.5-multicurl_0.12.0-1+ubuntu24.04_amd64.deb
+Size: 11022
+SHA256: bb0082e5f5cdcd81de3ff7ca93e6a4db2b445a303e255c114c1830058e2b0cf9
+SHA1: be3aa20dc767136f1840e7a0427188a4573d9767
+MD5sum: 95b21a5d3a1c724f4e127381e0dc9396
+Description: libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles, for PHP 8.5
+ The multicurl extension, compiled for PHP 8.5 and enabled on install.
 
 Package: php8.5-zts
 Version: 8.5.14-1+ubuntu24.04
@@ -80,6 +134,42 @@ Description: Files for building extensions for PHP 8.5 ZTS
  The headers of PHP 8.5 built with Zend Thread Safety, with phpize and
  php-config, run as phpize8.5-zts and php-config8.5-zts.
 
+Package: php8.5-zts-multicurl
+Source: php-multicurl
+Version: 0.12.0-1+ubuntu24.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 56
+Depends: phpapi-20250925-zts, libc6 (>= 2.15)
+Homepage: https://github.com/php-io-extensions/multicurl
+Priority: optional
+Section: php
+Filename: pool/main/p/php-multicurl/php8.5-zts-multicurl_0.12.0-1+ubuntu24.04_amd64.deb
+Size: 10670
+SHA256: 056eef96d5fdd249dc9dcd22ae1fc88d9f42dd1c2a6de87d4613c3f0b3e4aae4
+SHA1: da185b65f28a1ccf978ef1be92d26d3c52b68d64
+MD5sum: ac8ed5d1a96300f74b58467c845c3f41
+Description: libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles, for PHP 8.5, thread safe (ZTS)
+ The multicurl extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
+
+Package: php8.6-multicurl
+Source: php-multicurl
+Version: 0.12.0-1+ubuntu24.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 53
+Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.15), php8.6-curl
+Homepage: https://github.com/php-io-extensions/multicurl
+Priority: optional
+Section: php
+Filename: pool/main/p/php-multicurl/php8.6-multicurl_0.12.0-1+ubuntu24.04_amd64.deb
+Size: 11034
+SHA256: 75419d462a54e8642fa3debf79f59d07d4280f93501fa21141c31665bb14b46e
+SHA1: ae4a303a76c72c5681725c29517f375fd981c0f4
+MD5sum: a532e376b78930c364354756c3838b6f
+Description: libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles, for PHP 8.6
+ The multicurl extension, compiled for PHP 8.6 and enabled on install.
+
 Package: php8.6-zts
 Version: 8.6.1-1+ubuntu24.04
 Architecture: amd64
@@ -120,4 +210,22 @@ MD5sum: 635fdb7b96a2caa3c98d3e2a51ef7320
 Description: Files for building extensions for PHP 8.6 ZTS
  The headers of PHP 8.6 built with Zend Thread Safety, with phpize and
  php-config, run as phpize8.6-zts and php-config8.6-zts.
+
+Package: php8.6-zts-multicurl
+Source: php-multicurl
+Version: 0.12.0-1+ubuntu24.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 52
+Depends: phpapi-20261112-zts, libc6 (>= 2.15)
+Homepage: https://github.com/php-io-extensions/multicurl
+Priority: optional
+Section: php
+Filename: pool/main/p/php-multicurl/php8.6-zts-multicurl_0.12.0-1+ubuntu24.04_amd64.deb
+Size: 10766
+SHA256: c84f02868e45ba57ac4574449da8eaa49f76ec028c43739dcef83c4763ce8d25
+SHA1: 8890d5f31e621381cdb58c3f1baadcdbff199ef4
+MD5sum: e9f2f059c523081922b31b508b8bb8ac
+Description: libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles, for PHP 8.6, thread safe (ZTS)
+ The multicurl extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
