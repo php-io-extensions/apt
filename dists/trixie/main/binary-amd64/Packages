@@ -34,6 +34,24 @@ MD5sum: 35baa4a41044b18e42bef1f1d1747f4c
 Description: libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles, for PHP 8.4
  The multicurl extension, compiled for PHP 8.4 and enabled on install.
 
+Package: php8.4-posi
+Source: php-posi
+Version: 0.12.0-1+deb13
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 109
+Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.34), php8.4-posix
+Homepage: https://github.com/php-io-extensions/posi
+Priority: optional
+Section: php
+Filename: pool/main/p/php-posi/php8.4-posi_0.12.0-1+deb13_amd64.deb
+Size: 25116
+SHA256: 115d4cd221b8c0046d6c4310dfd045e566be07c3bcd9875dce8e24e8375a154b
+SHA1: dc9498ab4719d4d36570e9206d7f423e2c27d3a3
+MD5sum: a8314cdab9750fe5146a7e38f057f924
+Description: PHP bindings of POSIX descriptors, paths, processes and termios, with native buffers for ioctl() structs, for PHP 8.4
+ The posi extension, compiled for PHP 8.4 and enabled on install.
+
 Package: php8.4-zts
 Version: 8.4.28-1+deb13
 Architecture: amd64
@@ -111,6 +129,24 @@ MD5sum: 39427c55c0d16c5f95087ae9eaf53027
 Description: libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles, for PHP 8.4, thread safe (ZTS)
  The multicurl extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
+Package: php8.4-zts-posi
+Source: php-posi
+Version: 0.12.0-1+deb13
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 112
+Depends: phpapi-20240924-zts, libc6 (>= 2.34)
+Homepage: https://github.com/php-io-extensions/posi
+Priority: optional
+Section: php
+Filename: pool/main/p/php-posi/php8.4-zts-posi_0.12.0-1+deb13_amd64.deb
+Size: 25928
+SHA256: 8cee065453ed0bc24e0704f7b9b6ace10e768092f9acd24095b9bd7fed491505
+SHA1: af307f0734e0f088d4abb03ad0e4006f9643b58f
+MD5sum: d115790ae5b3364b734307bdf10df380
+Description: PHP bindings of POSIX descriptors, paths, processes and termios, with native buffers for ioctl() structs, for PHP 8.4, thread safe (ZTS)
+ The posi extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
+
 Package: php8.5-epoll
 Source: php-epoll
 Version: 0.12.1-1+deb13
@@ -146,6 +182,24 @@ SHA1: 7d47d7ad825075b03e1f12b21d9ca10683e78970
 MD5sum: f9178d24f18744774050fbec15f1ee56
 Description: libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles, for PHP 8.5
  The multicurl extension, compiled for PHP 8.5 and enabled on install.
+
+Package: php8.5-posi
+Source: php-posi
+Version: 0.12.0-1+deb13
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 109
+Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.34), php8.5-posix
+Homepage: https://github.com/php-io-extensions/posi
+Priority: optional
+Section: php
+Filename: pool/main/p/php-posi/php8.5-posi_0.12.0-1+deb13_amd64.deb
+Size: 25192
+SHA256: 961030f1c1d26ea84712fd7173537d4c17cbeab8de66493afc1c56688404869c
+SHA1: 5bd51dec205333028b9667d6b2efa23bc743df3d
+MD5sum: d9837c72ff8c628045d8cdca33349de8
+Description: PHP bindings of POSIX descriptors, paths, processes and termios, with native buffers for ioctl() structs, for PHP 8.5
+ The posi extension, compiled for PHP 8.5 and enabled on install.
 
 Package: php8.5-zts
 Version: 8.5.14-1+deb13
@@ -224,6 +278,24 @@ MD5sum: 236d0d4e14c67584569de70d56fcf006
 Description: libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles, for PHP 8.5, thread safe (ZTS)
  The multicurl extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
+Package: php8.5-zts-posi
+Source: php-posi
+Version: 0.12.0-1+deb13
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 112
+Depends: phpapi-20250925-zts, libc6 (>= 2.34)
+Homepage: https://github.com/php-io-extensions/posi
+Priority: optional
+Section: php
+Filename: pool/main/p/php-posi/php8.5-zts-posi_0.12.0-1+deb13_amd64.deb
+Size: 26024
+SHA256: 8d71f7c9ba46c05db39afe769d810d0643cdc224c4b23b6fc8702815d413fa72
+SHA1: 7de616a310db2d64792ea13eebaa8e04946afff0
+MD5sum: 4a58e4d09c145a5c6302dbcc3688febd
+Description: PHP bindings of POSIX descriptors, paths, processes and termios, with native buffers for ioctl() structs, for PHP 8.5, thread safe (ZTS)
+ The posi extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
+
 Package: php8.6-epoll
 Source: php-epoll
 Version: 0.12.1-1+deb13
@@ -259,6 +331,24 @@ SHA1: e507296c003e38101595362e1dd27596d4a60ed5
 MD5sum: 49b6992330a22f48334c228d38188ba7
 Description: libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles, for PHP 8.6
  The multicurl extension, compiled for PHP 8.6 and enabled on install.
+
+Package: php8.6-posi
+Source: php-posi
+Version: 0.12.0-1+deb13
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 113
+Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.34), php8.6-posix
+Homepage: https://github.com/php-io-extensions/posi
+Priority: optional
+Section: php
+Filename: pool/main/p/php-posi/php8.6-posi_0.12.0-1+deb13_amd64.deb
+Size: 25428
+SHA256: 6b1cea48080bdd803afee48ad51f39df538b49ba0c5a81bf9aea79fabcbd2b13
+SHA1: 54999102efa8bd2b43edefd550d22e31d7775036
+MD5sum: 83cd844745e32c00098350351f31d2d2
+Description: PHP bindings of POSIX descriptors, paths, processes and termios, with native buffers for ioctl() structs, for PHP 8.6
+ The posi extension, compiled for PHP 8.6 and enabled on install.
 
 Package: php8.6-zts
 Version: 8.6.1-1+deb13
@@ -336,4 +426,22 @@ SHA1: bcdf1a32ce1309630cad992da59817e26e69537f
 MD5sum: 6f889a52f469e1b0a125338c33fd6d42
 Description: libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles, for PHP 8.6, thread safe (ZTS)
  The multicurl extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
+
+Package: php8.6-zts-posi
+Source: php-posi
+Version: 0.12.0-1+deb13
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 116
+Depends: phpapi-20261112-zts, libc6 (>= 2.34)
+Homepage: https://github.com/php-io-extensions/posi
+Priority: optional
+Section: php
+Filename: pool/main/p/php-posi/php8.6-zts-posi_0.12.0-1+deb13_amd64.deb
+Size: 26136
+SHA256: 425eca8cf5b2fdabb79944ed21bbca8ce7ee4c0fc0ebd907995d9de777b47a57
+SHA1: 8536672ea18d16ea87928ccc342f50ecd9e77536
+MD5sum: 4e08ebd5be6c2c5557df65db9218278f
+Description: PHP bindings of POSIX descriptors, paths, processes and termios, with native buffers for ioctl() structs, for PHP 8.6, thread safe (ZTS)
+ The posi extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
