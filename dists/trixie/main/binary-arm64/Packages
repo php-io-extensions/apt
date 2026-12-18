@@ -1,0 +1,77 @@
+Package: php8.4-epoll
+Source: php-epoll
+Version: 0.12.0-1+deb13
+Architecture: arm64
+Maintainer: Project Saturn Studios, LLC <info@projectsaturnstudios.com>
+Installed-Size: 89
+Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.35)
+Homepage: https://github.com/php-io-extensions/epoll
+Priority: optional
+Section: php
+Filename: pool/main/p/php-epoll/php8.4-epoll_0.12.0-1+deb13_arm64.deb
+Size: 8280
+SHA256: d379bb635595fd316c5e5586d54e9873e7db5b7006f5a18fc485d40bb6cc03f5
+SHA1: bd8ae58e8aaba1fe9f8d5d6e7eb3d8fb8a2d83ba
+MD5sum: e9503393bbcddd43d2e318fcb6f23af7
+Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.4
+ The epoll extension, compiled for PHP 8.4 and enabled on install.
+
+Package: php8.4-zts
+Version: 8.4.28-1+deb13
+Architecture: arm64
+Maintainer: Project Saturn Studios, LLC <info@projectsaturnstudios.com>
+Installed-Size: 23395
+Depends: libargon2-1 (>= 0~20171227), libbz2-1.0, libc6 (>= 2.38), libcurl4t64 (>= 7.63.0), libffi8 (>= 3.4), libfreetype6 (>= 2.2.1), libgcc-s1 (>= 3.0), libgmp10 (>= 2:6.3.0+dfsg), libicu76 (>= 76.1-1~), libjpeg62-turbo (>= 1.3.1), libonig5 (>= 6.8.1), libpng16-16t64 (>= 1.6.46), libpq5 (>= 17~~), libreadline8t64 (>= 6.0), libsodium23 (>= 1.0.18), libsqlite3-0 (>= 3.14.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 5), libwebp7 (>= 1.5.0), libxml2 (>= 2.9.0), libxslt1.1 (>= 1.1.27), libzip5 (>= 1.11.1), zlib1g (>= 1:1.1.4)
+Provides: phpapi-20240924-zts
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4-zts/php8.4-zts_8.4.28-1+deb13_arm64.deb
+Size: 4482760
+SHA256: 1c3fe5a9890518101456f1a8d071e9e3c206b5baade721f176bcb2851f3830d1
+SHA1: 2c2ffcbf29d3d377c8e49262491f83bb6db139f7
+MD5sum: db60dbbe3dcd8640188335576124ad1f
+Description: PHP 8.4 command line interpreter, thread safe (ZTS)
+ PHP 8.4 built with Zend Thread Safety, which extensions such as parallel
+ need. It is installed under /opt/php8.4-zts and is run as php8.4-zts, so it
+ sits beside the php8.4 packages of the distribution without replacing them.
+ .
+ Its configuration is in /etc/php-zts/8.4.
+
+Package: php8.4-zts-dev
+Source: php8.4-zts
+Version: 8.4.28-1+deb13
+Architecture: arm64
+Maintainer: Project Saturn Studios, LLC <info@projectsaturnstudios.com>
+Installed-Size: 6972
+Depends: php8.4-zts (= 8.4.28-1+deb13), autoconf, file, g++, gcc, libc6-dev, make, pkgconf
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4-zts/php8.4-zts-dev_8.4.28-1+deb13_arm64.deb
+Size: 767600
+SHA256: 026194e334fd98b2870b675f768bb77ccd29b996f18bef84dd4fc95d1bdbdf03
+SHA1: 6ffc2e8a8ca581c9eef282faa8484685ae436404
+MD5sum: 1288da00dc11b971efecd4baf19be629
+Description: Files for building extensions for PHP 8.4 ZTS
+ The headers of PHP 8.4 built with Zend Thread Safety, with phpize and
+ php-config, run as phpize8.4-zts and php-config8.4-zts.
+
+Package: php8.4-zts-epoll
+Source: php-epoll
+Version: 0.12.0-1+deb13
+Architecture: arm64
+Maintainer: Project Saturn Studios, LLC <info@projectsaturnstudios.com>
+Installed-Size: 88
+Depends: phpapi-20240924-zts, libc6 (>= 2.35)
+Homepage: https://github.com/php-io-extensions/epoll
+Priority: optional
+Section: php
+Filename: pool/main/p/php-epoll/php8.4-zts-epoll_0.12.0-1+deb13_arm64.deb
+Size: 7916
+SHA256: 56c78e92ff41414dcef4c91b24050a811861c52afec8d59ffba43dedb4644480
+SHA1: 696b6e38e75336a35eeeccc63d0b68c3175f8331
+MD5sum: 6c5498912a7b4a087132228d54cdba62
+Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.4, thread safe (ZTS)
+ The epoll extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
+
