@@ -26,22 +26,33 @@ jobs:
           ref: gh-pages
           path: site
 
+      # Each artifact is packages-<release>-..., one folder apiece
       - name: Collect the new packages
         uses: actions/download-artifact@v4
         with:
           pattern: packages-*
-          path: dist/trixie
-          merge-multiple: true
+          path: incoming
 
-      - name: List the new extension packages
-        id: new
+      # new/<release> lists the extension packages of this run that the install check can try on amd64
+      - name: Sort the new packages by release
         run: |
-          names="$(find dist/trixie -name '*_amd64.deb' -exec basename {} \; | sed 's/_.*//' | grep -Ev -- '-zts(-dev)?$' | sort | tr '\n' ' ' || true)"
-          echo "extensions=$names" >> "$GITHUB_OUTPUT"
+          mkdir new
+          for folder in incoming/packages-*; do
+            release="$(basename "$folder" | cut -d- -f2)"
+            mkdir -p "dist/$release"
+            find "$folder" -name '*_amd64.deb' -exec basename {} \; | sed 's/_.*//' | { grep -Ev -- '-zts(-dev)?$' || true; } >> "new/$release"
+            mv "$folder"/*.deb "dist/$release/"
+          done
 
-      # A package built in this run replaces the published file of the same name; the rest are kept
+      # A package built in this run replaces the published file of the same name; the rest are kept.
+      # A published file belongs to the release whose tag ends its version.
       - name: Add the published packages
-        run: find site/pool -name '*.deb' -exec cp -n {} dist/trixie/ \;
+        run: |
+          while read -r release _ tag; do
+            mkdir -p "dist/$release"
+            find site/pool -name "*+${tag}_*.deb" -exec cp -n {} "dist/$release/" \;
+          done < releases
+          find dist -mindepth 1 -type d -empty -delete
 
       - name: Build and sign the repository
         env:
@@ -54,14 +65,15 @@ jobs:
           rm -f "$RUNNER_TEMP/key.asc"
 
       - name: Install the new packages from the signed repository
-        if: steps.new.outputs.extensions != ''
         env:
           DOCKER_CONTEXT_NAME: default
           PLATFORMS: linux/amd64
-          EXTENSIONS: ${{ steps.new.outputs.extensions }}
         run: |
-          read -ra names <<< "$EXTENSIONS"
-          ./repo/practice.sh trixie "${names[@]}"
+          for list in new/*; do
+            mapfile -t names < <(sort -u "$list")
+            [ "${#names[@]}" -gt 0 ] || continue
+            ./repo/practice.sh "$(basename "$list")" "${names[@]}"
+          done
 
       - name: Push gh-pages
         run: |

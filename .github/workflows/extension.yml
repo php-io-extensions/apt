@@ -1,4 +1,4 @@
-# Builds one extension's packages for every PHP series and CPU, then publishes them.
+# Builds one extension's packages for every release, PHP series and CPU, then publishes them.
 # Started by a tag in the extension's repository (see extensions/tag-workflow.yml), or by hand.
 name: Extension
 run-name: ${{ github.event.client_payload.extension || inputs.extension }} ${{ github.event.client_payload.ref || inputs.ref }}
@@ -14,31 +14,44 @@ on:
       ref:
         description: Tag, branch or commit to build, such as v0.12.0
         required: true
+      releases:
+        description: Releases to build for, separated by spaces, such as noble resolute. Empty for all of them
+        required: false
 
 env:
   EXTENSION: ${{ github.event.client_payload.extension || inputs.extension }}
   REF: ${{ github.event.client_payload.ref || inputs.ref }}
 
 jobs:
-  series:
-    name: PHP series
+  plan:
+    name: Plan
     runs-on: ubuntu-24.04
     outputs:
       series: ${{ steps.read.outputs.series }}
+      releases: ${{ steps.read.outputs.releases }}
     steps:
       - uses: actions/checkout@v4
       - id: read
+        env:
+          RELEASES: ${{ inputs.releases }}
         run: |
-          echo "series=[$(awk '{ printf "%s\"%s\"", (NR > 1 ? "," : ""), $1 }' php-zts/versions)]" >> "$GITHUB_OUTPUT"
+          listed="$(awk '{ print $1 }' releases)"
+          for release in ${RELEASES:-$listed}; do
+            grep -qx "$release" <<< "$listed" || { echo "$release is not listed in releases" >&2; exit 1; }
+          done
+          json() { awk '{ printf "%s\"%s\"", (NR > 1 ? "," : ""), $1 }'; }
+          echo "series=[$(json < php-zts/versions)]" >> "$GITHUB_OUTPUT"
+          echo "releases=[$(tr ' ' '\n' <<< "${RELEASES:-$listed}" | grep . | json)]" >> "$GITHUB_OUTPUT"
 
   build:
-    name: PHP ${{ matrix.series }} ${{ matrix.arch }}
-    needs: series
+    name: ${{ matrix.release }} PHP ${{ matrix.series }} ${{ matrix.arch }}
+    needs: plan
     runs-on: ${{ matrix.arch == 'amd64' && 'ubuntu-24.04' || 'ubuntu-24.04-arm' }}
     strategy:
       fail-fast: false
       matrix:
-        series: ${{ fromJSON(needs.series.outputs.series) }}
+        release: ${{ fromJSON(needs.plan.outputs.releases) }}
+        series: ${{ fromJSON(needs.plan.outputs.series) }}
         arch: [amd64, arm64, armhf]
     steps:
       - uses: actions/checkout@v4
@@ -64,12 +77,13 @@ jobs:
         env:
           DOCKER_CONTEXT_NAME: default
           EXTENSION_SOURCE: ${{ github.workspace }}/source
+          RELEASE: ${{ matrix.release }}
         run: ./extensions/build.sh "$EXTENSION" "${{ matrix.series }}" "${{ matrix.arch }}"
 
       - uses: actions/upload-artifact@v4
         with:
-          name: packages-${{ matrix.series }}-${{ matrix.arch }}
-          path: dist/trixie/*.deb
+          name: packages-${{ matrix.release }}-${{ matrix.series }}-${{ matrix.arch }}
+          path: dist/${{ matrix.release }}/*.deb
           if-no-files-found: error
 
   publish:

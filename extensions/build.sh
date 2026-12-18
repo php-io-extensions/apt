@@ -1,8 +1,10 @@
 #!/bin/bash
 # Builds an extension's packages: build.sh <extension> <major.minor> <amd64|arm64|armhf> [<git ref>]
 # The extension is the repository of that name beside this one, or the one EXTENSION_SOURCE points at, at HEAD
-# unless a ref is given. The php-zts packages for the same PHP and architecture are taken from dist/<distro>/,
-# and downloaded from the published repository when they are not there. The packages land in dist/<distro>/.
+# unless a ref is given. RELEASE names the distribution release, one of the first column of ../releases;
+# trixie when unset. The php-zts packages for the same PHP, architecture and release are taken from
+# dist/<release>/, and downloaded from the published repository when they are not there. The packages land
+# in dist/<release>/. A release with no php<major.minor> of its own gets the thread-safe package alone.
 set -euo pipefail
 
 USAGE="usage: build.sh <extension> <major.minor> <amd64|arm64|armhf> [<git ref>]"
@@ -11,8 +13,7 @@ PHP_SERIES="${2:?$USAGE}"
 ARCH="${3:?$USAGE}"
 REF="${4:-HEAD}"
 DOCKER_CONTEXT_NAME="${DOCKER_CONTEXT_NAME:-gamingpc}"
-DEBIAN=trixie
-DEBIAN_TAG=deb13
+RELEASE="${RELEASE:-trixie}"
 REVISION=1
 
 case "$ARCH" in
@@ -22,7 +23,9 @@ case "$ARCH" in
 esac
 
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-OUT="$HERE/../dist/$DEBIAN"
+read -r BASE_IMAGE RELEASE_TAG < <(awk -v release="$RELEASE" '$1 == release { print $2, $3 }' "$HERE/../releases") \
+    || { echo "$RELEASE is not listed in $HERE/../releases" >&2; exit 1; }
+OUT="$HERE/../dist/$RELEASE"
 WORK="$(mktemp -d)"
 trap 'rm -rf "$WORK"' EXIT
 mkdir "$WORK/zts"
@@ -36,19 +39,19 @@ VERSION="$(sed -nE 's/^#define PHP_[A-Z0-9_]+_VERSION "([^"]+)".*/\1/p' "$WORK"/
 [ -n "$VERSION" ] || { echo "No PHP_*_VERSION in the headers of $EXTENSION" >&2; exit 1; }
 
 if ! ls "$OUT/php${PHP_SERIES}-zts-dev_"*"_${ARCH}.deb" > /dev/null 2>&1; then
-    "$HERE/../repo/fetch.sh" "^php${PHP_SERIES}-zts(-dev)?_.*_${ARCH}\.deb\$"
+    RELEASE="$RELEASE" "$HERE/../repo/fetch.sh" "^php${PHP_SERIES}-zts(-dev)?_.*_${ARCH}\.deb\$"
 fi
 cp "$OUT/php${PHP_SERIES}-zts_"*"_${ARCH}.deb" "$OUT/php${PHP_SERIES}-zts-dev_"*"_${ARCH}.deb" "$WORK/zts/" \
-    || { echo "No php${PHP_SERIES}-zts for $ARCH is built or published: php-zts/build.sh $PHP_SERIES $ARCH" >&2; exit 1; }
+    || { echo "No php${PHP_SERIES}-zts for $ARCH is built or published for $RELEASE: RELEASE=$RELEASE php-zts/build.sh $PHP_SERIES $ARCH" >&2; exit 1; }
 
 docker --context "$DOCKER_CONTEXT_NAME" buildx build --builder "$DOCKER_CONTEXT_NAME" \
     --platform "$PLATFORM" \
     --progress plain \
     --build-context "source=$WORK/source" \
     --build-context "zts=$WORK/zts" \
-    --build-arg DEBIAN="$DEBIAN" \
+    --build-arg BASE_IMAGE="$BASE_IMAGE" \
     --build-arg PHP_SERIES="$PHP_SERIES" \
-    --build-arg PACKAGE_VERSION="${VERSION}-${REVISION}+${DEBIAN_TAG}" \
+    --build-arg PACKAGE_VERSION="${VERSION}-${REVISION}+${RELEASE_TAG}" \
     --build-arg BUILD_DATE="$(LC_ALL=C date -u '+%a, %d %b %Y 00:00:00 +0000')" \
     --target packages \
     --output "type=local,dest=$OUT" \

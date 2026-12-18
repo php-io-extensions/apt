@@ -1,27 +1,31 @@
 # Builds an extension's packages, NTS against the distribution's PHP and ZTS against php-zts, then installs
-# them in a second clean Debian and runs the extension's test suite. Exported only if that passes.
+# them in a second clean system and runs the extension's test suite. Exported only if that passes.
+# Where neither the release nor the PHP archive its users add carries that PHP series, only ZTS is built.
 #
 # Contexts: the default one is this folder, "source" is the extension, "zts" holds the php-zts packages.
-ARG DEBIAN=trixie
+ARG BASE_IMAGE=debian:trixie
 
-FROM debian:${DEBIAN} AS build
+FROM ${BASE_IMAGE} AS build
 ARG PHP_SERIES PACKAGE_VERSION BUILD_DATE
 ENV DEBIAN_FRONTEND=noninteractive
 COPY --from=zts php${PHP_SERIES}-zts*.deb /zts/
 COPY php-source.sh /php-source.sh
-RUN sh /php-source.sh "${PHP_SERIES}" && apt-get install -y --no-install-recommends \
-      build-essential debhelper dh-php "php${PHP_SERIES}-cli" "php${PHP_SERIES}-dev" /zts/*.deb
+# /nts holds the series when the distribution's PHP of that series can be installed here, and is empty when not
+RUN sh /php-source.sh "${PHP_SERIES}" \
+ && if [ -n "$(apt-cache search --names-only "^php${PHP_SERIES}-dev\$")" ]; then echo "${PHP_SERIES}" > /nts; else : > /nts; fi \
+ && apt-get install -y --no-install-recommends build-essential debhelper dh-php /zts/*.deb \
+      $(sed 's/.*/php&-cli php&-dev/' /nts)
 COPY --from=source . /build/src
 WORKDIR /build/src
 COPY debian.php /build/
 COPY rules debian/rules
-RUN "php${PHP_SERIES}" /build/debian.php "${PACKAGE_VERSION}" "${BUILD_DATE}" "${PHP_SERIES}" "${PHP_SERIES}-zts" && chmod +x debian/rules
+RUN "php${PHP_SERIES}-zts" /build/debian.php "${PACKAGE_VERSION}" "${BUILD_DATE}" $(cat /nts) "${PHP_SERIES}-zts" && chmod +x debian/rules
 # The Debian packages the extension's composer.json lists for its build, if any
 RUN xargs -r apt-get install -y --no-install-recommends < debian/build-depends
 RUN DEB_BUILD_OPTIONS=noautodbgsym dpkg-buildpackage -b -us -uc
 RUN mkdir /out && mv /build/*.deb /out/
 
-FROM debian:${DEBIAN} AS test
+FROM ${BASE_IMAGE} AS test
 ARG PHP_SERIES
 ENV DEBIAN_FRONTEND=noninteractive COMPOSER_ALLOW_SUPERUSER=1
 COPY --from=zts php${PHP_SERIES}-zts_*.deb /zts/
@@ -29,7 +33,7 @@ COPY --from=build /out /out
 COPY test.sh php-source.sh /
 COPY --from=source . /src
 WORKDIR /src
-RUN sh /php-source.sh "${PHP_SERIES}" && apt-get install -y --no-install-recommends "php${PHP_SERIES}-cli" /zts/*.deb /out/*.deb
+RUN sh /php-source.sh "${PHP_SERIES}" && apt-get install -y --no-install-recommends /zts/*.deb /out/*.deb
 RUN sh /test.sh "${PHP_SERIES}" && touch /passed
 
 FROM scratch AS packages

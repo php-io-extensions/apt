@@ -1,0 +1,3 @@
+trixie   debian:trixie   deb13
+noble    ubuntu:noble    ubuntu24.04
+resolute ubuntu:resolute ubuntu26.04

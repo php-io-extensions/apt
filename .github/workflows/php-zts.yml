@@ -1,7 +1,7 @@
-# Builds the thread-safe PHP of one series for every CPU, then publishes it.
-# Run by hand after php-zts/versions names a new release for that series.
+# Builds the thread-safe PHP of one series for every release and CPU, then publishes it.
+# Run by hand after php-zts/versions names a new release for that series, or after ../releases gains a line.
 name: PHP ZTS
-run-name: PHP ${{ inputs.series }} ZTS
+run-name: PHP ${{ inputs.series }} ZTS ${{ inputs.releases }}
 
 on:
   workflow_dispatch:
@@ -9,14 +9,39 @@ on:
       series:
         description: PHP series listed in php-zts/versions, such as 8.4
         required: true
+      releases:
+        description: Releases to build for, separated by spaces, such as noble resolute. Empty for all of them
+        required: false
 
 jobs:
+  plan:
+    name: Plan
+    runs-on: ubuntu-24.04
+    outputs:
+      series: ${{ steps.read.outputs.series }}
+      releases: ${{ steps.read.outputs.releases }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: read
+        env:
+          RELEASES: ${{ inputs.releases }}
+        run: |
+          listed="$(awk '{ print $1 }' releases)"
+          for release in ${RELEASES:-$listed}; do
+            grep -qx "$release" <<< "$listed" || { echo "$release is not listed in releases" >&2; exit 1; }
+          done
+          json() { awk '{ printf "%s\"%s\"", (NR > 1 ? "," : ""), $1 }'; }
+          echo "series=[$(json < php-zts/versions)]" >> "$GITHUB_OUTPUT"
+          echo "releases=[$(tr ' ' '\n' <<< "${RELEASES:-$listed}" | grep . | json)]" >> "$GITHUB_OUTPUT"
+
   build:
-    name: ${{ matrix.arch }}
+    name: ${{ matrix.release }} ${{ matrix.arch }}
+    needs: plan
     runs-on: ${{ matrix.arch == 'amd64' && 'ubuntu-24.04' || 'ubuntu-24.04-arm' }}
     strategy:
       fail-fast: false
       matrix:
+        release: ${{ fromJSON(needs.plan.outputs.releases) }}
         arch: [amd64, arm64, armhf]
     steps:
       - uses: actions/checkout@v4
@@ -34,12 +59,13 @@ jobs:
         env:
           DOCKER_CONTEXT_NAME: default
           SERIES: ${{ inputs.series }}
+          RELEASE: ${{ matrix.release }}
         run: ./php-zts/build.sh "$SERIES" "${{ matrix.arch }}"
 
       - uses: actions/upload-artifact@v4
         with:
-          name: packages-${{ matrix.arch }}
-          path: dist/trixie/*.deb
+          name: packages-${{ matrix.release }}-${{ matrix.arch }}
+          path: dist/${{ matrix.release }}/*.deb
           if-no-files-found: error
 
   publish:

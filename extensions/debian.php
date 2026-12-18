@@ -16,7 +16,7 @@ $composer = json_decode(file_get_contents('composer.json'), true, 512, JSON_THRO
 $extension = $composer['php-ext']['extension-name'];
 $name = strtr($extension, '_', '-');
 $priority = $composer['php-ext']['priority'] ?? 20;
-$maintainer = 'Project Saturn Studios, LLC <info@projectsaturnstudios.com>';
+$maintainer = 'Project Saturn Studios LLC <info@projectsaturnstudios.com>';
 
 $options = array_map(
     fn (array $option): string => "--{$option['name']}",

@@ -1,14 +1,15 @@
 #!/bin/bash
 # Serves a built repository from a container and installs packages from it on each architecture, the way a
 # user would. The repository is public/, or practice/ with REPO=practice.
-# practice.sh <distro> <package>... e.g. practice.sh trixie php8.4-epoll php8.4-zts-epoll
+# practice.sh <release> <package>... e.g. practice.sh trixie php8.4-epoll php8.4-zts-epoll
+# The release is one of the first column of ../releases, and the install runs in that release's image.
 # Each package must be an extension; the check is that the PHP it was built for has it loaded.
 # PLATFORMS narrows the Docker platforms tried, e.g. PLATFORMS=linux/amd64.
 set -euo pipefail
 
-DISTRO="${1:?usage: practice.sh <distro> <package>...}"
+DISTRO="${1:?usage: practice.sh <release> <package>...}"
 shift
-[ "$#" -gt 0 ] || { echo "usage: practice.sh <distro> <package>..." >&2; exit 1; }
+[ "$#" -gt 0 ] || { echo "usage: practice.sh <release> <package>..." >&2; exit 1; }
 PACKAGES="$*"
 DOCKER_CONTEXT_NAME="${DOCKER_CONTEXT_NAME:-gamingpc}"
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -16,6 +17,8 @@ ROOT="$HERE/.."
 SERVER="apt-repo-serve-$$"
 
 REPO="${REPO:-public}"
+IMAGE="$(awk -v release="$DISTRO" '$1 == release { print $2 }' "$ROOT/releases")"
+[ -n "$IMAGE" ] || { echo "$DISTRO is not listed in $ROOT/releases" >&2; exit 1; }
 [ -f "$ROOT/$REPO/key.gpg" ] || { echo "No repository in $REPO/: build it with repo/build.sh" >&2; exit 1; }
 
 docker() { command docker --context "$DOCKER_CONTEXT_NAME" "$@"; }
@@ -29,7 +32,7 @@ failed=0
 for platform in ${PLATFORMS:-linux/amd64 linux/arm64 linux/arm/v7}; do
     echo "== $platform"
     if ! docker run --rm --platform "$platform" --network "container:$SERVER" \
-        -e DISTRO="$DISTRO" -e PACKAGES="$PACKAGES" -e PHP_SOURCE="$(cat "$ROOT/extensions/php-source.sh")" debian:"$DISTRO" bash -c '
+        -e DISTRO="$DISTRO" -e PACKAGES="$PACKAGES" -e PHP_SOURCE="$(cat "$ROOT/extensions/php-source.sh")" "$IMAGE" bash -c '
             set -eu
             export DEBIAN_FRONTEND=noninteractive
             printf "%s\n" "$PHP_SOURCE" | sh -s -- $(echo "$PACKAGES" | tr " " "\n" | sed -E "s/^php([0-9.]+)-.*/\1/" | sort -u)

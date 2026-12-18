@@ -26,7 +26,23 @@ An extension package depends on the PHP *series*, not a patch release: `php8.4-e
 extension.
 
 CPUs: `amd64` (PCs), `arm64` (Raspberry Pi 4/5, Jetson), `armhf` (32-bit ARM, such as the Luckfox
-panel). Distribution: Debian 13 (`trixie`).
+panel).
+
+Releases, each a line of [`releases`](releases) (codename, the image it is built in, the tag that ends its
+package versions):
+
+| Release | Codename | Where its PHP comes from |
+|---|---|---|
+| Debian 13 | `trixie` | 8.4 from Debian; 8.5 and 8.6 from packages.sury.org |
+| Ubuntu 24.04 | `noble` | 8.4, 8.5 and 8.6 from `ppa:ondrej/php` |
+| Ubuntu 26.04 | `resolute` | 8.5 from Ubuntu; no 8.4 or 8.6 |
+
+Every release has the thread-safe PHP and the `-zts` extension packages for every series. The NTS package
+of an extension (`php8.5-<ext>`) exists where the release has that PHP, from itself or from the archive
+named above, which a user then needs too.
+
+Every script builds for `trixie` unless `RELEASE` names another: `RELEASE=noble ./extensions/build.sh epoll 8.5 amd64`.
+A new release is a new line in `releases`, then the thread-safe PHP and each extension built for it.
 
 ## Layout
 
@@ -93,13 +109,10 @@ The libraries a module needs at run time are worked out from the built module an
 The version comes from the `#define PHP_<NAME>_VERSION` in a header. The Pest suite in `tests/` must pass in
 a clean Debian.
 
-PHP 8.5 and 8.6 are not in Debian 13. Their NTS packages (`php8.5-<ext>`) are built against PHP from
-packages.sury.org, and a user needs that repository to install them. The `-zts` packages do not.
-
 ## Adding a PHP version
 
 Add a line to `php-zts/versions` (series, release, SHA-256 of the `.tar.xz` from php.net), build the
-thread-safe PHP once per CPU, then build each extension for that series:
+thread-safe PHP once per CPU and release, then build each extension for that series:
 
 ```bash
 ./php-zts/build.sh 8.5 amd64
@@ -115,16 +128,21 @@ Three workflows in `.github/workflows/` run the same scripts on GitHub's machine
 
 | Workflow | Started by | Does |
 |---|---|---|
-| `extension.yml` | a tag in an extension's repository, or by hand with an extension and a ref | builds that extension for every series in `php-zts/versions` and every CPU, then publishes |
-| `php-zts.yml` | by hand, with a series | builds the thread-safe PHP of that series for every CPU, then publishes |
+| `extension.yml` | a tag in an extension's repository, or by hand with an extension and a ref | builds that extension for every release, every series in `php-zts/versions` and every CPU, then publishes |
+| `php-zts.yml` | by hand, with a series | builds the thread-safe PHP of that series for every release and CPU, then publishes |
 | `publish.yml` | the other two | adds the new packages to the ones on `gh-pages`, signs the lists, installs the new extension packages from the result, pushes `gh-pages` |
 
-A build that fails its tests stops the release: nothing is published unless every series and CPU passed.
+Started by hand, both take a list of releases, such as `noble resolute`, and build only those; left empty
+they build every release. A package built again replaces the published file of the same name, so name the
+releases when the others are already published.
+
+A build that fails its tests stops the release: nothing is published unless every release, series and CPU
+passed.
 Publishing runs one at a time, each run starting from what the one before it pushed.
 
 The extension builds do not compile PHP. They download the thread-safe PHP for their series and CPU from the
-published repository, so a series must be published by `php-zts.yml` (or by hand) before an extension can
-be built for it.
+published repository, so a series must be published for a release by `php-zts.yml` (or by hand) before an
+extension can be built for it there.
 
 `armhf` builds run on GitHub's `arm64` machines. Where the CPU does not run 32-bit ARM code itself, the
 workflow installs an emulator first.
@@ -158,6 +176,8 @@ one to publish. `REPO=practice ./repo/practice.sh trixie <package>...` installs 
 The public half is written to `public/key.gpg`. Users install it once.
 
 ## What a user does
+
+With the codename of their system in place of `trixie`: `noble` on Ubuntu 24.04, `resolute` on Ubuntu 26.04.
 
 ```bash
 sudo install -d /etc/apt/keyrings

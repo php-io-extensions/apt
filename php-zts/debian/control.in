@@ -1,7 +1,7 @@
 Source: php@PHP_SERIES@-zts
 Section: php
 Priority: optional
-Maintainer: Project Saturn Studios, LLC <info@projectsaturnstudios.com>
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Build-Depends: debhelper-compat (= 13),
  libargon2-dev,
  libbz2-dev,

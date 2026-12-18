@@ -1,12 +1,13 @@
 #!/bin/bash
-# Downloads published packages into dist/<distro>/: fetch.sh [<pattern>]
+# Downloads published packages into dist/<release>/: fetch.sh [<pattern>]
+# RELEASE names the distribution release; trixie when unset.
 # <pattern> is an extended regular expression on the file name; without one, every published package.
 # A file already in dist/ is left as it is. Each download is checked against the checksum in the signed list.
 set -euo pipefail
 
 PATTERN="${1:-.}"
 APT_REPO_URL="${APT_REPO_URL:-https://php-io-extensions.github.io/apt}"
-DISTRO=trixie
+DISTRO="${RELEASE:-trixie}"
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 OUT="$HERE/../dist/$DISTRO"
 mkdir -p "$OUT"
