@@ -1,0 +1,41 @@
+Package: php8.4-zts
+Version: 8.4.28-1+ubuntu26.04
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 17873
+Depends: libargon2-1 (>= 0~20171227), libbz2-1.0, libc6 (>= 2.38), libcurl4t64 (>= 7.63.0), libffi8 (>= 3.4), libfreetype6 (>= 2.2.1), libgcc-s1 (>= 3.5), libgmp10 (>= 2:6.3.0+dfsg), libicu78 (>= 78.1-1~), libjpeg8 (>= 8c), libonig5 (>= 6.8.1), libpng16-16t64 (>= 1.6.46), libpq5 (>= 17~~), libreadline8t64 (>= 6.0), libsodium23 (>= 1.0.18), libsqlite3-0 (>= 3.14.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 5), libwebp7 (>= 1.5.0), libxml2-16 (>= 2.14.1), libxslt1.1 (>= 1.1.27), libzip5 (>= 1.11.1), zlib1g (>= 1:1.2.3.4)
+Provides: phpapi-20240924-zts
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4-zts/php8.4-zts_8.4.28-1+ubuntu26.04_armhf.deb
+Size: 4489146
+SHA256: d010489f4e9f4efded1c8aad5de2c217a36ee3d26cf2e134a89ecdd9ec88a925
+SHA1: fadab475b8a9e2b422f12c61d1a919b345f8e7e1
+MD5sum: 224eab5491a9f038cc7b56d073de41ef
+Description: PHP 8.4 command line interpreter, thread safe (ZTS)
+ PHP 8.4 built with Zend Thread Safety, which extensions such as parallel
+ need. It is installed under /opt/php8.4-zts and is run as php8.4-zts, so it
+ sits beside the php8.4 packages of the distribution without replacing them.
+ .
+ Its configuration is in /etc/php-zts/8.4.
+
+Package: php8.4-zts-dev
+Source: php8.4-zts
+Version: 8.4.28-1+ubuntu26.04
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 6972
+Depends: php8.4-zts (= 8.4.28-1+ubuntu26.04), autoconf, file, g++, gcc, libc6-dev, make, pkgconf
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4-zts/php8.4-zts-dev_8.4.28-1+ubuntu26.04_armhf.deb
+Size: 781904
+SHA256: 5528c3e77031b088ff65a4c9303d57d6f62c9b160066d7497ded279626da0513
+SHA1: ab5db4dbc5548a22e05fcd31b674ebec76f2ce4d
+MD5sum: ff3314f95d4be20f1b437b3b682842bc
+Description: Files for building extensions for PHP 8.4 ZTS
+ The headers of PHP 8.4 built with Zend Thread Safety, with phpize and
+ php-config, run as phpize8.4-zts and php-config8.4-zts.
+

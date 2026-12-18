@@ -1,0 +1,46 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: php-io-extensions
+Label: php-io-extensions
+Codename: noble
+Date: Fri, 18 Dec 2026 12:34:14 UTC
+Architectures: amd64 arm64 armhf
+Components: main
+MD5Sum:
+ e5285e9ed47fa4c4070bf15a27956e39 2153 main/binary-amd64/Packages
+ f8cd03b667f6ca9b4575123e1ce4bcd3 1051 main/binary-amd64/Packages.gz
+ 8703b323c96eede2fff628b0fd6c3704 87 main/binary-amd64/Release
+ 4804cf80743200b74689a0987cff80d1 2153 main/binary-arm64/Packages
+ 4318cc96bb1988c93afa868f9dcf0b94 1053 main/binary-arm64/Packages.gz
+ ff93aa0ac750a111f33faf6a93b932c1 87 main/binary-arm64/Release
+ e30a1cc9f1fa8eff04c851af5af4efcf 2155 main/binary-armhf/Packages
+ e73270fe5b735e6a345974f760b9597d 1051 main/binary-armhf/Packages.gz
+ 61a66f2b5188b64021387f1a7ec1e34b 87 main/binary-armhf/Release
+SHA1:
+ 168dd79d4e61f4f16b0008cf17831e2bbe03eb44 2153 main/binary-amd64/Packages
+ 2e6fa1b129b98a3eac1fbf6d9f8f3d8b6d2930b4 1051 main/binary-amd64/Packages.gz
+ 51650e3e3659fde3eeb266f331ac20d69d711ff1 87 main/binary-amd64/Release
+ c9b82d96c4f25c09fcd75057f8f6925396eac2b1 2153 main/binary-arm64/Packages
+ 2d738ca2521a3ff5906454b91383d21f9e08ee85 1053 main/binary-arm64/Packages.gz
+ 10731930a979c31648c235d528e9ab15a3ed65c2 87 main/binary-arm64/Release
+ 6d81bcd36284a4c234e9012a22a22bb80205a50a 2155 main/binary-armhf/Packages
+ aef8fb0c59b5f0e1881db02bcdf1a744d3b1448c 1051 main/binary-armhf/Packages.gz
+ 5a924ca8c15ca91666affae0d96d5122e5305f06 87 main/binary-armhf/Release
+SHA256:
+ 7af6c24ed62446ea2fce2784236b0e04ecf60ec2e5c64b3c729f4c926c60543a 2153 main/binary-amd64/Packages
+ 82bfa3e6c4c6c1b37e2eb38550b3dda00c5e44de00d73aed0159227abbad9077 1051 main/binary-amd64/Packages.gz
+ 483084d9fa6898eadc06689fbf7e5a70b88e48ac59c96dda92db19b23972b904 87 main/binary-amd64/Release
+ 51c52a29a58b0a718ba5f2949b885aae95aa60289a3994427e1091775bd80d4b 2153 main/binary-arm64/Packages
+ 8887cf1befe9c31843c2795fd7bc254a5a0a49822c612cdb551dc85db0ee76b6 1053 main/binary-arm64/Packages.gz
+ 1bdd4a4a5f61c30eb98fc634f8b49241de05491fe27ae4072cddfecfd2754c89 87 main/binary-arm64/Release
+ 9f0fe9f86013c9d749414e8b4186d4788304f1010cba468e70ba251c0f37f85d 2155 main/binary-armhf/Packages
+ ab0795ee98ee73712dd2fb26f2315bc7a1a8e120d60ae80b1fb29b1cca6f5376 1051 main/binary-armhf/Packages.gz
+ 88b49417ce03a4467afc1bab6e328a7ec253630887dfd2447ecdf51cb57186c2 87 main/binary-armhf/Release
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQQXx6C51OnZyrr3oU4eQJvu9CEVjAUCayUoRgAKCRAeQJvu9CEV
+jGmFAP4vFSUzfrS8i90dIyoLKylzr1YEwSaKrgROn6/oB/juPwEA0sviJ4oBr8hT
+tvOmYqemH3AjNOX59uwnsG0Oc3IfjQo=
+=vcbY
+-----END PGP SIGNATURE-----
