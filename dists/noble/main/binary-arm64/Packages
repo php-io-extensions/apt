@@ -39,3 +39,44 @@ Description: Files for building extensions for PHP 8.4 ZTS
  The headers of PHP 8.4 built with Zend Thread Safety, with phpize and
  php-config, run as phpize8.4-zts and php-config8.4-zts.
 
+Package: php8.5-zts
+Version: 8.5.14-1+ubuntu24.04
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 26911
+Depends: libargon2-1 (>= 0~20171227), libbz2-1.0, libc6 (>= 2.38), libcurl4t64 (>= 7.63.0), libffi8 (>= 3.4), libfreetype6 (>= 2.2.1), libgcc-s1 (>= 3.0), libgmp10 (>= 2:6.3.0+dfsg), libicu74 (>= 74.1-1~), libjpeg8 (>= 8c), libonig5 (>= 6.8.1), libpng16-16t64 (>= 1.6.2), libpq5 (>= 14~beta2), libreadline8t64 (>= 6.0), libsodium23 (>= 1.0.18), libsqlite3-0 (>= 3.43.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 5), libwebp7 (>= 1.3.2), libxml2 (>= 2.9.0), libxslt1.1 (>= 1.1.27), libzip4t64 (>= 1.7.0), zlib1g (>= 1:1.1.4)
+Provides: phpapi-20250925-zts
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.5-zts/php8.5-zts_8.5.14-1+ubuntu24.04_arm64.deb
+Size: 5463116
+SHA256: 96134f88b93032c7f1697b94fa9d214fb03898c39ab22f01cd94591ca9e978da
+SHA1: 00a3a01d032a5a68910bae368fe017351e7d1439
+MD5sum: 991fecf6687b9b94955080455238599e
+Description: PHP 8.5 command line interpreter, thread safe (ZTS)
+ PHP 8.5 built with Zend Thread Safety, which extensions such as parallel
+ need. It is installed under /opt/php8.5-zts and is run as php8.5-zts, so it
+ sits beside the php8.5 packages of the distribution without replacing them.
+ .
+ Its configuration is in /etc/php-zts/8.5.
+
+Package: php8.5-zts-dev
+Source: php8.5-zts
+Version: 8.5.14-1+ubuntu24.04
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 8943
+Depends: php8.5-zts (= 8.5.14-1+ubuntu24.04), autoconf, file, g++, gcc, libc6-dev, make, pkgconf
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.5-zts/php8.5-zts-dev_8.5.14-1+ubuntu24.04_arm64.deb
+Size: 813866
+SHA256: 8a7b86a2444b68ef48aa45edf8ba6f7ede2dbd8d5de76690536eac03c5feec7a
+SHA1: e19f42115db1c486b5494eaf54d4de391f406ea8
+MD5sum: 7032caaa93f6fdecbd51bc5e4cab2628
+Description: Files for building extensions for PHP 8.5 ZTS
+ The headers of PHP 8.5 built with Zend Thread Safety, with phpize and
+ php-config, run as phpize8.5-zts and php-config8.5-zts.
+
