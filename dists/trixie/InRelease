@@ -4,43 +4,43 @@ Hash: SHA512
 Origin: php-io-extensions
 Label: php-io-extensions
 Codename: trixie
-Date: Fri, 18 Dec 2026 05:01:53 UTC
+Date: Fri, 18 Dec 2026 05:35:53 UTC
 Architectures: amd64 arm64 armhf
 Components: main
 MD5Sum:
- c9ea11ae668fb588047cc913a647b46a 10782 main/binary-amd64/Packages
- f5e6e8663c4af65ad07f13dccbeea333 2551 main/binary-amd64/Packages.gz
+ c6d7041d20bff6536d5e1ffc331083bb 15468 main/binary-amd64/Packages
+ 860bae62c978cfe574d5b919001e9de6 3339 main/binary-amd64/Packages.gz
  8703b323c96eede2fff628b0fd6c3704 87 main/binary-amd64/Release
- 05a546133dc47ca5d7a97fdbb22c4046 10782 main/binary-arm64/Packages
- 0251f58b2e9ed583254833ffdec8efd4 2552 main/binary-arm64/Packages.gz
+ db27f1ae9bcd2db31b3ceed6230de114 15465 main/binary-arm64/Packages
+ 5e5877af677e7648202b271f322e99d7 3347 main/binary-arm64/Packages.gz
  ff93aa0ac750a111f33faf6a93b932c1 87 main/binary-arm64/Release
- c5a55ddc218f27cb7524f4b276e6198f 10788 main/binary-armhf/Packages
- 0085a309707cc916db62474e4d024601 2555 main/binary-armhf/Packages.gz
+ f4f35215d3af48135c535313c05dd93d 15468 main/binary-armhf/Packages
+ ec411e8390e7e21cd4cf869293a659e0 3342 main/binary-armhf/Packages.gz
  61a66f2b5188b64021387f1a7ec1e34b 87 main/binary-armhf/Release
 SHA1:
- 2eb5a58e244cab53ba6c069651f64702e715475c 10782 main/binary-amd64/Packages
- 3515f7f3b8949d29123f9035330a4fe673274823 2551 main/binary-amd64/Packages.gz
+ 9e5e9ccec3e77964495b8c6c7000e514ef39250d 15468 main/binary-amd64/Packages
+ 69ec7e6b2edc81e24eeb0198971511b3b485629e 3339 main/binary-amd64/Packages.gz
  51650e3e3659fde3eeb266f331ac20d69d711ff1 87 main/binary-amd64/Release
- ece77b930a94a1c29ef6f9ba8c72ce64e275335d 10782 main/binary-arm64/Packages
- cbbdab82fd351920911bd632d9bde9b53c472eff 2552 main/binary-arm64/Packages.gz
+ 10b191d814f749ac01aea2699abb7d6fcd9965a5 15465 main/binary-arm64/Packages
+ e199a0d833306689418d92b54e9a41241aa11a4a 3347 main/binary-arm64/Packages.gz
  10731930a979c31648c235d528e9ab15a3ed65c2 87 main/binary-arm64/Release
- 2335dbae45452e7dbec70fbf3e73ce5432c1c62a 10788 main/binary-armhf/Packages
- bad35fb95a35063a5547c31d733cdba9354ed831 2555 main/binary-armhf/Packages.gz
+ 8ad352da102804266c0114e5206dacab995708ef 15468 main/binary-armhf/Packages
+ 16f0f974169d2dff75de87fc8d85c905af5deeb5 3342 main/binary-armhf/Packages.gz
  5a924ca8c15ca91666affae0d96d5122e5305f06 87 main/binary-armhf/Release
 SHA256:
- 0c842966d59a9562c870138e60fb156bc07b5a477b89f5d48d3c97939947af0f 10782 main/binary-amd64/Packages
- 709f435e38aaf7ec47ea1d6d022bcf80d031463a801b7e83c5d9c6f4168fdcb7 2551 main/binary-amd64/Packages.gz
+ 0e5b38b029f1b4bd1dcdd66c5818720cda3ce8a6f74f3d5d40de6c319ed8f0d7 15468 main/binary-amd64/Packages
+ d7e44f473a9fc8d59931817748afb728cf2cbaa0b040cfe09c96d9a4650279b6 3339 main/binary-amd64/Packages.gz
  483084d9fa6898eadc06689fbf7e5a70b88e48ac59c96dda92db19b23972b904 87 main/binary-amd64/Release
- 8f259a99d168484e31ea782e5d8a6bf8be518dfe27508f45ed5534feee8fa978 10782 main/binary-arm64/Packages
- 4bf78632874888ea3236b6f6e68334a160b84353f193dc71313d1654b4ec7e60 2552 main/binary-arm64/Packages.gz
+ 4d12ec15659d8a47b604d0cda7671742be52218ad780afb68eaa080f34fca13f 15465 main/binary-arm64/Packages
+ 39b821c0be4cc6f3fb551f8d8d4587d8c0cd03038307fc3dfe02e19a5960b6bf 3347 main/binary-arm64/Packages.gz
  1bdd4a4a5f61c30eb98fc634f8b49241de05491fe27ae4072cddfecfd2754c89 87 main/binary-arm64/Release
- 9c232605f0e5e5231bf3a584a0f8446354da0728629afc64e50f5fc7c1e424f7 10788 main/binary-armhf/Packages
- c8b74188feb06af840b144489b063b8a83f3bc20df30afbf6f4624eb932840ae 2555 main/binary-armhf/Packages.gz
+ 709c8e71ef48204cb9ce7c77ae4e189da0294a30d3c683e4b1845634b91a5252 15468 main/binary-armhf/Packages
+ 62ac174c2efd524129bf8736d2fe1b5172cb9fc01dda1fc0194d48f47390a601 3342 main/binary-armhf/Packages.gz
  88b49417ce03a4467afc1bab6e328a7ec253630887dfd2447ecdf51cb57186c2 87 main/binary-armhf/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQXx6C51OnZyrr3oU4eQJvu9CEVjAUCayS+QQAKCRAeQJvu9CEV
-jBVCAP4vxRc6lTvTd/VZQqTU57mOEOeNkcZ928q8+Grs27UnAwD9GqgpqzwbuSM+
-W93NDLOUPPYEj54xpRdXAKYC4FV5FgM=
-=Lezs
+iHUEARYKAB0WIQQXx6C51OnZyrr3oU4eQJvu9CEVjAUCayTGOQAKCRAeQJvu9CEV
+jEDdAP9vpRpNJ9i2izJq7vwQiFKUuQkE87VrUkehslz6FljrGwEAkQmflk0u/lH5
+Wv/zvVBIZg6Te/Y5JnuZmrhgnXdXzQ8=
+=dd0+
 -----END PGP SIGNATURE-----

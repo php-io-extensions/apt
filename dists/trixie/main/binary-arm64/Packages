@@ -16,6 +16,24 @@ MD5sum: e9503393bbcddd43d2e318fcb6f23af7
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.4
  The epoll extension, compiled for PHP 8.4 and enabled on install.
 
+Package: php8.4-multicurl
+Source: php-multicurl
+Version: 0.12.0-1+deb13
+Architecture: arm64
+Maintainer: Project Saturn Studios, LLC <info@projectsaturnstudios.com>
+Installed-Size: 89
+Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.17), php8.4-curl
+Homepage: https://github.com/php-io-extensions/multicurl
+Priority: optional
+Section: php
+Filename: pool/main/p/php-multicurl/php8.4-multicurl_0.12.0-1+deb13_arm64.deb
+Size: 10264
+SHA256: 7b80d93df7631fa0a95cf049a852b93395447e1584456ead3fccaee8c90cf76e
+SHA1: e393f6e5c39fa859c1dee8af95237c59521b2d42
+MD5sum: aeec2a261a1b757462acfec3e507bbfb
+Description: libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles, for PHP 8.4
+ The multicurl extension, compiled for PHP 8.4 and enabled on install.
+
 Package: php8.4-zts
 Version: 8.4.28-1+deb13
 Architecture: arm64
@@ -75,6 +93,24 @@ MD5sum: 6c5498912a7b4a087132228d54cdba62
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.4, thread safe (ZTS)
  The epoll extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
+Package: php8.4-zts-multicurl
+Source: php-multicurl
+Version: 0.12.0-1+deb13
+Architecture: arm64
+Maintainer: Project Saturn Studios, LLC <info@projectsaturnstudios.com>
+Installed-Size: 88
+Depends: phpapi-20240924-zts, libc6 (>= 2.17)
+Homepage: https://github.com/php-io-extensions/multicurl
+Priority: optional
+Section: php
+Filename: pool/main/p/php-multicurl/php8.4-zts-multicurl_0.12.0-1+deb13_arm64.deb
+Size: 9880
+SHA256: 4f1b0bb7984d43e9d49a406b918672002b2d9d91c469c245be998a6c9498b2ea
+SHA1: 5fa26ad973a71777621314acafe51d8e24fefb33
+MD5sum: 9201b063272da9f027d0f7e9dab663b7
+Description: libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles, for PHP 8.4, thread safe (ZTS)
+ The multicurl extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
+
 Package: php8.5-epoll
 Source: php-epoll
 Version: 0.12.0-1+deb13
@@ -92,6 +128,24 @@ SHA1: 1128e49f4dd59fb6e1c5b56bf49779b9e2f73bde
 MD5sum: 18dea2992808268f8534da63d9bb7656
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.5
  The epoll extension, compiled for PHP 8.5 and enabled on install.
+
+Package: php8.5-multicurl
+Source: php-multicurl
+Version: 0.12.0-1+deb13
+Architecture: arm64
+Maintainer: Project Saturn Studios, LLC <info@projectsaturnstudios.com>
+Installed-Size: 89
+Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.17), php8.5-curl
+Homepage: https://github.com/php-io-extensions/multicurl
+Priority: optional
+Section: php
+Filename: pool/main/p/php-multicurl/php8.5-multicurl_0.12.0-1+deb13_arm64.deb
+Size: 10264
+SHA256: b8cbce32a63940e4e03614208543a87f04afb483af556d31d6d3a5f8f28fe7b7
+SHA1: 9532576b998a0de6d492fd8cc72ff910cc1a3369
+MD5sum: acd863e0b6805f0b52223d1bec16ba76
+Description: libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles, for PHP 8.5
+ The multicurl extension, compiled for PHP 8.5 and enabled on install.
 
 Package: php8.5-zts
 Version: 8.5.14-1+deb13
@@ -152,6 +206,24 @@ MD5sum: ca3ae41dedaf2a73e0d7b50f444b849d
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.5, thread safe (ZTS)
  The epoll extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
+Package: php8.5-zts-multicurl
+Source: php-multicurl
+Version: 0.12.0-1+deb13
+Architecture: arm64
+Maintainer: Project Saturn Studios, LLC <info@projectsaturnstudios.com>
+Installed-Size: 88
+Depends: phpapi-20250925-zts, libc6 (>= 2.17)
+Homepage: https://github.com/php-io-extensions/multicurl
+Priority: optional
+Section: php
+Filename: pool/main/p/php-multicurl/php8.5-zts-multicurl_0.12.0-1+deb13_arm64.deb
+Size: 9876
+SHA256: 19b06d39a95d046dc8edb8ef7b29fff1a5cfe5812555fd4690cb0da2d9153624
+SHA1: 19b76b7475fef9399c85d41f14e38aeb6654adbd
+MD5sum: 732c1b4ecb2f8142bb0275f31eea0098
+Description: libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles, for PHP 8.5, thread safe (ZTS)
+ The multicurl extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
+
 Package: php8.6-epoll
 Source: php-epoll
 Version: 0.12.0-1+deb13
@@ -169,6 +241,24 @@ SHA1: 6c6f835ff9a86900aad211ab7d993378bb679838
 MD5sum: 6a12ef1fbfce07488a0cfe5fdbfc19a2
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.6
  The epoll extension, compiled for PHP 8.6 and enabled on install.
+
+Package: php8.6-multicurl
+Source: php-multicurl
+Version: 0.12.0-1+deb13
+Architecture: arm64
+Maintainer: Project Saturn Studios, LLC <info@projectsaturnstudios.com>
+Installed-Size: 89
+Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.17), php8.6-curl
+Homepage: https://github.com/php-io-extensions/multicurl
+Priority: optional
+Section: php
+Filename: pool/main/p/php-multicurl/php8.6-multicurl_0.12.0-1+deb13_arm64.deb
+Size: 10284
+SHA256: 79db263a7f2227aeb4b3da610d00d436183765089b4132f9ad08b633bdd3b976
+SHA1: 8ba70952a1ddc2018af282b3d1e988a2b704b28d
+MD5sum: 16a48ee0119a6ca5b222f23d18bfdfdb
+Description: libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles, for PHP 8.6
+ The multicurl extension, compiled for PHP 8.6 and enabled on install.
 
 Package: php8.6-zts
 Version: 8.6.1-1+deb13
@@ -228,4 +318,22 @@ SHA1: 7a748e121e740c06de5c1ac0fb489543b777e90b
 MD5sum: c178b26105f5d0956a82205b51e7f11e
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.6, thread safe (ZTS)
  The epoll extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
+
+Package: php8.6-zts-multicurl
+Source: php-multicurl
+Version: 0.12.0-1+deb13
+Architecture: arm64
+Maintainer: Project Saturn Studios, LLC <info@projectsaturnstudios.com>
+Installed-Size: 88
+Depends: phpapi-20261112-zts, libc6 (>= 2.17)
+Homepage: https://github.com/php-io-extensions/multicurl
+Priority: optional
+Section: php
+Filename: pool/main/p/php-multicurl/php8.6-zts-multicurl_0.12.0-1+deb13_arm64.deb
+Size: 9824
+SHA256: fc45c36426837abda48a1783b2b8287540c44eb4ff11c4328999aa5dd48b661d
+SHA1: 16d23d76824920c6355323e5aad5cfec816b6918
+MD5sum: bcb9a457ce1d7546133f623f917b2267
+Description: libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles, for PHP 8.6, thread safe (ZTS)
+ The multicurl extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
