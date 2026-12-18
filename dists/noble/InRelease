@@ -4,7 +4,7 @@ Hash: SHA512
 Origin: php-io-extensions
 Label: php-io-extensions
 Codename: noble
-Date: Fri, 18 Dec 2026 16:22:05 UTC
+Date: Fri, 18 Dec 2026 16:34:26 UTC
 Architectures: amd64 arm64 armhf
 Components: main
 MD5Sum:
@@ -39,8 +39,8 @@ SHA256:
  88b49417ce03a4467afc1bab6e328a7ec253630887dfd2447ecdf51cb57186c2 87 main/binary-armhf/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQXx6C51OnZyrr3oU4eQJvu9CEVjAUCayVdrQAKCRAeQJvu9CEV
-jHtMAP9VaEX6jB4oZ31rUNQnjd3c8b6ug6g6P4APyG2X3X2xDwEAny0a+v2krp8M
-wN6b73myBMEda24MysgMs2U/Gj7FfQc=
-=hUwO
+iHUEARYKAB0WIQQXx6C51OnZyrr3oU4eQJvu9CEVjAUCayVgkgAKCRAeQJvu9CEV
+jDvkAP90fbxcbDLWBa7iTcKZfQlsHtNBy7O3p+kRb46CcD6GRwD9HHzyNc/exOOy
+fZ/roC0ED4slPlT+rCQbqkfXxf7WMAA=
+=CPKu
 -----END PGP SIGNATURE-----

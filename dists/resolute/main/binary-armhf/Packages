@@ -16,6 +16,24 @@ MD5sum: 926ff7abac9f5b2ca731193a5d60debc
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.4
  The epoll extension, compiled for PHP 8.4 and enabled on install.
 
+Package: php8.4-multicurl
+Source: php-multicurl
+Version: 0.12.0-1+ubuntu26.04
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 88
+Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.15), php8.4-curl
+Homepage: https://github.com/php-io-extensions/multicurl
+Priority: optional
+Section: php
+Filename: pool/main/p/php-multicurl/php8.4-multicurl_0.12.0-1+ubuntu26.04_armhf.deb
+Size: 9808
+SHA256: b05d5976aa0a9cfa6014cf96bdde26dd433997f1bad4d74308a1f140b2d3d06c
+SHA1: 6f175b907f720ef83f1c97931e8d19d12f6c1a4b
+MD5sum: 9a261685d744a6a52e7679aecbb0389d
+Description: libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles, for PHP 8.4
+ The multicurl extension, compiled for PHP 8.4 and enabled on install.
+
 Package: php8.4-zts
 Version: 8.4.28-1+ubuntu26.04
 Architecture: armhf
@@ -223,6 +241,24 @@ SHA1: a614cab4971ab7217bcf0a4f793b8e0c456c50d8
 MD5sum: a70d66ce06ea3f62bfdf594d6bfb4c17
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.6
  The epoll extension, compiled for PHP 8.6 and enabled on install.
+
+Package: php8.6-multicurl
+Source: php-multicurl
+Version: 0.12.0-1+ubuntu26.04
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 88
+Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.15), php8.6-curl
+Homepage: https://github.com/php-io-extensions/multicurl
+Priority: optional
+Section: php
+Filename: pool/main/p/php-multicurl/php8.6-multicurl_0.12.0-1+ubuntu26.04_armhf.deb
+Size: 9812
+SHA256: 590fecabd7add14131a01a3342ff7fd00c46c016efb5c66c02d174affa5cb907
+SHA1: 93195371f18365f1de6e3294f0ca29d1c833ac9b
+MD5sum: d1b0b594e0a17cbe8c3a8e50dae4c476
+Description: libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles, for PHP 8.6
+ The multicurl extension, compiled for PHP 8.6 and enabled on install.
 
 Package: php8.6-zts
 Version: 8.6.1-1+ubuntu26.04

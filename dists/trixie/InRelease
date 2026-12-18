@@ -4,7 +4,7 @@ Hash: SHA512
 Origin: php-io-extensions
 Label: php-io-extensions
 Codename: trixie
-Date: Fri, 18 Dec 2026 16:22:05 UTC
+Date: Fri, 18 Dec 2026 16:34:27 UTC
 Architectures: amd64 arm64 armhf
 Components: main
 MD5Sum:
@@ -39,8 +39,8 @@ SHA256:
  88b49417ce03a4467afc1bab6e328a7ec253630887dfd2447ecdf51cb57186c2 87 main/binary-armhf/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQXx6C51OnZyrr3oU4eQJvu9CEVjAUCayVdrQAKCRAeQJvu9CEV
-jIuHAP4+o6TmyXOZTb1khQxRPRclzyK0uMF48UA93fLHReEjkgEAiUSmQhS7uh7i
-3XTntXLIoWH1Wxw3CiR+3IIJeV3ldA0=
-=IqQw
+iHUEARYKAB0WIQQXx6C51OnZyrr3oU4eQJvu9CEVjAUCayVgkwAKCRAeQJvu9CEV
+jCzjAQCF+Pm0lpO9NanTvKhFFe6k3ns3bivwWfXxYsR1Aj8kBAD/dPpSIiW4uwCR
+iWQyZe9zn3/zwnZRWC6ATHVDkyGj+gw=
+=SnPp
 -----END PGP SIGNATURE-----

@@ -16,6 +16,24 @@ MD5sum: 529e0a77d8ed5de9beaac48137307f6d
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.4
  The epoll extension, compiled for PHP 8.4 and enabled on install.
 
+Package: php8.4-multicurl
+Source: php-multicurl
+Version: 0.12.0-1+ubuntu26.04
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 89
+Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.17), php8.4-curl
+Homepage: https://github.com/php-io-extensions/multicurl
+Priority: optional
+Section: php
+Filename: pool/main/p/php-multicurl/php8.4-multicurl_0.12.0-1+ubuntu26.04_arm64.deb
+Size: 11234
+SHA256: 9c11d8697612feefccf36c75db1cbc113c9efde2e4948a62857d20170d38a40f
+SHA1: fd4994423a5a7b3b3927064093da6d2f446092c4
+MD5sum: 955b77b41ebaf57c2db812b13658e88f
+Description: libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles, for PHP 8.4
+ The multicurl extension, compiled for PHP 8.4 and enabled on install.
+
 Package: php8.4-zts
 Version: 8.4.28-1+ubuntu26.04
 Architecture: arm64
@@ -223,6 +241,24 @@ SHA1: 09c6da870be24f77758d766e687c846d736fbba2
 MD5sum: 0192e78ba048f4efb647871cdeb64b89
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.6
  The epoll extension, compiled for PHP 8.6 and enabled on install.
+
+Package: php8.6-multicurl
+Source: php-multicurl
+Version: 0.12.0-1+ubuntu26.04
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 89
+Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.17), php8.6-curl
+Homepage: https://github.com/php-io-extensions/multicurl
+Priority: optional
+Section: php
+Filename: pool/main/p/php-multicurl/php8.6-multicurl_0.12.0-1+ubuntu26.04_arm64.deb
+Size: 11246
+SHA256: e72830f781439065eff9960054316529bcd69171bce009a399d2507ce512b67e
+SHA1: 9c91b2ca19338e1d1014142cc013343515feed36
+MD5sum: 53f22f398953d7bce44b97acea59a40d
+Description: libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles, for PHP 8.6
+ The multicurl extension, compiled for PHP 8.6 and enabled on install.
 
 Package: php8.6-zts
 Version: 8.6.1-1+ubuntu26.04
