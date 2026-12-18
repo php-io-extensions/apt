@@ -1,0 +1,80 @@
+# Adds the packages a build uploaded to the ones already published, signs the lists and pushes gh-pages.
+name: Publish
+
+on:
+  workflow_call:
+    secrets:
+      APT_SIGNING_KEY:
+        required: true
+
+# One at a time: each run starts from the packages the run before it published
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check out the published repository
+        uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: site
+
+      - name: Collect the new packages
+        uses: actions/download-artifact@v4
+        with:
+          pattern: packages-*
+          path: dist/trixie
+          merge-multiple: true
+
+      - name: List the new extension packages
+        id: new
+        run: |
+          names="$(find dist/trixie -name '*_amd64.deb' -exec basename {} \; | sed 's/_.*//' | grep -Ev -- '-zts(-dev)?$' | sort | tr '\n' ' ' || true)"
+          echo "extensions=$names" >> "$GITHUB_OUTPUT"
+
+      # A package built in this run replaces the published file of the same name; the rest are kept
+      - name: Add the published packages
+        run: find site/pool -name '*.deb' -exec cp -n {} dist/trixie/ \;
+
+      - name: Build and sign the repository
+        env:
+          DOCKER_CONTEXT_NAME: default
+          APT_SIGNING_KEY: ${{ secrets.APT_SIGNING_KEY }}
+        run: |
+          umask 077
+          printf '%s\n' "$APT_SIGNING_KEY" > "$RUNNER_TEMP/key.asc"
+          ./repo/build.sh "$RUNNER_TEMP/key.asc"
+          rm -f "$RUNNER_TEMP/key.asc"
+
+      - name: Install the new packages from the signed repository
+        if: steps.new.outputs.extensions != ''
+        env:
+          DOCKER_CONTEXT_NAME: default
+          PLATFORMS: linux/amd64
+          EXTENSIONS: ${{ steps.new.outputs.extensions }}
+        run: |
+          read -ra names <<< "$EXTENSIONS"
+          ./repo/practice.sh trixie "${names[@]}"
+
+      - name: Push gh-pages
+        run: |
+          find site -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -a public/. site/
+          touch site/.nojekyll
+          cd site
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing changed"
+            exit 0
+          fi
+          git commit -m "Publish ${GITHUB_WORKFLOW}: ${{ github.run_id }}"
+          git push

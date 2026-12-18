@@ -1,0 +1,50 @@
+# Builds the thread-safe PHP of one series for every CPU, then publishes it.
+# Run by hand after php-zts/versions names a new release for that series.
+name: PHP ZTS
+run-name: PHP ${{ inputs.series }} ZTS
+
+on:
+  workflow_dispatch:
+    inputs:
+      series:
+        description: PHP series listed in php-zts/versions, such as 8.4
+        required: true
+
+jobs:
+  build:
+    name: ${{ matrix.arch }}
+    runs-on: ${{ matrix.arch == 'amd64' && 'ubuntu-24.04' || 'ubuntu-24.04-arm' }}
+    strategy:
+      fail-fast: false
+      matrix:
+        arch: [amd64, arm64, armhf]
+    steps:
+      - uses: actions/checkout@v4
+
+      # An arm64 CPU that also runs 32-bit ARM code needs nothing; one that does not gets an emulator
+      - name: Make 32-bit ARM containers runnable
+        if: matrix.arch == 'armhf'
+        run: |
+          if ! docker run --rm --platform linux/arm/v7 debian:trixie true; then
+            docker run --rm --privileged tonistiigi/binfmt --install arm
+            docker run --rm --platform linux/arm/v7 debian:trixie true
+          fi
+
+      - name: Build and test
+        env:
+          DOCKER_CONTEXT_NAME: default
+          SERIES: ${{ inputs.series }}
+        run: ./php-zts/build.sh "$SERIES" "${{ matrix.arch }}"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: packages-${{ matrix.arch }}
+          path: dist/trixie/*.deb
+          if-no-files-found: error
+
+  publish:
+    needs: build
+    permissions:
+      contents: write
+    uses: ./.github/workflows/publish.yml
+    secrets: inherit

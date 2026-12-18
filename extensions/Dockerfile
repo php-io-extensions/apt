@@ -5,11 +5,12 @@
 ARG DEBIAN=trixie
 
 FROM debian:${DEBIAN} AS build
-ARG PHP_SERIES PACKAGE_VERSION BUILD_DATE
+ARG PHP_SERIES PACKAGE_VERSION BUILD_DATE BUILD_DEPENDS
 ENV DEBIAN_FRONTEND=noninteractive
 COPY --from=zts php${PHP_SERIES}-zts*.deb /zts/
-RUN apt-get update && apt-get install -y --no-install-recommends \
-      build-essential debhelper dh-php "php${PHP_SERIES}-cli" "php${PHP_SERIES}-dev" /zts/*.deb
+COPY php-source.sh /php-source.sh
+RUN sh /php-source.sh "${PHP_SERIES}" && apt-get install -y --no-install-recommends \
+      build-essential debhelper dh-php "php${PHP_SERIES}-cli" "php${PHP_SERIES}-dev" /zts/*.deb ${BUILD_DEPENDS}
 COPY --from=source . /build/src
 WORKDIR /build/src
 COPY debian.php /build/
@@ -23,10 +24,10 @@ ARG PHP_SERIES
 ENV DEBIAN_FRONTEND=noninteractive COMPOSER_ALLOW_SUPERUSER=1
 COPY --from=zts php${PHP_SERIES}-zts_*.deb /zts/
 COPY --from=build /out /out
-COPY test.sh /test.sh
+COPY test.sh php-source.sh /
 COPY --from=source . /src
 WORKDIR /src
-RUN apt-get update && apt-get install -y --no-install-recommends "php${PHP_SERIES}-cli" /zts/*.deb /out/*.deb
+RUN sh /php-source.sh "${PHP_SERIES}" && apt-get install -y --no-install-recommends "php${PHP_SERIES}-cli" /zts/*.deb /out/*.deb
 RUN sh /test.sh "${PHP_SERIES}" && touch /passed
 
 FROM scratch AS packages

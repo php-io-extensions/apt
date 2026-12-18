@@ -35,6 +35,8 @@ panel). Distribution: Debian 13 (`trixie`).
 | `php-zts/` | Builds `php<series>-zts` and `-dev`. `versions` names the PHP release and its checksum for each series |
 | `extensions/` | Builds any extension's two packages from the `composer.json` it already has for PIE |
 | `repo/build.sh` | Turns everything in `dist/` into a signed repository folder, `public/` |
+| `repo/fetch.sh` | Downloads published packages into `dist/`, checked against the signed lists |
+| `.github/workflows/` | The same steps on GitHub, started by a tag |
 | `repo/practice.sh` | Serves `public/` and installs packages from it on all three CPUs |
 | `dist/<distro>/` | Built packages. Not in git: rebuildable, but PHP takes a while |
 | `public/` | The repository folder that gets hosted. Not in git |
@@ -80,9 +82,11 @@ Then rebuild the repository, check it, and publish `public/`:
 configure options that take no value, and `description`. It reads the version from the `#define
 PHP_<NAME>_VERSION` in a header. The Pest suite in `tests/` must pass in a clean Debian.
 
-An extension that links a system library (cairo, gtk, ffmpeg …) also needs that library's `-dev` package
-in the build container and its runtime package in the test container. The build fails at `configure` until
-they are listed.
+An extension that links a system library (cairo, gtk, ffmpeg …) lists that library's `-dev` package in
+`extensions/build-depends/<repository name>`, one a line. The build fails at `configure` until it is listed.
+
+PHP 8.5 and 8.6 are not in Debian 13. Their NTS packages (`php8.5-<ext>`) are built against PHP from
+packages.sury.org, and a user needs that repository to install them. The `-zts` packages do not.
 
 ## Adding a PHP version
 
@@ -97,6 +101,44 @@ thread-safe PHP once per CPU, then build each extension for that series:
 The same command rebuilds `php8.4-zts` on a newer 8.4 release after its line in `versions` changes.
 Extensions are not rebuilt for that.
 
+## Releasing from a tag, on GitHub
+
+Three workflows in `.github/workflows/` run the same scripts on GitHub's machines:
+
+| Workflow | Started by | Does |
+|---|---|---|
+| `extension.yml` | a tag in an extension's repository, or by hand with an extension and a ref | builds that extension for every series in `php-zts/versions` and every CPU, then publishes |
+| `php-zts.yml` | by hand, with a series | builds the thread-safe PHP of that series for every CPU, then publishes |
+| `publish.yml` | the other two | adds the new packages to the ones on `gh-pages`, signs the lists, installs the new extension packages from the result, pushes `gh-pages` |
+
+A build that fails its tests stops the release: nothing is published unless every series and CPU passed.
+Publishing runs one at a time, each run starting from what the one before it pushed.
+
+The extension builds do not compile PHP. They download the thread-safe PHP for their series and CPU from the
+published repository, so a series must be published by `php-zts.yml` (or by hand) before an extension can
+be built for it.
+
+`armhf` builds run on GitHub's `arm64` machines. Where the CPU does not run 32-bit ARM code itself, the
+workflow installs an emulator first.
+
+### Set up once
+
+- **`APT_SIGNING_KEY`**, a secret on this repository: the whole contents of the secret key file.
+- **`APT_DISPATCH_TOKEN`**, an organization secret available to the extension repositories: a fine-grained
+  personal access token for `php-io-extensions/apt` with "Contents: read and write", which is what lets
+  another repository start a workflow here.
+- In **Settings → Actions → General → Workflow permissions**, workflows need "Read and write permissions",
+  for the push to `gh-pages`.
+
+### Per extension
+
+Copy `extensions/tag-workflow.yml` to `.github/workflows/apt.yml` in the extension's repository. From then
+on, pushing a tag such as `v0.12.1` there builds and publishes that version.
+
+If the extension links a system library, list the Debian `-dev` packages its build needs, one a line, in
+`extensions/build-depends/<repository name>` here. The libraries it needs at run time are worked out from
+the built module and become the package's dependencies.
+
 ## The signing key
 
 apt trusts the repository only if its lists are signed by the key the user installed. `repo/build.sh`
@@ -110,8 +152,8 @@ The public half is written to `public/key.gpg`. Users install it once.
 
 ```bash
 sudo install -d /etc/apt/keyrings
-curl -fsSL https://<host>/key.gpg | sudo tee /etc/apt/keyrings/php-io-extensions.gpg > /dev/null
-echo "deb [signed-by=/etc/apt/keyrings/php-io-extensions.gpg] https://<host> trixie main" \
+curl -fsSL https://php-io-extensions.github.io/apt/key.gpg | sudo tee /etc/apt/keyrings/php-io-extensions.gpg > /dev/null
+echo "deb [signed-by=/etc/apt/keyrings/php-io-extensions.gpg] https://php-io-extensions.github.io/apt trixie main" \
     | sudo tee /etc/apt/sources.list.d/php-io-extensions.list
 sudo apt update
 sudo apt install php8.4-epoll

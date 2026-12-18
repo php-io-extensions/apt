@@ -1,7 +1,10 @@
 #!/bin/bash
 # Builds an extension's packages: build.sh <extension> <major.minor> <amd64|arm64|armhf> [<git ref>]
-# The extension is the repository of that name beside this one, at HEAD unless a ref is given. php-zts has to
-# be built first for the same PHP and architecture. The packages land in dist/<distro>/.
+# The extension is the repository of that name beside this one, or the one EXTENSION_SOURCE points at, at HEAD
+# unless a ref is given. The php-zts packages for the same PHP and architecture are taken from dist/<distro>/,
+# and downloaded from the published repository when they are not there. Debian packages the build needs
+# besides PHP are listed one a line in extensions/build-depends/<extension>. The packages land in
+# dist/<distro>/.
 set -euo pipefail
 
 USAGE="usage: build.sh <extension> <major.minor> <amd64|arm64|armhf> [<git ref>]"
@@ -27,15 +30,23 @@ trap 'rm -rf "$WORK"' EXIT
 mkdir "$WORK/zts"
 
 # A clone holds committed files only, with the tests that a distribution archive leaves out
-git clone --quiet "$HERE/../../$EXTENSION" "$WORK/source"
+git clone --quiet "${EXTENSION_SOURCE:-$HERE/../../$EXTENSION}" "$WORK/source"
 git -C "$WORK/source" checkout --quiet "$REF"
 rm -rf "$WORK/source/.git"
 
 VERSION="$(sed -nE 's/^#define PHP_[A-Z0-9_]+_VERSION "([^"]+)".*/\1/p' "$WORK"/source/*.h | head -1)"
 [ -n "$VERSION" ] || { echo "No PHP_*_VERSION in the headers of $EXTENSION" >&2; exit 1; }
 
+if ! ls "$OUT/php${PHP_SERIES}-zts-dev_"*"_${ARCH}.deb" > /dev/null 2>&1; then
+    "$HERE/../repo/fetch.sh" "^php${PHP_SERIES}-zts(-dev)?_.*_${ARCH}\.deb\$"
+fi
 cp "$OUT/php${PHP_SERIES}-zts_"*"_${ARCH}.deb" "$OUT/php${PHP_SERIES}-zts-dev_"*"_${ARCH}.deb" "$WORK/zts/" \
-    || { echo "Build php-zts first: php-zts/build.sh $PHP_SERIES $ARCH" >&2; exit 1; }
+    || { echo "No php${PHP_SERIES}-zts for $ARCH is built or published: php-zts/build.sh $PHP_SERIES $ARCH" >&2; exit 1; }
+
+BUILD_DEPENDS=""
+if [ -f "$HERE/build-depends/$EXTENSION" ]; then
+    BUILD_DEPENDS="$(grep -vE '^[[:space:]]*(#|$)' "$HERE/build-depends/$EXTENSION" | tr '\n' ' ')"
+fi
 
 docker --context "$DOCKER_CONTEXT_NAME" buildx build --builder "$DOCKER_CONTEXT_NAME" \
     --platform "$PLATFORM" \
@@ -44,6 +55,7 @@ docker --context "$DOCKER_CONTEXT_NAME" buildx build --builder "$DOCKER_CONTEXT_
     --build-context "zts=$WORK/zts" \
     --build-arg DEBIAN="$DEBIAN" \
     --build-arg PHP_SERIES="$PHP_SERIES" \
+    --build-arg BUILD_DEPENDS="$BUILD_DEPENDS" \
     --build-arg PACKAGE_VERSION="${VERSION}-${REVISION}+${DEBIAN_TAG}" \
     --build-arg BUILD_DATE="$(LC_ALL=C date -u '+%a, %d %b %Y 00:00:00 +0000')" \
     --target packages \

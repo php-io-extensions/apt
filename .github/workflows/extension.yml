@@ -1,0 +1,80 @@
+# Builds one extension's packages for every PHP series and CPU, then publishes them.
+# Started by a tag in the extension's repository (see extensions/tag-workflow.yml), or by hand.
+name: Extension
+run-name: ${{ github.event.client_payload.extension || inputs.extension }} ${{ github.event.client_payload.ref || inputs.ref }}
+
+on:
+  repository_dispatch:
+    types: [extension-tagged]
+  workflow_dispatch:
+    inputs:
+      extension:
+        description: Repository name under php-io-extensions, such as epoll
+        required: true
+      ref:
+        description: Tag, branch or commit to build, such as v0.12.0
+        required: true
+
+env:
+  EXTENSION: ${{ github.event.client_payload.extension || inputs.extension }}
+  REF: ${{ github.event.client_payload.ref || inputs.ref }}
+
+jobs:
+  series:
+    name: PHP series
+    runs-on: ubuntu-24.04
+    outputs:
+      series: ${{ steps.read.outputs.series }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: read
+        run: |
+          echo "series=[$(awk '{ printf "%s\"%s\"", (NR > 1 ? "," : ""), $1 }' php-zts/versions)]" >> "$GITHUB_OUTPUT"
+
+  build:
+    name: PHP ${{ matrix.series }} ${{ matrix.arch }}
+    needs: series
+    runs-on: ${{ matrix.arch == 'amd64' && 'ubuntu-24.04' || 'ubuntu-24.04-arm' }}
+    strategy:
+      fail-fast: false
+      matrix:
+        series: ${{ fromJSON(needs.series.outputs.series) }}
+        arch: [amd64, arm64, armhf]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check out the extension
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/${{ env.EXTENSION }}
+          ref: ${{ env.REF }}
+          path: source
+          fetch-depth: 0
+
+      # An arm64 CPU that also runs 32-bit ARM code needs nothing; one that does not gets an emulator
+      - name: Make 32-bit ARM containers runnable
+        if: matrix.arch == 'armhf'
+        run: |
+          if ! docker run --rm --platform linux/arm/v7 debian:trixie true; then
+            docker run --rm --privileged tonistiigi/binfmt --install arm
+            docker run --rm --platform linux/arm/v7 debian:trixie true
+          fi
+
+      - name: Build and test
+        env:
+          DOCKER_CONTEXT_NAME: default
+          EXTENSION_SOURCE: ${{ github.workspace }}/source
+        run: ./extensions/build.sh "$EXTENSION" "${{ matrix.series }}" "${{ matrix.arch }}"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: packages-${{ matrix.series }}-${{ matrix.arch }}
+          path: dist/trixie/*.deb
+          if-no-files-found: error
+
+  publish:
+    needs: build
+    permissions:
+      contents: write
+    uses: ./.github/workflows/publish.yml
+    secrets: inherit

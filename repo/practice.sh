@@ -1,7 +1,8 @@
 #!/bin/bash
 # Serves public/ from a container and installs packages from it on each architecture, the way a user would:
 # practice.sh <distro> <package>... e.g. practice.sh trixie php8.4-epoll php8.4-zts-epoll
-# Each package must be an extension; the check is that `--ri` reports it in the PHP it was built for.
+# Each package must be an extension; the check is that the PHP it was built for has it loaded.
+# PLATFORMS narrows the Docker platforms tried, e.g. PLATFORMS=linux/amd64.
 set -euo pipefail
 
 DISTRO="${1:?usage: practice.sh <distro> <package>...}"
@@ -23,13 +24,14 @@ docker exec "$SERVER" mkdir -p /repo
 docker cp "$ROOT/public/." "$SERVER:/repo/"
 
 failed=0
-for platform in linux/amd64 linux/arm64 linux/arm/v7; do
+for platform in ${PLATFORMS:-linux/amd64 linux/arm64 linux/arm/v7}; do
     echo "== $platform"
     if ! docker run --rm --platform "$platform" --network "container:$SERVER" \
-        -e DISTRO="$DISTRO" -e PACKAGES="$PACKAGES" debian:"$DISTRO" bash -c '
+        -e DISTRO="$DISTRO" -e PACKAGES="$PACKAGES" -e PHP_SOURCE="$(cat "$ROOT/extensions/php-source.sh")" debian:"$DISTRO" bash -c '
             set -eu
             export DEBIAN_FRONTEND=noninteractive
-            apt-get update -qq && apt-get install -y -qq --no-install-recommends curl ca-certificates > /dev/null
+            printf "%s\n" "$PHP_SOURCE" | sh -s -- $(echo "$PACKAGES" | tr " " "\n" | sed -E "s/^php([0-9.]+)-.*/\1/" | sort -u)
+            apt-get install -y -qq --no-install-recommends curl ca-certificates > /dev/null
             mkdir -p /etc/apt/keyrings
             curl -fsSo /etc/apt/keyrings/php-io-extensions.gpg http://localhost:8000/key.gpg
             echo "deb [signed-by=/etc/apt/keyrings/php-io-extensions.gpg] http://localhost:8000 $DISTRO main" \
