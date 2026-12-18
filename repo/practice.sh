@@ -1,5 +1,6 @@
 #!/bin/bash
-# Serves public/ from a container and installs packages from it on each architecture, the way a user would:
+# Serves a built repository from a container and installs packages from it on each architecture, the way a
+# user would. The repository is public/, or practice/ with REPO=practice.
 # practice.sh <distro> <package>... e.g. practice.sh trixie php8.4-epoll php8.4-zts-epoll
 # Each package must be an extension; the check is that the PHP it was built for has it loaded.
 # PLATFORMS narrows the Docker platforms tried, e.g. PLATFORMS=linux/amd64.
@@ -14,14 +15,15 @@ HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 ROOT="$HERE/.."
 SERVER="apt-repo-serve-$$"
 
-[ -f "$ROOT/public/key.gpg" ] || { echo "Build the repository first: repo/build.sh" >&2; exit 1; }
+REPO="${REPO:-public}"
+[ -f "$ROOT/$REPO/key.gpg" ] || { echo "No repository in $REPO/: build it with repo/build.sh" >&2; exit 1; }
 
 docker() { command docker --context "$DOCKER_CONTEXT_NAME" "$@"; }
 trap 'docker stop -t 1 "$SERVER" > /dev/null 2>&1 || true' EXIT
 
 docker run -d --rm --name "$SERVER" python:3-slim python -m http.server 8000 --directory /repo > /dev/null
 docker exec "$SERVER" mkdir -p /repo
-docker cp "$ROOT/public/." "$SERVER:/repo/"
+docker cp "$ROOT/$REPO/." "$SERVER:/repo/"
 
 failed=0
 for platform in ${PLATFORMS:-linux/amd64 linux/arm64 linux/arm/v7}; do

@@ -2,9 +2,7 @@
 # Builds an extension's packages: build.sh <extension> <major.minor> <amd64|arm64|armhf> [<git ref>]
 # The extension is the repository of that name beside this one, or the one EXTENSION_SOURCE points at, at HEAD
 # unless a ref is given. The php-zts packages for the same PHP and architecture are taken from dist/<distro>/,
-# and downloaded from the published repository when they are not there. Debian packages the build needs
-# besides PHP are listed one a line in extensions/build-depends/<extension>. The packages land in
-# dist/<distro>/.
+# and downloaded from the published repository when they are not there. The packages land in dist/<distro>/.
 set -euo pipefail
 
 USAGE="usage: build.sh <extension> <major.minor> <amd64|arm64|armhf> [<git ref>]"
@@ -43,11 +41,6 @@ fi
 cp "$OUT/php${PHP_SERIES}-zts_"*"_${ARCH}.deb" "$OUT/php${PHP_SERIES}-zts-dev_"*"_${ARCH}.deb" "$WORK/zts/" \
     || { echo "No php${PHP_SERIES}-zts for $ARCH is built or published: php-zts/build.sh $PHP_SERIES $ARCH" >&2; exit 1; }
 
-BUILD_DEPENDS=""
-if [ -f "$HERE/build-depends/$EXTENSION" ]; then
-    BUILD_DEPENDS="$(grep -vE '^[[:space:]]*(#|$)' "$HERE/build-depends/$EXTENSION" | tr '\n' ' ')"
-fi
-
 docker --context "$DOCKER_CONTEXT_NAME" buildx build --builder "$DOCKER_CONTEXT_NAME" \
     --platform "$PLATFORM" \
     --progress plain \
@@ -55,7 +48,6 @@ docker --context "$DOCKER_CONTEXT_NAME" buildx build --builder "$DOCKER_CONTEXT_
     --build-context "zts=$WORK/zts" \
     --build-arg DEBIAN="$DEBIAN" \
     --build-arg PHP_SERIES="$PHP_SERIES" \
-    --build-arg BUILD_DEPENDS="$BUILD_DEPENDS" \
     --build-arg PACKAGE_VERSION="${VERSION}-${REVISION}+${DEBIAN_TAG}" \
     --build-arg BUILD_DATE="$(LC_ALL=C date -u '+%a, %d %b %Y 00:00:00 +0000')" \
     --target packages \

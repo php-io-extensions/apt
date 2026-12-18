@@ -1,7 +1,8 @@
 #!/bin/bash
-# Turns every package in dist/<distro>/ into one signed apt repository in public/: build.sh [<secret key file>]
+# Turns every package in dist/<distro>/ into one signed apt repository: build.sh [<secret key file>]
 # With a key file (an ASCII-armoured secret key, from gpg --export-secret-keys --armor), the repository is
-# signed with it. Without one, a throwaway key is made for this run only, for practice.
+# signed with it and written to public/, the folder that gets published. Without one, a throwaway key is
+# made for this run only and the repository is written to practice/, which is never published.
 # The work happens in a container on the Docker host; the key goes in through stdin and is never written
 # outside that container.
 set -euo pipefail
@@ -31,6 +32,12 @@ else
     docker exec -i "$NAME" bash /inside.sh $DISTROS < /dev/null
 fi
 
-mkdir -p "$ROOT/public"
-docker cp "$NAME:/repo/." "$ROOT/public/"
-echo "Repository written to $ROOT/public"
+if [ -n "$KEY_FILE" ]; then
+    TARGET="$ROOT/public"
+else
+    TARGET="$ROOT/practice"
+fi
+rm -rf "$TARGET"
+mkdir -p "$TARGET"
+docker cp "$NAME:/repo/." "$TARGET/"
+echo "Repository written to $TARGET"

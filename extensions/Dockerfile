@@ -5,17 +5,19 @@
 ARG DEBIAN=trixie
 
 FROM debian:${DEBIAN} AS build
-ARG PHP_SERIES PACKAGE_VERSION BUILD_DATE BUILD_DEPENDS
+ARG PHP_SERIES PACKAGE_VERSION BUILD_DATE
 ENV DEBIAN_FRONTEND=noninteractive
 COPY --from=zts php${PHP_SERIES}-zts*.deb /zts/
 COPY php-source.sh /php-source.sh
 RUN sh /php-source.sh "${PHP_SERIES}" && apt-get install -y --no-install-recommends \
-      build-essential debhelper dh-php "php${PHP_SERIES}-cli" "php${PHP_SERIES}-dev" /zts/*.deb ${BUILD_DEPENDS}
+      build-essential debhelper dh-php "php${PHP_SERIES}-cli" "php${PHP_SERIES}-dev" /zts/*.deb
 COPY --from=source . /build/src
 WORKDIR /build/src
 COPY debian.php /build/
 COPY rules debian/rules
 RUN "php${PHP_SERIES}" /build/debian.php "${PACKAGE_VERSION}" "${BUILD_DATE}" "${PHP_SERIES}" "${PHP_SERIES}-zts" && chmod +x debian/rules
+# The Debian packages the extension's composer.json lists for its build, if any
+RUN xargs -r apt-get install -y --no-install-recommends < debian/build-depends
 RUN DEB_BUILD_OPTIONS=noautodbgsym dpkg-buildpackage -b -us -uc
 RUN mkdir /out && mv /build/*.deb /out/
 

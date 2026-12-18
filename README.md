@@ -39,7 +39,8 @@ panel). Distribution: Debian 13 (`trixie`).
 | `.github/workflows/` | The same steps on GitHub, started by a tag |
 | `repo/practice.sh` | Serves `public/` and installs packages from it on all three CPUs |
 | `dist/<distro>/` | Built packages. Not in git: rebuildable, but PHP takes a while |
-| `public/` | The repository folder that gets hosted. Not in git |
+| `public/` | The repository folder that gets hosted, signed with the real key. Not in git |
+| `practice/` | A repository signed with a throwaway key, from `repo/build.sh` without a key. Never published. Not in git |
 
 Every build runs in Docker containers on a Linux machine, by default the Docker connection named
 `gamingpc`. Set `DOCKER_CONTEXT_NAME` to use another. An `arm64` machine builds `arm64` natively, which is
@@ -78,12 +79,19 @@ Then rebuild the repository, check it, and publish `public/`:
 
 ### What an extension needs
 
-`extensions/` reads the extension's `composer.json`: `php-ext.extension-name`, `php-ext.priority`, the
-configure options that take no value, and `description`. It reads the version from the `#define
-PHP_<NAME>_VERSION` in a header. The Pest suite in `tests/` must pass in a clean Debian.
+`extensions/` reads the extension's `composer.json`:
 
-An extension that links a system library (cairo, gtk, ffmpeg …) lists that library's `-dev` package in
-`extensions/build-depends/<repository name>`, one a line. The build fails at `configure` until it is listed.
+| Key | Becomes |
+|---|---|
+| `php-ext.extension-name`, `php-ext.priority` | the module and the name and order of its `.ini` file |
+| `php-ext.configure-options` that take no value | the `./configure` switches |
+| `description` | the package description |
+| `require` entries named `ext-*` | dependencies: `php8.4-<ext>` on the distribution's PHP, where that extension is its own package. The thread-safe PHP has them compiled in; the build stops if it lacks one |
+| `extra.venusian.system.apt.build` | the Debian packages installed for the build, such as `libcurl4-openssl-dev` |
+
+The libraries a module needs at run time are worked out from the built module and become dependencies too.
+The version comes from the `#define PHP_<NAME>_VERSION` in a header. The Pest suite in `tests/` must pass in
+a clean Debian.
 
 PHP 8.5 and 8.6 are not in Debian 13. Their NTS packages (`php8.5-<ext>`) are built against PHP from
 packages.sury.org, and a user needs that repository to install them. The `-zts` packages do not.
@@ -127,24 +135,25 @@ workflow installs an emulator first.
 - **`APT_DISPATCH_TOKEN`**, an organization secret available to the extension repositories: a fine-grained
   personal access token for `php-io-extensions/apt` with "Contents: read and write", which is what lets
   another repository start a workflow here.
-- In **Settings → Actions → General → Workflow permissions**, workflows need "Read and write permissions",
-  for the push to `gh-pages`.
+
+The push to `gh-pages` needs no repository setting: the workflows ask for write access to this repository's
+contents themselves.
 
 ### Per extension
 
 Copy `extensions/tag-workflow.yml` to `.github/workflows/apt.yml` in the extension's repository. From then
 on, pushing a tag such as `v0.12.1` there builds and publishes that version.
 
-If the extension links a system library, list the Debian `-dev` packages its build needs, one a line, in
-`extensions/build-depends/<repository name>` here. The libraries it needs at run time are worked out from
-the built module and become the package's dependencies.
+Nothing about an extension is kept in this repository: what its build needs is read from its own
+`composer.json` (see "What an extension needs").
 
 ## The signing key
 
 apt trusts the repository only if its lists are signed by the key the user installed. `repo/build.sh`
 takes the secret key as an ASCII-armoured file (`gpg --export-secret-keys --armor <id>`) and passes it to
 the container on stdin; it is not written anywhere else. Run without a key, it makes a throwaway one for
-that run, which is what practice runs use.
+that run and writes to `practice/` instead of `public/`, so a practice repository cannot be mistaken for the
+one to publish. `REPO=practice ./repo/practice.sh trixie <package>...` installs from it.
 
 The public half is written to `public/key.gpg`. Users install it once.
 
