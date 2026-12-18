@@ -39,6 +39,24 @@ Description: Files for building extensions for PHP 8.4 ZTS
  The headers of PHP 8.4 built with Zend Thread Safety, with phpize and
  php-config, run as phpize8.4-zts and php-config8.4-zts.
 
+Package: php8.4-zts-epoll
+Source: php-epoll
+Version: 0.12.1-1+ubuntu26.04
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 87
+Depends: phpapi-20240924-zts, libc6 (>= 2.35)
+Homepage: https://github.com/php-io-extensions/epoll
+Priority: optional
+Section: php
+Filename: pool/main/p/php-epoll/php8.4-zts-epoll_0.12.1-1+ubuntu26.04_armhf.deb
+Size: 7576
+SHA256: ba12690b5694012e407f632f0e81552fedd1f0b06eb600d65e5d65d01e877dfc
+SHA1: 618fb3a7568775611a7d4e722f092babb452d544
+MD5sum: 29deaf3f26959b88df9c84f0cab2ce11
+Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.4, thread safe (ZTS)
+ The epoll extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
+
 Package: php8.4-zts-multicurl
 Source: php-multicurl
 Version: 0.12.0-1+ubuntu26.04
@@ -56,6 +74,24 @@ SHA1: a2faaa4e189ea24ae80d62cb0921213aebc828c0
 MD5sum: 3fbff7f78aa5d83c28a46e23c388adbf
 Description: libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles, for PHP 8.4, thread safe (ZTS)
  The multicurl extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
+
+Package: php8.5-epoll
+Source: php-epoll
+Version: 0.12.1-1+ubuntu26.04
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 88
+Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.35)
+Homepage: https://github.com/php-io-extensions/epoll
+Priority: optional
+Section: php
+Filename: pool/main/p/php-epoll/php8.5-epoll_0.12.1-1+ubuntu26.04_armhf.deb
+Size: 7916
+SHA256: ebd78cffa600fb9aa72afa0724877c8f12b1e6dd3e2635295c35621cc01239f4
+SHA1: 50d84771d344b86de8ff258ac3c1e05d80577646
+MD5sum: c8166539eb65383b0c38b15cd50a6dfc
+Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.5
+ The epoll extension, compiled for PHP 8.5 and enabled on install.
 
 Package: php8.5-multicurl
 Source: php-multicurl
@@ -116,6 +152,24 @@ Description: Files for building extensions for PHP 8.5 ZTS
  The headers of PHP 8.5 built with Zend Thread Safety, with phpize and
  php-config, run as phpize8.5-zts and php-config8.5-zts.
 
+Package: php8.5-zts-epoll
+Source: php-epoll
+Version: 0.12.1-1+ubuntu26.04
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 87
+Depends: phpapi-20250925-zts, libc6 (>= 2.35)
+Homepage: https://github.com/php-io-extensions/epoll
+Priority: optional
+Section: php
+Filename: pool/main/p/php-epoll/php8.5-zts-epoll_0.12.1-1+ubuntu26.04_armhf.deb
+Size: 7586
+SHA256: 0e532635f81a9afcea25630252fa5802cba9e8f2db7a8bad2cd51e55fc90f388
+SHA1: b585978e28a933ee94293720e92eadb4bc5b369f
+MD5sum: e728bdd5f32fe962e7570759cdc4229b
+Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.5, thread safe (ZTS)
+ The epoll extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
+
 Package: php8.5-zts-multicurl
 Source: php-multicurl
 Version: 0.12.0-1+ubuntu26.04
@@ -174,6 +228,24 @@ MD5sum: fe2a118bf019af7bfdfcb5b9238a3511
 Description: Files for building extensions for PHP 8.6 ZTS
  The headers of PHP 8.6 built with Zend Thread Safety, with phpize and
  php-config, run as phpize8.6-zts and php-config8.6-zts.
+
+Package: php8.6-zts-epoll
+Source: php-epoll
+Version: 0.12.1-1+ubuntu26.04
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 87
+Depends: phpapi-20261112-zts, libc6 (>= 2.35)
+Homepage: https://github.com/php-io-extensions/epoll
+Priority: optional
+Section: php
+Filename: pool/main/p/php-epoll/php8.6-zts-epoll_0.12.1-1+ubuntu26.04_armhf.deb
+Size: 7560
+SHA256: c72e0c17d2eadc687af3186d5d9ccfd4e547722b9b7a4a30d8e8d76027b5c3fa
+SHA1: 8e7d19b1666ffe23f6b195bd103a200d209da237
+MD5sum: 81024eaa6cd16c33e33927c2a5772d26
+Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.6, thread safe (ZTS)
+ The epoll extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
 Package: php8.6-zts-multicurl
 Source: php-multicurl

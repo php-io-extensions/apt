@@ -1,18 +1,18 @@
 Package: php8.4-epoll
 Source: php-epoll
-Version: 0.12.0-1+deb13
+Version: 0.12.1-1+deb13
 Architecture: amd64
-Maintainer: Project Saturn Studios, LLC <info@projectsaturnstudios.com>
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 49
 Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.35)
 Homepage: https://github.com/php-io-extensions/epoll
 Priority: optional
 Section: php
-Filename: pool/main/p/php-epoll/php8.4-epoll_0.12.0-1+deb13_amd64.deb
+Filename: pool/main/p/php-epoll/php8.4-epoll_0.12.1-1+deb13_amd64.deb
 Size: 8476
-SHA256: 044185f41eaffe9e0f2259b421bbc94ec1dcc02192b4c3e0f285069f5dfa5d11
-SHA1: 581dbba0f3e5498992b96d6a3c25904ce8a99ee3
-MD5sum: ab3b84d46005bfddb10d1569cdd717b5
+SHA256: dcfe42c67fb3305aeb8a166e648875fc36be6e1c0cc6c64dc6e803f3246b75f0
+SHA1: 52af70caae1e80aff5dc87c338bf35b19a26133b
+MD5sum: 7ccd52426f9a39ccab336821ac4a4050
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.4
  The epoll extension, compiled for PHP 8.4 and enabled on install.
 
@@ -77,19 +77,19 @@ Description: Files for building extensions for PHP 8.4 ZTS
 
 Package: php8.4-zts-epoll
 Source: php-epoll
-Version: 0.12.0-1+deb13
+Version: 0.12.1-1+deb13
 Architecture: amd64
-Maintainer: Project Saturn Studios, LLC <info@projectsaturnstudios.com>
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 48
 Depends: phpapi-20240924-zts, libc6 (>= 2.35)
 Homepage: https://github.com/php-io-extensions/epoll
 Priority: optional
 Section: php
-Filename: pool/main/p/php-epoll/php8.4-zts-epoll_0.12.0-1+deb13_amd64.deb
+Filename: pool/main/p/php-epoll/php8.4-zts-epoll_0.12.1-1+deb13_amd64.deb
 Size: 8176
-SHA256: 8a2ef139ea97ceb856c0b81af7f952bdd5ffee09cf256a3fd0170f36254fdd32
-SHA1: 36605bdd610086b0e419c80e6bd352e8c3eb31ad
-MD5sum: 024b51da678a8cc6e48871867c8c4d9c
+SHA256: 47a9970f1cbed4338621f29eb47352abeab3e0958608325706a48900044b50d1
+SHA1: 75e94b9cf2e92fd671f7c69e7c63402026e64226
+MD5sum: 6e5533067441a4e8fc46f06697b66c0e
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.4, thread safe (ZTS)
  The epoll extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
@@ -113,19 +113,19 @@ Description: libcurl's multi socket API bound 1:1 into PHP on top of ext-curl ha
 
 Package: php8.5-epoll
 Source: php-epoll
-Version: 0.12.0-1+deb13
+Version: 0.12.1-1+deb13
 Architecture: amd64
-Maintainer: Project Saturn Studios, LLC <info@projectsaturnstudios.com>
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 49
 Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.35)
 Homepage: https://github.com/php-io-extensions/epoll
 Priority: optional
 Section: php
-Filename: pool/main/p/php-epoll/php8.5-epoll_0.12.0-1+deb13_amd64.deb
-Size: 8472
-SHA256: f8548d27e7059c94040e4ecea7c7bbf3dee08bfc93b86746b68c37f1085d5322
-SHA1: 57cf20b17ba8098ecdc5b974f311f873f5a59063
-MD5sum: 9a65950a1a0bd7748af9d87e8c752303
+Filename: pool/main/p/php-epoll/php8.5-epoll_0.12.1-1+deb13_amd64.deb
+Size: 8476
+SHA256: 746229137531fdcdc16ddf6318b51f70153228aadb93914f3eb27cb36a7a29da
+SHA1: 7a3976df6024a7b34848f27c5d7a11813b5741dc
+MD5sum: fb9bf81ab5f717f505a3e84033ddd14b
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.5
  The epoll extension, compiled for PHP 8.5 and enabled on install.
 
@@ -190,19 +190,19 @@ Description: Files for building extensions for PHP 8.5 ZTS
 
 Package: php8.5-zts-epoll
 Source: php-epoll
-Version: 0.12.0-1+deb13
+Version: 0.12.1-1+deb13
 Architecture: amd64
-Maintainer: Project Saturn Studios, LLC <info@projectsaturnstudios.com>
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 48
 Depends: phpapi-20250925-zts, libc6 (>= 2.35)
 Homepage: https://github.com/php-io-extensions/epoll
 Priority: optional
 Section: php
-Filename: pool/main/p/php-epoll/php8.5-zts-epoll_0.12.0-1+deb13_amd64.deb
-Size: 8192
-SHA256: 1fe4c4354f5bbc33c87914799829c367e93d1c050f52a4f412902570cc3af367
-SHA1: e2c8f6f0a8508232c890b6c172066e5a087f28a1
-MD5sum: 27d47778de99ecd88ef6534e53db198a
+Filename: pool/main/p/php-epoll/php8.5-zts-epoll_0.12.1-1+deb13_amd64.deb
+Size: 8184
+SHA256: a397db3f7c7faf4a780e4c0ab12bee5d3783577dd52179030a493f810be6110d
+SHA1: d656f965ff9751f8e44fa98ba70683b6edd21cca
+MD5sum: 77e25a68aaf15a59b2ea87be8b4a3129
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.5, thread safe (ZTS)
  The epoll extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
@@ -226,19 +226,19 @@ Description: libcurl's multi socket API bound 1:1 into PHP on top of ext-curl ha
 
 Package: php8.6-epoll
 Source: php-epoll
-Version: 0.12.0-1+deb13
+Version: 0.12.1-1+deb13
 Architecture: amd64
-Maintainer: Project Saturn Studios, LLC <info@projectsaturnstudios.com>
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 49
 Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.35)
 Homepage: https://github.com/php-io-extensions/epoll
 Priority: optional
 Section: php
-Filename: pool/main/p/php-epoll/php8.6-epoll_0.12.0-1+deb13_amd64.deb
-Size: 8520
-SHA256: 6472e78fe9dc7f2a442e2288cc943eaf933c4bb8248427a330f1f7f2e92f8016
-SHA1: e0bf633a80f06143619a5ada92247caa4db3fec3
-MD5sum: 6d96a13fa3709ce00c210a2151fdd79a
+Filename: pool/main/p/php-epoll/php8.6-epoll_0.12.1-1+deb13_amd64.deb
+Size: 8512
+SHA256: c36f03d920c50f1672750f5052690d3f3e8f220226c31239a9ba2e58d5db913b
+SHA1: c2d28a780ac6c046062560d93b73eb5ba7e21c83
+MD5sum: c04b36c9aab7db6206532358b13e01f8
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.6
  The epoll extension, compiled for PHP 8.6 and enabled on install.
 
@@ -303,19 +303,19 @@ Description: Files for building extensions for PHP 8.6 ZTS
 
 Package: php8.6-zts-epoll
 Source: php-epoll
-Version: 0.12.0-1+deb13
+Version: 0.12.1-1+deb13
 Architecture: amd64
-Maintainer: Project Saturn Studios, LLC <info@projectsaturnstudios.com>
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 48
 Depends: phpapi-20261112-zts, libc6 (>= 2.35)
 Homepage: https://github.com/php-io-extensions/epoll
 Priority: optional
 Section: php
-Filename: pool/main/p/php-epoll/php8.6-zts-epoll_0.12.0-1+deb13_amd64.deb
-Size: 8168
-SHA256: e4a51e7ddbf25a59df6bc38e6603e6e0c9a3c4656b0da21d5a2f09f6e7ce6b4a
-SHA1: d57f44d427d1275e9715fdeea89b4580f08fdeda
-MD5sum: 434ba19dfceff6fe61c4cf02c7edbf43
+Filename: pool/main/p/php-epoll/php8.6-zts-epoll_0.12.1-1+deb13_amd64.deb
+Size: 8160
+SHA256: 0206fef329d36fa37b3bbc63ba24ad89a2db1c1d45c54ff19b8e12a618f59a3d
+SHA1: 965f035f1b9536949475b1658237544b85843dd4
+MD5sum: 01452aa9bd97c15d083d85e93aedff6d
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.6, thread safe (ZTS)
  The epoll extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
