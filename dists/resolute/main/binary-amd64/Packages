@@ -80,3 +80,44 @@ Description: Files for building extensions for PHP 8.5 ZTS
  The headers of PHP 8.5 built with Zend Thread Safety, with phpize and
  php-config, run as phpize8.5-zts and php-config8.5-zts.
 
+Package: php8.6-zts
+Version: 8.6.1-1+ubuntu26.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 29362
+Depends: libargon2-1 (>= 0~20171227), libbz2-1.0, libc6 (>= 2.43), libcurl4t64 (>= 7.74.0), libffi8 (>= 3.4), libfreetype6 (>= 2.2.1), libgcc-s1 (>= 3.3), libgmp10 (>= 2:6.3.0+dfsg), libicu78 (>= 78.1-1~), libjpeg8 (>= 8c), libonig5 (>= 6.8.1), libpng16-16t64 (>= 1.6.46), libpq5 (>= 17~~), libreadline8t64 (>= 6.0), libsodium23 (>= 1.0.18), libsqlite3-0 (>= 3.43.0), libssl3t64 (>= 3.3.0), libstdc++6 (>= 5), libwebp7 (>= 1.5.0), libwebpdemux2 (>= 1.5.0), libwebpmux3 (>= 1.5.0), libxml2-16 (>= 2.14.1), libxslt1.1 (>= 1.1.25), libzip5 (>= 1.11.1), zlib1g (>= 1:1.1.4)
+Provides: phpapi-20261112-zts
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.6-zts/php8.6-zts_8.6.1-1+ubuntu26.04_amd64.deb
+Size: 5923126
+SHA256: 35fe9fac271861b32b7f6680106bff712aa4954a9a7d4b5b8a588f9d4277083e
+SHA1: d093387426807630c21599c7e26d86565224b288
+MD5sum: c5454450858def77651763bbd8d12f9d
+Description: PHP 8.6 command line interpreter, thread safe (ZTS)
+ PHP 8.6 built with Zend Thread Safety, which extensions such as parallel
+ need. It is installed under /opt/php8.6-zts and is run as php8.6-zts, so it
+ sits beside the php8.6 packages of the distribution without replacing them.
+ .
+ Its configuration is in /etc/php-zts/8.6.
+
+Package: php8.6-zts-dev
+Source: php8.6-zts
+Version: 8.6.1-1+ubuntu26.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 9213
+Depends: php8.6-zts (= 8.6.1-1+ubuntu26.04), autoconf, file, g++, gcc, libc6-dev, make, pkgconf
+Homepage: https://www.php.net/
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.6-zts/php8.6-zts-dev_8.6.1-1+ubuntu26.04_amd64.deb
+Size: 908342
+SHA256: 01e3b532ebbabf1bc147886c9ffb47af87de33d8564b7628d5181aa84459b617
+SHA1: 6b20f4ea5275183066dd5a23cff27c02eba13afc
+MD5sum: 64c123a69d441a869c9fc62518850c4e
+Description: Files for building extensions for PHP 8.6 ZTS
+ The headers of PHP 8.6 built with Zend Thread Safety, with phpize and
+ php-config, run as phpize8.6-zts and php-config8.6-zts.
+
