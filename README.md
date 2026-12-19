@@ -29,8 +29,10 @@ The repository also ships a **thread-safe PHP**. Debian, Ubuntu and packages.sur
 | [multicurl](https://github.com/php-io-extensions/multicurl) | 0.12.0 | `php8.x-multicurl`, `php8.x-zts-multicurl` | libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles |
 | [posi](https://github.com/php-io-extensions/posi) | 0.12.0 | `php8.x-posi`, `php8.x-zts-posi` | POSIX descriptors, paths, processes and termios, with native buffers for `ioctl()` structs |
 | [chardev](https://github.com/php-io-extensions/chardev) | 0.12.0 | `php8.x-chardev`, `php8.x-zts-chardev` | Linux character device requests that have no library, bound 1:1: spidev, i2c-dev, fbdev, dma-heap and dma-buf |
+| [gpiod](https://github.com/php-io-extensions/gpiod) | 0.12.0 | `php8.x-gpiod`, `php8.x-zts-gpiod` | libgpiod 2.2 bound 1:1 and compiled in: GPIO lines, their settings and edge events |
+| [ftdi](https://github.com/php-io-extensions/ftdi) | 0.12.0 | `php8.x-ftdi`, `php8.x-zts-ftdi` | libftdi1 bound into PHP: FTDI USB devices, MPSSE, async transfers and EEPROM |
 
-All three are out for every release, CPU and PHP series below, with the thread-safe PHP itself as `php8.x-zts` and `php8.x-zts-dev`.
+All six are out for every release, CPU and PHP series below, with the thread-safe PHP itself as `php8.x-zts` and `php8.x-zts-dev`.
 
 | | |
 |---|---|
