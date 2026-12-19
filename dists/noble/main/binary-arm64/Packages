@@ -1,3 +1,21 @@
+Package: php8.4-chardev
+Source: php-chardev
+Version: 0.12.0-1+ubuntu24.04
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 153
+Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.17)
+Homepage: https://github.com/php-io-extensions/chardev
+Priority: optional
+Section: php
+Filename: pool/main/p/php-chardev/php8.4-chardev_0.12.0-1+ubuntu24.04_arm64.deb
+Size: 23044
+SHA256: 30ed218855d7d5e433628088df694e21251f0512d372cc93c9dc8a8ca2571391
+SHA1: 5ef77816dfe8e2ae39800fc7845e2a7bfa13fcfe
+MD5sum: dc2495d9568e099c3682f5fd0a31f9db
+Description: 1:1 PHP bindings of the Linux character device requests that have no library: spidev, i2c-dev, fbdev, dma-heap and dma-buf, for PHP 8.4
+ The chardev extension, compiled for PHP 8.4 and enabled on install.
+
 Package: php8.4-epoll
 Source: php-epoll
 Version: 0.12.1-1+ubuntu24.04
@@ -74,6 +92,24 @@ Description: PHP 8.4 command line interpreter, thread safe (ZTS)
  .
  Its configuration is in /etc/php-zts/8.4.
 
+Package: php8.4-zts-chardev
+Source: php-chardev
+Version: 0.12.0-1+ubuntu24.04
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 152
+Depends: phpapi-20240924-zts, libc6 (>= 2.17)
+Homepage: https://github.com/php-io-extensions/chardev
+Priority: optional
+Section: php
+Filename: pool/main/p/php-chardev/php8.4-zts-chardev_0.12.0-1+ubuntu24.04_arm64.deb
+Size: 22674
+SHA256: 0be1e387f9bbc3cde4eff5c2cc34136c0dc4ca5f0d4c7bbc01e7755e5e2c9a58
+SHA1: 38c34032de2fd36070a9502e617f2104b3aaf18b
+MD5sum: 7c978cb7e65e7b4ba9f138853688c156
+Description: 1:1 PHP bindings of the Linux character device requests that have no library: spidev, i2c-dev, fbdev, dma-heap and dma-buf, for PHP 8.4, thread safe (ZTS)
+ The chardev extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
+
 Package: php8.4-zts-dev
 Source: php8.4-zts
 Version: 8.4.28-1+ubuntu24.04
@@ -146,6 +182,24 @@ SHA1: ac80717b79b7e1fec36f69bff5fb8fb553372a3a
 MD5sum: 41795caaad7f864ff98ac136d4e6164e
 Description: PHP bindings of POSIX descriptors, paths, processes and termios, with native buffers for ioctl() structs, for PHP 8.4, thread safe (ZTS)
  The posi extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
+
+Package: php8.5-chardev
+Source: php-chardev
+Version: 0.12.0-1+ubuntu24.04
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 153
+Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.17)
+Homepage: https://github.com/php-io-extensions/chardev
+Priority: optional
+Section: php
+Filename: pool/main/p/php-chardev/php8.5-chardev_0.12.0-1+ubuntu24.04_arm64.deb
+Size: 23050
+SHA256: 8b2c9da53655cbb410b9095dd1d466a29922051a1b3d1187310046cbc3c7c163
+SHA1: 0536d9fad0e82739a6dd610c76b3b491a65dbd53
+MD5sum: 5e6579c81224781671c40b4d40792cee
+Description: 1:1 PHP bindings of the Linux character device requests that have no library: spidev, i2c-dev, fbdev, dma-heap and dma-buf, for PHP 8.5
+ The chardev extension, compiled for PHP 8.5 and enabled on install.
 
 Package: php8.5-epoll
 Source: php-epoll
@@ -223,6 +277,24 @@ Description: PHP 8.5 command line interpreter, thread safe (ZTS)
  .
  Its configuration is in /etc/php-zts/8.5.
 
+Package: php8.5-zts-chardev
+Source: php-chardev
+Version: 0.12.0-1+ubuntu24.04
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 152
+Depends: phpapi-20250925-zts, libc6 (>= 2.17)
+Homepage: https://github.com/php-io-extensions/chardev
+Priority: optional
+Section: php
+Filename: pool/main/p/php-chardev/php8.5-zts-chardev_0.12.0-1+ubuntu24.04_arm64.deb
+Size: 22618
+SHA256: adca965a1c50ec4e49c9af6554b55826a9ba19214203b20a06fba40c4382f7cf
+SHA1: 18ec23af43eff4b2378f2fc3deb0a0028448e33c
+MD5sum: 0d0ee50651b938f10606205a6adda971
+Description: 1:1 PHP bindings of the Linux character device requests that have no library: spidev, i2c-dev, fbdev, dma-heap and dma-buf, for PHP 8.5, thread safe (ZTS)
+ The chardev extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
+
 Package: php8.5-zts-dev
 Source: php8.5-zts
 Version: 8.5.14-1+ubuntu24.04
@@ -295,6 +367,24 @@ SHA1: 48c6d236addfa669d956a4d4106aeface76db4a5
 MD5sum: f52bec858bf7c93956c01bd5ebd665c0
 Description: PHP bindings of POSIX descriptors, paths, processes and termios, with native buffers for ioctl() structs, for PHP 8.5, thread safe (ZTS)
  The posi extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
+
+Package: php8.6-chardev
+Source: php-chardev
+Version: 0.12.0-1+ubuntu24.04
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 153
+Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.17)
+Homepage: https://github.com/php-io-extensions/chardev
+Priority: optional
+Section: php
+Filename: pool/main/p/php-chardev/php8.6-chardev_0.12.0-1+ubuntu24.04_arm64.deb
+Size: 23340
+SHA256: f1cfc602dc9a3db2937b8e9a9d124bd0789c6626109f47f58ceded1f4597d51d
+SHA1: bf3daf9b589279d8eb0d5e4de0dc03674175bf94
+MD5sum: 6e2a5f752435b2dd039307777d2cc5d3
+Description: 1:1 PHP bindings of the Linux character device requests that have no library: spidev, i2c-dev, fbdev, dma-heap and dma-buf, for PHP 8.6
+ The chardev extension, compiled for PHP 8.6 and enabled on install.
 
 Package: php8.6-epoll
 Source: php-epoll
@@ -371,6 +461,24 @@ Description: PHP 8.6 command line interpreter, thread safe (ZTS)
  sits beside the php8.6 packages of the distribution without replacing them.
  .
  Its configuration is in /etc/php-zts/8.6.
+
+Package: php8.6-zts-chardev
+Source: php-chardev
+Version: 0.12.0-1+ubuntu24.04
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 152
+Depends: phpapi-20261112-zts, libc6 (>= 2.17)
+Homepage: https://github.com/php-io-extensions/chardev
+Priority: optional
+Section: php
+Filename: pool/main/p/php-chardev/php8.6-zts-chardev_0.12.0-1+ubuntu24.04_arm64.deb
+Size: 22784
+SHA256: 162dbed2b4a0dff457c0cb7dc261bf67a72f3fae5b48dcb82cb2bb53bcbd9018
+SHA1: ef6304e50f2453baf2534267b6f7b6ca45566653
+MD5sum: 91ad98f12313ef7913501f37b8fc132b
+Description: 1:1 PHP bindings of the Linux character device requests that have no library: spidev, i2c-dev, fbdev, dma-heap and dma-buf, for PHP 8.6, thread safe (ZTS)
+ The chardev extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
 Package: php8.6-zts-dev
 Source: php8.6-zts
