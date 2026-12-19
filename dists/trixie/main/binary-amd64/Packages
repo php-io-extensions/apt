@@ -34,6 +34,24 @@ MD5sum: 7ccd52426f9a39ccab336821ac4a4050
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.4
  The epoll extension, compiled for PHP 8.4 and enabled on install.
 
+Package: php8.4-ftdi
+Source: php-ftdi
+Version: 0.12.0-1+deb13
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 149
+Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.14), libftdi1-2 (>= 1.5), libusb-1.0-0 (>= 2:1.0.20)
+Homepage: https://github.com/php-io-extensions/ftdi
+Priority: optional
+Section: php
+Filename: pool/main/p/php-ftdi/php8.4-ftdi_0.12.0-1+deb13_amd64.deb
+Size: 31364
+SHA256: 3c9b25f14dbdea205774830225328738a73e53b8c514108446c523b4364a6763
+SHA1: bce430b9fda9342bcdc0c9022113a977d91c60a9
+MD5sum: 474c17634a814aac4e70bb0830b94ed2
+Description: PHP bindings of libftdi1: FTDI USB devices, MPSSE, async transfers and EEPROM, for PHP 8.4
+ The ftdi extension, compiled for PHP 8.4 and enabled on install.
+
 Package: php8.4-gpiod
 Source: php-gpiod
 Version: 0.12.0-1+deb13
@@ -165,6 +183,24 @@ MD5sum: 6e5533067441a4e8fc46f06697b66c0e
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.4, thread safe (ZTS)
  The epoll extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
+Package: php8.4-zts-ftdi
+Source: php-ftdi
+Version: 0.12.0-1+deb13
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 148
+Depends: phpapi-20240924-zts, libc6 (>= 2.14), libftdi1-2 (>= 1.5), libusb-1.0-0 (>= 2:1.0.20)
+Homepage: https://github.com/php-io-extensions/ftdi
+Priority: optional
+Section: php
+Filename: pool/main/p/php-ftdi/php8.4-zts-ftdi_0.12.0-1+deb13_amd64.deb
+Size: 31000
+SHA256: 3d26fd558113db2cd2f9a9c0bed2f04fbdd16e4ab695b3475775fd73b9ae3eff
+SHA1: d13702fbaf498f7775df1cad949aa3abb8cb369b
+MD5sum: d348cd9f28a08df602f63d3cb74c2ad8
+Description: PHP bindings of libftdi1: FTDI USB devices, MPSSE, async transfers and EEPROM, for PHP 8.4, thread safe (ZTS)
+ The ftdi extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
+
 Package: php8.4-zts-gpiod
 Source: php-gpiod
 Version: 0.12.0-1+deb13
@@ -254,6 +290,24 @@ SHA1: 7a3976df6024a7b34848f27c5d7a11813b5741dc
 MD5sum: fb9bf81ab5f717f505a3e84033ddd14b
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.5
  The epoll extension, compiled for PHP 8.5 and enabled on install.
+
+Package: php8.5-ftdi
+Source: php-ftdi
+Version: 0.12.0-1+deb13
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 149
+Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.14), libftdi1-2 (>= 1.5), libusb-1.0-0 (>= 2:1.0.20)
+Homepage: https://github.com/php-io-extensions/ftdi
+Priority: optional
+Section: php
+Filename: pool/main/p/php-ftdi/php8.5-ftdi_0.12.0-1+deb13_amd64.deb
+Size: 31380
+SHA256: f1d20bab1418a2c9c90e364bebd66cac4fb8514c11a581937f44dfceb76025c4
+SHA1: 773999c2e3f8652e2700183be4fbb001147eb7f1
+MD5sum: 10be79a38be75326df554ab3435fb73f
+Description: PHP bindings of libftdi1: FTDI USB devices, MPSSE, async transfers and EEPROM, for PHP 8.5
+ The ftdi extension, compiled for PHP 8.5 and enabled on install.
 
 Package: php8.5-gpiod
 Source: php-gpiod
@@ -386,6 +440,24 @@ MD5sum: 77e25a68aaf15a59b2ea87be8b4a3129
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.5, thread safe (ZTS)
  The epoll extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
+Package: php8.5-zts-ftdi
+Source: php-ftdi
+Version: 0.12.0-1+deb13
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 148
+Depends: phpapi-20250925-zts, libc6 (>= 2.14), libftdi1-2 (>= 1.5), libusb-1.0-0 (>= 2:1.0.20)
+Homepage: https://github.com/php-io-extensions/ftdi
+Priority: optional
+Section: php
+Filename: pool/main/p/php-ftdi/php8.5-zts-ftdi_0.12.0-1+deb13_amd64.deb
+Size: 30928
+SHA256: d66007b8745a0161c7f168f83b267d1316f0c0507714389f9fabf70676096992
+SHA1: 213ae1e6833711552887a99da835a25fccfc63a7
+MD5sum: 3eb976f38e557edbf325a19541a5a0db
+Description: PHP bindings of libftdi1: FTDI USB devices, MPSSE, async transfers and EEPROM, for PHP 8.5, thread safe (ZTS)
+ The ftdi extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
+
 Package: php8.5-zts-gpiod
 Source: php-gpiod
 Version: 0.12.0-1+deb13
@@ -475,6 +547,24 @@ SHA1: c2d28a780ac6c046062560d93b73eb5ba7e21c83
 MD5sum: c04b36c9aab7db6206532358b13e01f8
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.6
  The epoll extension, compiled for PHP 8.6 and enabled on install.
+
+Package: php8.6-ftdi
+Source: php-ftdi
+Version: 0.12.0-1+deb13
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 149
+Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.14), libftdi1-2 (>= 1.5), libusb-1.0-0 (>= 2:1.0.20)
+Homepage: https://github.com/php-io-extensions/ftdi
+Priority: optional
+Section: php
+Filename: pool/main/p/php-ftdi/php8.6-ftdi_0.12.0-1+deb13_amd64.deb
+Size: 31792
+SHA256: ba06cc9966d6352c06f49ba618bb0eb3713bba1b3fbea4bed931b3d586d6422a
+SHA1: 42db4e9058abec42e21e9ed211957bfb9cc24c80
+MD5sum: 72f43322ed61faa4bc2b0f24c8fac466
+Description: PHP bindings of libftdi1: FTDI USB devices, MPSSE, async transfers and EEPROM, for PHP 8.6
+ The ftdi extension, compiled for PHP 8.6 and enabled on install.
 
 Package: php8.6-gpiod
 Source: php-gpiod
@@ -606,6 +696,24 @@ SHA1: 965f035f1b9536949475b1658237544b85843dd4
 MD5sum: 01452aa9bd97c15d083d85e93aedff6d
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.6, thread safe (ZTS)
  The epoll extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
+
+Package: php8.6-zts-ftdi
+Source: php-ftdi
+Version: 0.12.0-1+deb13
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 148
+Depends: phpapi-20261112-zts, libc6 (>= 2.14), libftdi1-2 (>= 1.5), libusb-1.0-0 (>= 2:1.0.20)
+Homepage: https://github.com/php-io-extensions/ftdi
+Priority: optional
+Section: php
+Filename: pool/main/p/php-ftdi/php8.6-zts-ftdi_0.12.0-1+deb13_amd64.deb
+Size: 31232
+SHA256: fc2cdc10494aa919a2869897221365b9535c1d385bcb5001e0a24f058cfa683c
+SHA1: 5801eea586089e526deb8015f1d0f3b751569402
+MD5sum: 698efc0a5d267fbc3988e62d2522a701
+Description: PHP bindings of libftdi1: FTDI USB devices, MPSSE, async transfers and EEPROM, for PHP 8.6, thread safe (ZTS)
+ The ftdi extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
 Package: php8.6-zts-gpiod
 Source: php-gpiod
