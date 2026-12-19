@@ -75,6 +75,22 @@ jobs:
             ./repo/practice.sh "$(basename "$list")" "${names[@]}"
           done
 
+      # Every set the signed repository carries, since a new build of any extension in one changes what it installs
+      - name: Install the sets from the signed repository
+        env:
+          DOCKER_CONTEXT_NAME: default
+          PLATFORMS: linux/amd64
+        run: |
+          for release in $(awk '{ print $1 }' releases); do
+            packages="public/dists/$release/main/binary-amd64/Packages"
+            [ -f "$packages" ] || continue
+            mapfile -t names < <(for set in sets/*; do
+              awk -v set="-$(basename "$set")" '$1 == "Package:" && substr($2, length($2) - length(set) + 1) == set { print $2 }' "$packages"
+            done | sort -u)
+            [ "${#names[@]}" -gt 0 ] || continue
+            ./repo/practice.sh "$release" "${names[@]}"
+          done
+
       - name: Push gh-pages
         run: |
           find site -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +

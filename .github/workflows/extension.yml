@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       extension:
-        description: Repository name under php-io-extensions, such as epoll
+        description: Repository name under php-io-extensions, such as epoll, or an extension listed in extensions/upstream
         required: true
       ref:
         description: Tag, branch or commit to build, such as v0.12.0
@@ -29,6 +29,7 @@ jobs:
     outputs:
       series: ${{ steps.read.outputs.series }}
       releases: ${{ steps.read.outputs.releases }}
+      repository: ${{ steps.read.outputs.repository }}
     steps:
       - uses: actions/checkout@v4
       - id: read
@@ -42,6 +43,9 @@ jobs:
           json() { awk '{ printf "%s\"%s\"", (NR > 1 ? "," : ""), $1 }'; }
           echo "series=[$(json < php-zts/versions)]" >> "$GITHUB_OUTPUT"
           echo "releases=[$(tr ' ' '\n' <<< "${RELEASES:-$listed}" | grep . | json)]" >> "$GITHUB_OUTPUT"
+          # An extension kept outside this organization is listed in extensions/upstream with its repository
+          upstream="$(awk -v extension="$EXTENSION" '$1 == extension { print $2 }' extensions/upstream)"
+          echo "repository=${upstream:-$GITHUB_REPOSITORY_OWNER/$EXTENSION}" >> "$GITHUB_OUTPUT"
 
   build:
     name: ${{ matrix.release }} PHP ${{ matrix.series }} ${{ matrix.arch }}
@@ -59,7 +63,7 @@ jobs:
       - name: Check out the extension
         uses: actions/checkout@v4
         with:
-          repository: ${{ github.repository_owner }}/${{ env.EXTENSION }}
+          repository: ${{ needs.plan.outputs.repository }}
           ref: ${{ env.REF }}
           path: source
           fetch-depth: 0

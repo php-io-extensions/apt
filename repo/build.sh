@@ -1,5 +1,6 @@
 #!/bin/bash
 # Turns every package in dist/<distro>/ into one signed apt repository: build.sh [<secret key file>]
+# The set packages that ../sets defines are made from those packages first, by sets.sh.
 # With a key file (an ASCII-armoured secret key, from gpg --export-secret-keys --armor), the repository is
 # signed with it and written to public/, the folder that gets published. Without one, a throwaway key is
 # made for this run only and the repository is written to practice/, which is never published.
@@ -22,6 +23,10 @@ trap 'docker stop -t 1 "$NAME" > /dev/null 2>&1 || true' EXIT
 
 docker run -d --rm --name "$NAME" debian:trixie sleep infinity > /dev/null
 docker cp "$HERE/inside.sh" "$NAME:/inside.sh"
+docker cp "$HERE/sets.sh" "$NAME:/sets.sh"
+docker cp "$ROOT/sets" "$NAME:/sets"
+docker cp "$ROOT/releases" "$NAME:/releases"
+docker cp "$ROOT/php-zts/versions" "$NAME:/versions"
 for distro in $DISTROS; do
     docker cp "$ROOT/dist/$distro" "$NAME:/debs-$distro"
 done

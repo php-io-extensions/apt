@@ -1,6 +1,6 @@
 #!/bin/bash
 # Runs inside build.sh's container: inside.sh <distro>... with the secret key on stdin, or nothing for a
-# throwaway key. Reads /debs-<distro>/, writes the signed repository to /repo/.
+# throwaway key. Reads /debs-<distro>/, adds the set packages to it, writes the signed repository to /repo/.
 set -euo pipefail
 export DEBIAN_FRONTEND=noninteractive
 
@@ -28,6 +28,9 @@ SignWith: $FINGERPRINT
 
 EOF
 done
+
+# The set packages, made from what is in /debs-<distro>/ and written beside it
+bash /sets.sh "$@"
 
 for distro in "$@"; do
     reprepro -b /repo includedeb "$distro" /debs-"$distro"/*.deb

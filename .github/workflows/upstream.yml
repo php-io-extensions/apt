@@ -1,0 +1,48 @@
+# Builds each new release of the extensions listed in extensions/upstream, which have no tag workflow of ours.
+# Once a day, each one's latest GitHub release is compared with the version published for the newest PHP
+# series on the first release in releases. A version not published yet, and not built before, is started
+# through extension.yml, which tests and publishes it like any tagged extension.
+name: Upstream
+
+on:
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Start a build for each new release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          APT_REPO_URL: https://php-io-extensions.github.io/apt
+        run: |
+          series="$(awk 'END { print $1 }' php-zts/versions)"
+          release="$(awk 'NR == 1 { print $1 }' releases)"
+          curl -fsSL "$APT_REPO_URL/dists/$release/main/binary-amd64/Packages" > Packages
+          # The titles of every extension.yml run so far, "<extension> <ref>", so a failed build is not retried daily
+          gh run list --workflow extension.yml --limit 1000 --json displayTitle --jq '.[].displayTitle' > started
+
+          grep -v '^#' extensions/upstream | while read -r extension repository; do
+            [ -n "$extension" ] || continue
+            tag="$(gh release view -R "$repository" --json tagName --jq .tagName)"
+            package="php${series}-zts-${extension//_/-}"
+            published="$(awk -v package="$package" '$1 == "Package:" { name = $2 } $1 == "Version:" && name == package { print $2 }' Packages \
+              | sed -E 's/-[0-9]+\+[^+]+$//' | sort -V | tail -1)"
+
+            if [ "$published" = "${tag#v}" ]; then
+              echo "$extension: $tag is published"
+            elif grep -qx "$extension $tag" started; then
+              echo "$extension: $tag was built before and is not published; see its extension.yml run"
+            else
+              echo "$extension: building $tag, published is ${published:-nothing}"
+              gh workflow run extension.yml -f extension="$extension" -f ref="$tag"
+            fi
+          done

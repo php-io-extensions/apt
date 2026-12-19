@@ -5,22 +5,42 @@ declare(strict_types=1);
 // Writes debian/ for the extension in the current folder from its composer.json:
 // debian.php <package version> <build date> <php> [<php> ...], a php being 8.4 or 8.4-zts.
 //
-// Read from composer.json: php-ext (name, priority, configure options), description, the ext-* entries of
-// "require", which become package dependencies where a PHP does not have the extension compiled in, and
-// extra.venusian.system.apt.build, the Debian packages the build needs.
+// Read from composer.json: php-ext (name, priority, the switch that turns the extension on, and whether it
+// supports NTS and ZTS PHP), description, the ext-* entries of "require", which become package dependencies
+// where a PHP does not have the extension compiled in, and extra.venusian.system.apt.build, the Debian
+// packages the build needs. HOMEPAGE in the environment overrides the GitHub page named after composer.json's
+// "name", for an extension whose package name is not its repository.
 
 [, $version, $date] = $argv;
-$phps = array_slice($argv, 3);
 
 $composer = json_decode(file_get_contents('composer.json'), true, 512, JSON_THROW_ON_ERROR);
 $extension = $composer['php-ext']['extension-name'];
 $name = strtr($extension, '_', '-');
 $priority = $composer['php-ext']['priority'] ?? 20;
 $maintainer = 'Project Saturn Studios LLC <info@projectsaturnstudios.com>';
+$homepage = getenv('HOMEPAGE') ?: "https://github.com/{$composer['name']}";
 
+// A PHP the extension does not support gets no package. parallel, for one, refuses to build without ZTS.
+$supportsNts = $composer['php-ext']['support-nts'] ?? true;
+$supportsZts = $composer['php-ext']['support-zts'] ?? true;
+$phps = array_values(array_filter(
+    array_slice($argv, 3),
+    fn (string $php): bool => str_ends_with($php, '-zts') ? $supportsZts : $supportsNts,
+));
+if ($phps === []) {
+    fwrite(STDERR, "{$extension} supports none of the PHPs given: ".implode(', ', array_slice($argv, 3))."\n");
+    exit(1);
+}
+
+// Only the switch named after the extension is given, the way PIE builds it when asked for nothing more.
+// The others a composer.json lists are choices for a developer, such as parallel's sanitizer builds.
 $options = array_map(
     fn (array $option): string => "--{$option['name']}",
-    array_filter($composer['php-ext']['configure-options'] ?? [], fn (array $option): bool => ! $option['needs-value'])
+    array_filter(
+        $composer['php-ext']['configure-options'] ?? [],
+        fn (array $option): bool => ! $option['needs-value']
+            && in_array($option['name'], ["enable-{$extension}", "with-{$extension}"], true),
+    ),
 );
 
 $required = [];
@@ -47,7 +67,7 @@ Priority: optional
 Maintainer: {$maintainer}
 Build-Depends: {$buildDependsLine}
 Standards-Version: 4.7.2
-Homepage: https://github.com/{$composer['name']}
+Homepage: {$homepage}
 Rules-Requires-Root: no
 
 CONTROL;
@@ -97,6 +117,6 @@ file_put_contents('debian/extension.mk', implode("\n", [
     '',
 ]));
 file_put_contents('debian/build-depends', implode(' ', $buildDepends)."\n");
-file_put_contents('debian/changelog', "php-{$name} ({$version}) stable; urgency=medium\n\n  * See https://github.com/{$composer['name']}/releases\n\n -- {$maintainer}  {$date}\n");
+file_put_contents('debian/changelog', "php-{$name} ({$version}) stable; urgency=medium\n\n  * See {$homepage}/releases\n\n -- {$maintainer}  {$date}\n");
 file_put_contents('debian/source/format', "3.0 (native)\n");
 copy('LICENSE', 'debian/copyright');
