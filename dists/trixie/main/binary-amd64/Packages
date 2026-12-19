@@ -34,6 +34,24 @@ MD5sum: 7ccd52426f9a39ccab336821ac4a4050
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.4
  The epoll extension, compiled for PHP 8.4 and enabled on install.
 
+Package: php8.4-gpiod
+Source: php-gpiod
+Version: 0.12.0-1+deb13
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 149
+Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.33)
+Homepage: https://github.com/php-io-extensions/gpiod
+Priority: optional
+Section: php
+Filename: pool/main/p/php-gpiod/php8.4-gpiod_0.12.0-1+deb13_amd64.deb
+Size: 29860
+SHA256: f35318a5f3ab9cc1fc5a638c9dad2b5f15448403e2d7a12ac8304d028544edb8
+SHA1: 2eb46c21b437afe6dac2d897976b7237430e6a75
+MD5sum: 51a156f9c8497018920364d7f1d943d8
+Description: 1:1 PHP bindings of libgpiod 2.2, compiled in: GPIO lines, their settings and edge events, for PHP 8.4
+ The gpiod extension, compiled for PHP 8.4 and enabled on install.
+
 Package: php8.4-multicurl
 Source: php-multicurl
 Version: 0.12.0-1+deb13
@@ -147,6 +165,24 @@ MD5sum: 6e5533067441a4e8fc46f06697b66c0e
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.4, thread safe (ZTS)
  The epoll extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
+Package: php8.4-zts-gpiod
+Source: php-gpiod
+Version: 0.12.0-1+deb13
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 148
+Depends: phpapi-20240924-zts, libc6 (>= 2.33)
+Homepage: https://github.com/php-io-extensions/gpiod
+Priority: optional
+Section: php
+Filename: pool/main/p/php-gpiod/php8.4-zts-gpiod_0.12.0-1+deb13_amd64.deb
+Size: 30152
+SHA256: 43d68f09b51b69563ac1743fbc37ef4a00b2956cf0c1e1cd76312dfd6efc33ca
+SHA1: 9108446a8dede1120c5fb85562ea227e5aa4ef34
+MD5sum: f1065b5fa4477a0bf9c64cbfe1ab4dc0
+Description: 1:1 PHP bindings of libgpiod 2.2, compiled in: GPIO lines, their settings and edge events, for PHP 8.4, thread safe (ZTS)
+ The gpiod extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
+
 Package: php8.4-zts-multicurl
 Source: php-multicurl
 Version: 0.12.0-1+deb13
@@ -218,6 +254,24 @@ SHA1: 7a3976df6024a7b34848f27c5d7a11813b5741dc
 MD5sum: fb9bf81ab5f717f505a3e84033ddd14b
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.5
  The epoll extension, compiled for PHP 8.5 and enabled on install.
+
+Package: php8.5-gpiod
+Source: php-gpiod
+Version: 0.12.0-1+deb13
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 149
+Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.33)
+Homepage: https://github.com/php-io-extensions/gpiod
+Priority: optional
+Section: php
+Filename: pool/main/p/php-gpiod/php8.5-gpiod_0.12.0-1+deb13_amd64.deb
+Size: 29876
+SHA256: 4b6a6d9a2a0551777b414e4dcae4b0334b56a3bf9353e7643c2b4d74ca2a1350
+SHA1: 57ce949f5931a34c73c4c05e8a3fcc32e6a488c0
+MD5sum: 6a299c4bd41ed7a3a6ab134df7fb863d
+Description: 1:1 PHP bindings of libgpiod 2.2, compiled in: GPIO lines, their settings and edge events, for PHP 8.5
+ The gpiod extension, compiled for PHP 8.5 and enabled on install.
 
 Package: php8.5-multicurl
 Source: php-multicurl
@@ -332,6 +386,24 @@ MD5sum: 77e25a68aaf15a59b2ea87be8b4a3129
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.5, thread safe (ZTS)
  The epoll extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
+Package: php8.5-zts-gpiod
+Source: php-gpiod
+Version: 0.12.0-1+deb13
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 148
+Depends: phpapi-20250925-zts, libc6 (>= 2.33)
+Homepage: https://github.com/php-io-extensions/gpiod
+Priority: optional
+Section: php
+Filename: pool/main/p/php-gpiod/php8.5-zts-gpiod_0.12.0-1+deb13_amd64.deb
+Size: 30200
+SHA256: 008d477f849bf83fae3886cd544215436e67fa25701980946c3968c9f9749252
+SHA1: b0905528d104e823d106b6558946ec3bafd8f103
+MD5sum: 5aed1595fd86cb4f2ec392b8290a989c
+Description: 1:1 PHP bindings of libgpiod 2.2, compiled in: GPIO lines, their settings and edge events, for PHP 8.5, thread safe (ZTS)
+ The gpiod extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
+
 Package: php8.5-zts-multicurl
 Source: php-multicurl
 Version: 0.12.0-1+deb13
@@ -403,6 +475,24 @@ SHA1: c2d28a780ac6c046062560d93b73eb5ba7e21c83
 MD5sum: c04b36c9aab7db6206532358b13e01f8
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.6
  The epoll extension, compiled for PHP 8.6 and enabled on install.
+
+Package: php8.6-gpiod
+Source: php-gpiod
+Version: 0.12.0-1+deb13
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 149
+Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.33)
+Homepage: https://github.com/php-io-extensions/gpiod
+Priority: optional
+Section: php
+Filename: pool/main/p/php-gpiod/php8.6-gpiod_0.12.0-1+deb13_amd64.deb
+Size: 29848
+SHA256: eb59914d8b1aef577ff724bd9d4a9dcf852f970aa832e52aca03ad717acc718d
+SHA1: 7410766df1a14116282a046cd9c57cc6c9209dd6
+MD5sum: 7d4b6b6472e1da84a01b1c02db715f27
+Description: 1:1 PHP bindings of libgpiod 2.2, compiled in: GPIO lines, their settings and edge events, for PHP 8.6
+ The gpiod extension, compiled for PHP 8.6 and enabled on install.
 
 Package: php8.6-multicurl
 Source: php-multicurl
@@ -516,6 +606,24 @@ SHA1: 965f035f1b9536949475b1658237544b85843dd4
 MD5sum: 01452aa9bd97c15d083d85e93aedff6d
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.6, thread safe (ZTS)
  The epoll extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
+
+Package: php8.6-zts-gpiod
+Source: php-gpiod
+Version: 0.12.0-1+deb13
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 148
+Depends: phpapi-20261112-zts, libc6 (>= 2.33)
+Homepage: https://github.com/php-io-extensions/gpiod
+Priority: optional
+Section: php
+Filename: pool/main/p/php-gpiod/php8.6-zts-gpiod_0.12.0-1+deb13_amd64.deb
+Size: 29808
+SHA256: 6b2e22f89611e65d736a6fd87f22c9030bfc857106be5488234d4280d8f68ba7
+SHA1: 0a92cc068936fc80925eb9509f8045c674f34c8e
+MD5sum: 83447400bbdbec4c381b682717b1644a
+Description: 1:1 PHP bindings of libgpiod 2.2, compiled in: GPIO lines, their settings and edge events, for PHP 8.6, thread safe (ZTS)
+ The gpiod extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
 Package: php8.6-zts-multicurl
 Source: php-multicurl
