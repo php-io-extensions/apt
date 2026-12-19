@@ -31,17 +31,33 @@ The repository also ships a **thread-safe PHP**. Debian, Ubuntu and packages.sur
 | [chardev](https://github.com/php-io-extensions/chardev) | 0.12.0 | `php8.x-chardev`, `php8.x-zts-chardev` | Linux character device requests that have no library, bound 1:1: spidev, i2c-dev, fbdev, dma-heap and dma-buf |
 | [gpiod](https://github.com/php-io-extensions/gpiod) | 0.12.0 | `php8.x-gpiod`, `php8.x-zts-gpiod` | libgpiod 2.2 bound 1:1 and compiled in: GPIO lines, their settings and edge events |
 | [ftdi](https://github.com/php-io-extensions/ftdi) | 0.12.0 | `php8.x-ftdi`, `php8.x-zts-ftdi` | libftdi1 bound into PHP: FTDI USB devices, MPSSE, async transfers and EEPROM |
+| [parallel](https://github.com/krakjoe/parallel) | 1.2.16 | `php8.x-zts-parallel` | Threads for PHP, by Joe Watkins. Built from its own repository, and for the thread-safe PHP only, which it requires |
 
-All six are out for every release, CPU and PHP series below, with the thread-safe PHP itself as `php8.x-zts` and `php8.x-zts-dev`.
+All are out for every release, CPU and PHP series below, with the thread-safe PHP itself as `php8.x-zts` and `php8.x-zts-dev`.
+
+### Sets
+
+A set is one package that installs several extensions for one PHP, each enabled, the way `php8.x-common` does for the distribution's PHP:
+
+| Set | For | Installs |
+|---|---|---|
+| `php8.x-zts-extended` | the thread-safe PHP | parallel, epoll, multicurl, posi |
+| `php8.x-extended` | the system PHP | epoll, multicurl, posi. parallel does not load in a PHP without thread safety |
+
+```bash
+sudo apt install php8.4-zts-extended
+```
+
+A set depends on its extensions without pinning a version, so `apt upgrade` brings each one's new releases. What a set holds is written in [`sets/`](sets), one file per set.
 
 | | |
 |---|---|
 | Releases | Debian 13 `trixie`, Ubuntu 24.04 `noble`, Ubuntu 26.04 `resolute` |
 | CPUs | `amd64`, `arm64`, `armhf` (32-bit ARMv7) |
 | PHP | 8.4, 8.5 and 8.6 |
-| Extensions | The ones in the table above. Any php-io-extension that builds on Linux joins it by releasing through this repository |
+| Extensions | The ones in the table above. Any php-io-extension that builds on Linux joins it by releasing through this repository, and an extension from elsewhere by a line in [`extensions/upstream`](extensions/upstream) |
 
-Each extension becomes two packages for each PHP series:
+Each extension becomes two packages for each PHP series, or one where it supports only one kind of PHP:
 
 | Package | For | Module | Enabled by |
 |---|---|---|---|
@@ -175,12 +191,13 @@ Nothing about an extension is kept in this repository. A build reads it from the
 | `#define PHP_<NAME>_VERSION "…"` in a header in the root folder | the package version. The tag's name is not used, so the header at that tag has to say the version being released |
 | `composer.json`: `php-ext.extension-name` | the module's name, and the package name with `_` as `-` |
 | `composer.json`: `php-ext.priority` | the order of the `.ini` file. 20 when absent |
-| `composer.json`: `php-ext.configure-options` whose `needs-value` is false | switches given to `./configure`, each as `--<name>` |
+| `composer.json`: `php-ext.configure-options` | the one named `enable-<extension>` or `with-<extension>`, if listed with `needs-value` false, is given to `./configure`. Any other option is left off, the way PIE builds an extension when asked for nothing more |
+| `composer.json`: `php-ext.support-nts`, `php-ext.support-zts` | which of the two packages is built. Both when absent |
 | `composer.json`: `name`, `description` | the package's homepage on GitHub and its description |
 | `composer.json`: `require` entries named `ext-*` | dependencies. On the system PHP, `ext-curl` becomes `php8.4-curl` unless that PHP has curl compiled in. The thread-safe PHP is one package, so it has to have the extension compiled in, and the build stops if it does not |
 | `composer.json`: `extra.venusian.system.apt.build` | the packages installed before the build, such as `libcurl4-openssl-dev` |
 | `LICENSE` | the package's copyright file |
-| `tests/`, and Pest in `require-dev` | the gate: `composer install`, then `vendor/bin/pest`, on both PHPs |
+| `tests/`, and Pest in `require-dev` | the gate: `composer install`, then `vendor/bin/pest`, on both PHPs. Without Pest in `require-dev`, the `.phpt` files under `tests/` are the gate, run by PHP's own `run-tests.php` |
 
 The libraries a module needs at run time are not declared anywhere. They are worked out from the built module and become dependencies of the package.
 
@@ -198,6 +215,12 @@ Copy [`extensions/tag-workflow.yml`](extensions/tag-workflow.yml) to `.github/wo
 git tag v0.12.1
 git push origin v0.12.1
 ```
+
+### From another repository
+
+An extension that is not kept under php-io-extensions, such as parallel, has a line in [`extensions/upstream`](extensions/upstream): its name and its GitHub repository. Builds clone it from there, and its homepage is that repository.
+
+It has no tag workflow of ours. Instead `upstream.yml` looks at each one's latest GitHub release once a day, and starts `extension.yml` for a version that is not published yet. A version whose build failed is not started again; the failed run says why.
 
 ### By hand
 
@@ -222,7 +245,9 @@ A package built again replaces the published file of the same name. Its version 
 | [`php-zts/versions`](php-zts/versions) | One line per PHP series: series, the php.net release, the SHA-256 of its `.tar.xz` |
 | `php-zts/` | Builds `php<series>-zts` and its `-dev` package, and tests them |
 | `extensions/` | Builds any extension's two packages and runs its suite against them |
-| `repo/build.sh` | Turns everything in `dist/` into one signed repository |
+| [`sets`](sets) | One file per set: its version, and the extensions it installs for each kind of PHP |
+| [`extensions/upstream`](extensions/upstream) | Extensions built from a repository outside php-io-extensions |
+| `repo/build.sh` | Turns everything in `dist/` into one signed repository, with the set packages `repo/sets.sh` makes from it |
 | `repo/fetch.sh` | Downloads published packages into `dist/`, each checked against the checksum in the signed list |
 | `repo/practice.sh` | Serves a built repository and installs from it on each CPU, the way a user would |
 | `.github/workflows/` | The same scripts on GitHub's machines |
@@ -236,7 +261,8 @@ A package built again replaces the published file of the same name. Its version 
 |---|---|---|
 | `extension.yml` | a tag in an extension's repository, or by hand | builds one extension for every release, series and CPU, then publishes |
 | `php-zts.yml` | by hand, with a series | builds the thread-safe PHP of that series for every release and CPU, then publishes |
-| `publish.yml` | the other two | adds the new packages to the ones on `gh-pages`, signs the lists, installs the new extension packages from the result on `amd64`, pushes `gh-pages` |
+| `upstream.yml` | once a day, or by hand | starts `extension.yml` for each new release of an extension in `extensions/upstream` |
+| `publish.yml` | the other two | adds the new packages to the ones on `gh-pages`, makes the sets, signs the lists, installs the new extension packages and every set from the result on `amd64`, pushes `gh-pages` |
 
 Publishing runs one at a time, each run starting from what the one before it pushed.
 
@@ -302,7 +328,11 @@ for release in $(awk '{ print $1 }' releases); do RELEASE=$release ./repo/fetch.
 ./repo/practice.sh trixie php8.4-epoll php8.4-zts-epoll
 ```
 
-`practice.sh` exits non-zero if any package fails to install, or its PHP does not have the extension loaded, on any CPU.
+`practice.sh` exits non-zero if any package fails to install, or its PHP does not have the extension loaded, on any CPU. Given a set, such as `php8.4-zts-extended`, it checks every extension the set lists.
+
+### Sets
+
+A set is made by `repo/build.sh`, for each release and PHP series, from the packages in `dist/`, and only where every extension it lists is there for all three CPUs. A set that cannot be made is left out and the build says which packages it is missing. A set's version is the one in its file, with the release's tag: `1+deb13`. Raise it when a list changes.
 
 The hosted site is the `gh-pages` branch: the contents of `public/` and an empty `.nojekyll`.
 

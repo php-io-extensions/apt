@@ -1,0 +1,8 @@
+# php<series>-extended and php<series>-zts-extended: installing one installs these extensions for that PHP.
+# version: the set's own version, raised when a list changes, so machines that have the set get the new one
+# nts: the extensions for the system PHP. zts: the extensions for the thread-safe PHP from this repository.
+# parallel needs a thread-safe PHP, so it is in the zts list only.
+version 1
+summary I/O and concurrency extensions
+nts epoll multicurl posi
+zts parallel epoll multicurl posi
