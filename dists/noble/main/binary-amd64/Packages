@@ -52,6 +52,22 @@ MD5sum: 7ecf615683012ae4e6a8d940d1ccdad0
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.4
  The epoll extension, compiled for PHP 8.4 and enabled on install.
 
+Package: php8.4-extended
+Version: 1+ubuntu24.04
+Architecture: all
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Depends: php8.4-epoll, php8.4-multicurl, php8.4-posi
+Homepage: https://github.com/php-io-extensions/apt
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4-extended/php8.4-extended_1+ubuntu24.04_all.deb
+Size: 960
+SHA256: 8eecbc21514692cbbf01eb96d8340cbb9127b91ff1a76382a1fb068bb893f434
+SHA1: 5f56210e45e152f4d9869b68da25782ce1fffb26
+MD5sum: 7f672ebe14d4e69000c8267aa51c2f34
+Description: I/O and concurrency extensions, for PHP 8.4
+ Installs epoll, multicurl and posi for PHP 8.4, each enabled.
+
 Package: php8.4-ftdi
 Source: php-ftdi
 Version: 0.12.0-1+ubuntu24.04
@@ -219,6 +235,22 @@ MD5sum: cc6ef6e9426049d6c422c77eb765e654
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.4, thread safe (ZTS)
  The epoll extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
+Package: php8.4-zts-extended
+Version: 1+ubuntu24.04
+Architecture: all
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Depends: php8.4-zts-parallel, php8.4-zts-epoll, php8.4-zts-multicurl, php8.4-zts-posi
+Homepage: https://github.com/php-io-extensions/apt
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.4-zts-extended/php8.4-zts-extended_1+ubuntu24.04_all.deb
+Size: 996
+SHA256: bbb6581250fde8d2b008bf1bcb5b729770a04ed22ed9ce55ccf8f867da1d117a
+SHA1: f2315ff2180845e9f91e4ba27beb9d01beea0290
+MD5sum: 7d87789eeadebb75fd9a45867be7b9f9
+Description: I/O and concurrency extensions, for PHP 8.4, thread safe (ZTS)
+ Installs parallel, epoll, multicurl and posi for PHP 8.4, thread safe (ZTS), each enabled.
+
 Package: php8.4-zts-ftdi
 Source: php-ftdi
 Version: 0.12.0-1+ubuntu24.04
@@ -272,6 +304,24 @@ SHA1: e0ac6ae430471dffa1f35fd2775d74995bd149e8
 MD5sum: b6e1478d5bf5f9684b7cdcce00a29e67
 Description: libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles, for PHP 8.4, thread safe (ZTS)
  The multicurl extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
+
+Package: php8.4-zts-parallel
+Source: php-parallel
+Version: 1.2.16-1+ubuntu24.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 144
+Depends: phpapi-20240924-zts, libc6 (>= 2.34)
+Homepage: https://github.com/krakjoe/parallel
+Priority: optional
+Section: php
+Filename: pool/main/p/php-parallel/php8.4-zts-parallel_1.2.16-1+ubuntu24.04_amd64.deb
+Size: 46022
+SHA256: 5a8c16c8742d4b12d4df8d1cef7b957b8f011c387e441f46fe2909b802d38471
+SHA1: 642127c1c85bd91aee894f9a2dff186196643861
+MD5sum: 2c3036f722915514668d1082a99d9805
+Description: A succinct parallel concurrency API for PHP 8, for PHP 8.4, thread safe (ZTS)
+ The parallel extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
 Package: php8.4-zts-posi
 Source: php-posi
@@ -344,6 +394,22 @@ SHA1: 718a693044eabe5e701aaf18024a52ab0f103018
 MD5sum: 887fa06989a0d7929deaffbccff05f13
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.5
  The epoll extension, compiled for PHP 8.5 and enabled on install.
+
+Package: php8.5-extended
+Version: 1+ubuntu24.04
+Architecture: all
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Depends: php8.5-epoll, php8.5-multicurl, php8.5-posi
+Homepage: https://github.com/php-io-extensions/apt
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.5-extended/php8.5-extended_1+ubuntu24.04_all.deb
+Size: 960
+SHA256: 47124dc1b46a0a8b4e8264c197e78c1f5f2c88aa6b1aacb225d5be6cbea33b2b
+SHA1: 153a485bc1e249cedd77e2c96fcd9e5965ec8859
+MD5sum: ab7cbc9a3c08a19dd8fe0146bd95fa83
+Description: I/O and concurrency extensions, for PHP 8.5
+ Installs epoll, multicurl and posi for PHP 8.5, each enabled.
 
 Package: php8.5-ftdi
 Source: php-ftdi
@@ -512,6 +578,22 @@ MD5sum: 5818e3ceeae5559840fd32782a559155
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.5, thread safe (ZTS)
  The epoll extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
+Package: php8.5-zts-extended
+Version: 1+ubuntu24.04
+Architecture: all
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Depends: php8.5-zts-parallel, php8.5-zts-epoll, php8.5-zts-multicurl, php8.5-zts-posi
+Homepage: https://github.com/php-io-extensions/apt
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.5-zts-extended/php8.5-zts-extended_1+ubuntu24.04_all.deb
+Size: 996
+SHA256: 28058d6d0d987f3b73a11fa2b4df16d46415deaa3b25ef7854502e446eef9cbe
+SHA1: bcd1186f6d6a1d30aaf7a13addffb61b3d85c7fa
+MD5sum: 35bcdba20f4c30203200a1214201f38b
+Description: I/O and concurrency extensions, for PHP 8.5, thread safe (ZTS)
+ Installs parallel, epoll, multicurl and posi for PHP 8.5, thread safe (ZTS), each enabled.
+
 Package: php8.5-zts-ftdi
 Source: php-ftdi
 Version: 0.12.0-1+ubuntu24.04
@@ -565,6 +647,24 @@ SHA1: da185b65f28a1ccf978ef1be92d26d3c52b68d64
 MD5sum: ac8ed5d1a96300f74b58467c845c3f41
 Description: libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles, for PHP 8.5, thread safe (ZTS)
  The multicurl extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
+
+Package: php8.5-zts-parallel
+Source: php-parallel
+Version: 1.2.16-1+ubuntu24.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 144
+Depends: phpapi-20250925-zts, libc6 (>= 2.34)
+Homepage: https://github.com/krakjoe/parallel
+Priority: optional
+Section: php
+Filename: pool/main/p/php-parallel/php8.5-zts-parallel_1.2.16-1+ubuntu24.04_amd64.deb
+Size: 46032
+SHA256: 570079fddbdd14bf6e6f0961d77964568492f51eda9c41989b88156111c4aede
+SHA1: d400b424116ee8b29cbbd8f457500016db01bb00
+MD5sum: fe707f5ef9222ea65b5a42b4ba3de525
+Description: A succinct parallel concurrency API for PHP 8, for PHP 8.5, thread safe (ZTS)
+ The parallel extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
 Package: php8.5-zts-posi
 Source: php-posi
@@ -637,6 +737,22 @@ SHA1: e243e465bc456636ed2cbfd275ff36ff013475b2
 MD5sum: 14bb49900d26dd1867c681519e4e56b7
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.6
  The epoll extension, compiled for PHP 8.6 and enabled on install.
+
+Package: php8.6-extended
+Version: 1+ubuntu24.04
+Architecture: all
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Depends: php8.6-epoll, php8.6-multicurl, php8.6-posi
+Homepage: https://github.com/php-io-extensions/apt
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.6-extended/php8.6-extended_1+ubuntu24.04_all.deb
+Size: 960
+SHA256: d5a218ae5aa5687fbd01e6ac5f68faab6d836228eb1f35a72f822f918710d72f
+SHA1: 54634fd0a40348a8943bdadf692a39495af21fc1
+MD5sum: 70006c13294e642b77254d8eee575828
+Description: I/O and concurrency extensions, for PHP 8.6
+ Installs epoll, multicurl and posi for PHP 8.6, each enabled.
 
 Package: php8.6-ftdi
 Source: php-ftdi
@@ -805,6 +921,22 @@ MD5sum: 2a9c92992fef90d72a8b217d26f1dc1a
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.6, thread safe (ZTS)
  The epoll extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
+Package: php8.6-zts-extended
+Version: 1+ubuntu24.04
+Architecture: all
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Depends: php8.6-zts-parallel, php8.6-zts-epoll, php8.6-zts-multicurl, php8.6-zts-posi
+Homepage: https://github.com/php-io-extensions/apt
+Priority: optional
+Section: php
+Filename: pool/main/p/php8.6-zts-extended/php8.6-zts-extended_1+ubuntu24.04_all.deb
+Size: 996
+SHA256: 8e2b604b41937a40db200561945964e39f7e0b68dbeda7614dfc4ec14c37ff07
+SHA1: ad5dd7a61fb3422fd69e6c3bba411ac8a5cc0f0f
+MD5sum: 7ac07e6fc9beca9b0526589172df125b
+Description: I/O and concurrency extensions, for PHP 8.6, thread safe (ZTS)
+ Installs parallel, epoll, multicurl and posi for PHP 8.6, thread safe (ZTS), each enabled.
+
 Package: php8.6-zts-ftdi
 Source: php-ftdi
 Version: 0.12.0-1+ubuntu24.04
@@ -858,6 +990,24 @@ SHA1: 8890d5f31e621381cdb58c3f1baadcdbff199ef4
 MD5sum: e9f2f059c523081922b31b508b8bb8ac
 Description: libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles, for PHP 8.6, thread safe (ZTS)
  The multicurl extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
+
+Package: php8.6-zts-parallel
+Source: php-parallel
+Version: 1.2.16-1+ubuntu24.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 140
+Depends: phpapi-20261112-zts, libc6 (>= 2.34)
+Homepage: https://github.com/krakjoe/parallel
+Priority: optional
+Section: php
+Filename: pool/main/p/php-parallel/php8.6-zts-parallel_1.2.16-1+ubuntu24.04_amd64.deb
+Size: 46354
+SHA256: 9ad37610a4d8e84f2edd87bfe2c1dbdb01130bcb579d7374d1659efbf0338f9b
+SHA1: 6e99b83ea8404b69fe30d4fd040dc3e196dd77a7
+MD5sum: 2613c3faf9660b10cde1828da5b9d8a8
+Description: A succinct parallel concurrency API for PHP 8, for PHP 8.6, thread safe (ZTS)
+ The parallel extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
 Package: php8.6-zts-posi
 Source: php-posi
