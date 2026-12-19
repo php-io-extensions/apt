@@ -16,6 +16,24 @@ MD5sum: 06e12677ab8e49f249a880b323df7fdf
 Description: 1:1 PHP bindings of the Linux character device requests that have no library: spidev, i2c-dev, fbdev, dma-heap and dma-buf, for PHP 8.4
  The chardev extension, compiled for PHP 8.4 and enabled on install.
 
+Package: php8.4-drm
+Source: php-drm
+Version: 0.12.0-1+ubuntu26.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 101
+Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.14), libdrm2 (>= 2.4.114)
+Homepage: https://github.com/php-io-extensions/drm
+Priority: optional
+Section: php
+Filename: pool/main/p/php-drm/php8.4-drm_0.12.0-1+ubuntu26.04_amd64.deb
+Size: 24672
+SHA256: dfa067a2154fd77c6837fc27da1fc24d4845a303c1a2df080e5da0f4d2a86c84
+SHA1: 480bc75bc68e05887c66928fbb20e331809c8d68
+MD5sum: e6a2f002d00e3c46e7a15beb28a7821e
+Description: 1:1 PHP bindings of libdrm's mode setting: connectors, modes, dumb buffers and framebuffers, for PHP 8.4
+ The drm extension, compiled for PHP 8.4 and enabled on install.
+
 Package: php8.4-epoll
 Source: php-epoll
 Version: 0.12.1-1+ubuntu26.04
@@ -165,6 +183,24 @@ Description: Files for building extensions for PHP 8.4 ZTS
  The headers of PHP 8.4 built with Zend Thread Safety, with phpize and
  php-config, run as phpize8.4-zts and php-config8.4-zts.
 
+Package: php8.4-zts-drm
+Source: php-drm
+Version: 0.12.0-1+ubuntu26.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 104
+Depends: phpapi-20240924-zts, libc6 (>= 2.14), libdrm2 (>= 2.4.114)
+Homepage: https://github.com/php-io-extensions/drm
+Priority: optional
+Section: php
+Filename: pool/main/p/php-drm/php8.4-zts-drm_0.12.0-1+ubuntu26.04_amd64.deb
+Size: 24708
+SHA256: e1bb4678c231110ec520a437b4706fa85bff08812891c3fa8f7d919b5d169ebe
+SHA1: 829f3675172df82dc31e9a69dcf2f7b8e7720324
+MD5sum: b1ee206e3b1db61e0512bcdcba146376
+Description: 1:1 PHP bindings of libdrm's mode setting: connectors, modes, dumb buffers and framebuffers, for PHP 8.4, thread safe (ZTS)
+ The drm extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
+
 Package: php8.4-zts-epoll
 Source: php-epoll
 Version: 0.12.1-1+ubuntu26.04
@@ -272,6 +308,24 @@ SHA1: 44129703dfdcf7b4b598c4ce5741e2e81e2a01a5
 MD5sum: d0f19104093ec2aee70fbbb7a6e46735
 Description: 1:1 PHP bindings of the Linux character device requests that have no library: spidev, i2c-dev, fbdev, dma-heap and dma-buf, for PHP 8.5
  The chardev extension, compiled for PHP 8.5 and enabled on install.
+
+Package: php8.5-drm
+Source: php-drm
+Version: 0.12.0-1+ubuntu26.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 101
+Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.14), libdrm2 (>= 2.4.114)
+Homepage: https://github.com/php-io-extensions/drm
+Priority: optional
+Section: php
+Filename: pool/main/p/php-drm/php8.5-drm_0.12.0-1+ubuntu26.04_amd64.deb
+Size: 24706
+SHA256: b8cd28992d8d221f3d0c3030b80718e6a1378435ec2ab23f291384c9b7b673af
+SHA1: ca56ae65a944716f53564574bb9371e4a71c9c1e
+MD5sum: 9949969ba9669122949fdd0c08f29018
+Description: 1:1 PHP bindings of libdrm's mode setting: connectors, modes, dumb buffers and framebuffers, for PHP 8.5
+ The drm extension, compiled for PHP 8.5 and enabled on install.
 
 Package: php8.5-epoll
 Source: php-epoll
@@ -422,6 +476,24 @@ Description: Files for building extensions for PHP 8.5 ZTS
  The headers of PHP 8.5 built with Zend Thread Safety, with phpize and
  php-config, run as phpize8.5-zts and php-config8.5-zts.
 
+Package: php8.5-zts-drm
+Source: php-drm
+Version: 0.12.0-1+ubuntu26.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 104
+Depends: phpapi-20250925-zts, libc6 (>= 2.14), libdrm2 (>= 2.4.114)
+Homepage: https://github.com/php-io-extensions/drm
+Priority: optional
+Section: php
+Filename: pool/main/p/php-drm/php8.5-zts-drm_0.12.0-1+ubuntu26.04_amd64.deb
+Size: 24736
+SHA256: a8d0d45ca48584b0934f8d8c8c6a3b006135a890f71addbfc20a5c34e9d206c5
+SHA1: 9320ab81e4bd5fdc24043a485b244e8d78a4c23d
+MD5sum: 30a0425823588e0248e499853f2a30b5
+Description: 1:1 PHP bindings of libdrm's mode setting: connectors, modes, dumb buffers and framebuffers, for PHP 8.5, thread safe (ZTS)
+ The drm extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
+
 Package: php8.5-zts-epoll
 Source: php-epoll
 Version: 0.12.1-1+ubuntu26.04
@@ -529,6 +601,24 @@ SHA1: 8beba857f7f3453c7f23a64c0b7a2bcab98021ae
 MD5sum: a482d07fc4b52fc00e693a7e0778605c
 Description: 1:1 PHP bindings of the Linux character device requests that have no library: spidev, i2c-dev, fbdev, dma-heap and dma-buf, for PHP 8.6
  The chardev extension, compiled for PHP 8.6 and enabled on install.
+
+Package: php8.6-drm
+Source: php-drm
+Version: 0.12.0-1+ubuntu26.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 101
+Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.14), libdrm2 (>= 2.4.114)
+Homepage: https://github.com/php-io-extensions/drm
+Priority: optional
+Section: php
+Filename: pool/main/p/php-drm/php8.6-drm_0.12.0-1+ubuntu26.04_amd64.deb
+Size: 24914
+SHA256: 7f69c2d94baa192e2a4ddbf181c43236abc9910c35a5a4c1e1bf04ed6be19a38
+SHA1: c74a73011d6dd2dc90efee8646be8d36aefeffaf
+MD5sum: db990a171adf8044482f8999fb1b4e29
+Description: 1:1 PHP bindings of libdrm's mode setting: connectors, modes, dumb buffers and framebuffers, for PHP 8.6
+ The drm extension, compiled for PHP 8.6 and enabled on install.
 
 Package: php8.6-epoll
 Source: php-epoll
@@ -678,6 +768,24 @@ MD5sum: 64c123a69d441a869c9fc62518850c4e
 Description: Files for building extensions for PHP 8.6 ZTS
  The headers of PHP 8.6 built with Zend Thread Safety, with phpize and
  php-config, run as phpize8.6-zts and php-config8.6-zts.
+
+Package: php8.6-zts-drm
+Source: php-drm
+Version: 0.12.0-1+ubuntu26.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 104
+Depends: phpapi-20261112-zts, libc6 (>= 2.14), libdrm2 (>= 2.4.114)
+Homepage: https://github.com/php-io-extensions/drm
+Priority: optional
+Section: php
+Filename: pool/main/p/php-drm/php8.6-zts-drm_0.12.0-1+ubuntu26.04_amd64.deb
+Size: 24684
+SHA256: 7cff20937ec40809a5592455fd14a5f0474bba0ce50c2da9e96ac16bd8036d53
+SHA1: 0fbef7016a2ad6f85d1851ac685b41c026205dec
+MD5sum: fcec4260534fabf96058a2a2ce48860a
+Description: 1:1 PHP bindings of libdrm's mode setting: connectors, modes, dumb buffers and framebuffers, for PHP 8.6, thread safe (ZTS)
+ The drm extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
 Package: php8.6-zts-epoll
 Source: php-epoll
