@@ -1,3 +1,21 @@
+Package: php8.4-blend2d
+Source: php-blend2d
+Version: 0.12.1-1+ubuntu24.04
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 1508
+Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.38), libstdc++6 (>= 4.1.1)
+Homepage: https://github.com/php-io-extensions/blend2d
+Priority: optional
+Section: php
+Filename: pool/main/p/php-blend2d/php8.4-blend2d_0.12.1-1+ubuntu24.04_armhf.deb
+Size: 630420
+SHA256: a0ef75ace6facc74fd619e90d2270eed3ca52726c4983df34a4f60b91307e00f
+SHA1: 24a19fc15781cc029fecfb1931e4b9cb769a37ce
+MD5sum: b7458dcc292591b580c91ef50e31d6f8
+Description: 1:1 PHP bindings of Blend2D 0.22.0's C API, a 2D vector graphics engine with JIT-compiled pipelines (paths, strokes, gradients, patterns, images, fonts and text, PNG/JPEG/BMP/QOI codecs, multi-threaded rendering), compiled into the extension with the asmjit it embeds, for PHP 8.4
+ The blend2d extension, compiled for PHP 8.4 and enabled on install.
+
 Package: php8.4-chardev
 Source: php-chardev
 Version: 0.12.0-1+ubuntu24.04
@@ -197,6 +215,24 @@ Description: PHP 8.4 command line interpreter, thread safe (ZTS)
  sits beside the php8.4 packages of the distribution without replacing them.
  .
  Its configuration is in /etc/php-zts/8.4.
+
+Package: php8.4-zts-blend2d
+Source: php-blend2d
+Version: 0.12.1-1+ubuntu24.04
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 1507
+Depends: phpapi-20240924-zts, libc6 (>= 2.38), libstdc++6 (>= 4.1.1)
+Homepage: https://github.com/php-io-extensions/blend2d
+Priority: optional
+Section: php
+Filename: pool/main/p/php-blend2d/php8.4-zts-blend2d_0.12.1-1+ubuntu24.04_armhf.deb
+Size: 630500
+SHA256: 76c1b396c615bab84dc828fe85d06f33c2d177297f20f45e03f7d1a6e3bf0239
+SHA1: 7db74529aaca7b5b8d7f07232a06595943067d7d
+MD5sum: d5387e05a5d7029b6652aba5d116fa8a
+Description: 1:1 PHP bindings of Blend2D 0.22.0's C API, a 2D vector graphics engine with JIT-compiled pipelines (paths, strokes, gradients, patterns, images, fonts and text, PNG/JPEG/BMP/QOI codecs, multi-threaded rendering), compiled into the extension with the asmjit it embeds, for PHP 8.4, thread safe (ZTS)
+ The blend2d extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
 Package: php8.4-zts-chardev
 Source: php-chardev
@@ -413,6 +449,24 @@ MD5sum: b61c41fc32c8c1fc68b1c9b596250ea2
 Description: 1:1 PHP bindings of Qt 6 as classes named after their C++ counterparts, for PHP 8.4, thread safe (ZTS)
  The qt extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
+Package: php8.5-blend2d
+Source: php-blend2d
+Version: 0.12.1-1+ubuntu24.04
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 1508
+Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.38), libstdc++6 (>= 4.1.1)
+Homepage: https://github.com/php-io-extensions/blend2d
+Priority: optional
+Section: php
+Filename: pool/main/p/php-blend2d/php8.5-blend2d_0.12.1-1+ubuntu24.04_armhf.deb
+Size: 630846
+SHA256: 6e63e01044df87642994359c825a946a946ae2a573ebe6d3d7e95fe5afd35599
+SHA1: f21e4cc3c2c240742c61d62e059fe4b97c5d8a4c
+MD5sum: d5c322aa5764047f2c6e202caa8d1213
+Description: 1:1 PHP bindings of Blend2D 0.22.0's C API, a 2D vector graphics engine with JIT-compiled pipelines (paths, strokes, gradients, patterns, images, fonts and text, PNG/JPEG/BMP/QOI codecs, multi-threaded rendering), compiled into the extension with the asmjit it embeds, for PHP 8.5
+ The blend2d extension, compiled for PHP 8.5 and enabled on install.
+
 Package: php8.5-chardev
 Source: php-chardev
 Version: 0.12.0-1+ubuntu24.04
@@ -612,6 +666,24 @@ Description: PHP 8.5 command line interpreter, thread safe (ZTS)
  sits beside the php8.5 packages of the distribution without replacing them.
  .
  Its configuration is in /etc/php-zts/8.5.
+
+Package: php8.5-zts-blend2d
+Source: php-blend2d
+Version: 0.12.1-1+ubuntu24.04
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 1507
+Depends: phpapi-20250925-zts, libc6 (>= 2.38), libstdc++6 (>= 4.1.1)
+Homepage: https://github.com/php-io-extensions/blend2d
+Priority: optional
+Section: php
+Filename: pool/main/p/php-blend2d/php8.5-zts-blend2d_0.12.1-1+ubuntu24.04_armhf.deb
+Size: 630594
+SHA256: c006eb3ea06179cbc5d942d90240e96d7253ff1aa47a0934a62b51144b370eea
+SHA1: 5e530e2cff55b67422c1388f26924ff105c33cba
+MD5sum: decc929c47b643a69f47dc04050f1857
+Description: 1:1 PHP bindings of Blend2D 0.22.0's C API, a 2D vector graphics engine with JIT-compiled pipelines (paths, strokes, gradients, patterns, images, fonts and text, PNG/JPEG/BMP/QOI codecs, multi-threaded rendering), compiled into the extension with the asmjit it embeds, for PHP 8.5, thread safe (ZTS)
+ The blend2d extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
 Package: php8.5-zts-chardev
 Source: php-chardev
@@ -828,6 +900,24 @@ MD5sum: da3754b9c9148b1e2a316d6fd74695f8
 Description: 1:1 PHP bindings of Qt 6 as classes named after their C++ counterparts, for PHP 8.5, thread safe (ZTS)
  The qt extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
+Package: php8.6-blend2d
+Source: php-blend2d
+Version: 0.12.1-1+ubuntu24.04
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 1512
+Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.38), libstdc++6 (>= 4.1.1)
+Homepage: https://github.com/php-io-extensions/blend2d
+Priority: optional
+Section: php
+Filename: pool/main/p/php-blend2d/php8.6-blend2d_0.12.1-1+ubuntu24.04_armhf.deb
+Size: 630512
+SHA256: 8cf413a152cac964a189db5340403321396052d46ade59b04b767c9a04c44e42
+SHA1: 9a78d01b0a4f26d085913cd2d7ccf45c7c3ada69
+MD5sum: 44b915da45ac7231cfcd814b0cbe4385
+Description: 1:1 PHP bindings of Blend2D 0.22.0's C API, a 2D vector graphics engine with JIT-compiled pipelines (paths, strokes, gradients, patterns, images, fonts and text, PNG/JPEG/BMP/QOI codecs, multi-threaded rendering), compiled into the extension with the asmjit it embeds, for PHP 8.6
+ The blend2d extension, compiled for PHP 8.6 and enabled on install.
+
 Package: php8.6-chardev
 Source: php-chardev
 Version: 0.12.0-1+ubuntu24.04
@@ -1027,6 +1117,24 @@ Description: PHP 8.6 command line interpreter, thread safe (ZTS)
  sits beside the php8.6 packages of the distribution without replacing them.
  .
  Its configuration is in /etc/php-zts/8.6.
+
+Package: php8.6-zts-blend2d
+Source: php-blend2d
+Version: 0.12.1-1+ubuntu24.04
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 1511
+Depends: phpapi-20261112-zts, libc6 (>= 2.38), libstdc++6 (>= 4.1.1)
+Homepage: https://github.com/php-io-extensions/blend2d
+Priority: optional
+Section: php
+Filename: pool/main/p/php-blend2d/php8.6-zts-blend2d_0.12.1-1+ubuntu24.04_armhf.deb
+Size: 629904
+SHA256: 9ba45e18f5e0ae0b084748f1dadbd4eef4915af29b2f1d62f8174c1abaa8a9b4
+SHA1: 29a7ad8a5b3088738f48d3e0b8c9e2ce3323748b
+MD5sum: fc40f50568aee28db8d409d23cd9266b
+Description: 1:1 PHP bindings of Blend2D 0.22.0's C API, a 2D vector graphics engine with JIT-compiled pipelines (paths, strokes, gradients, patterns, images, fonts and text, PNG/JPEG/BMP/QOI codecs, multi-threaded rendering), compiled into the extension with the asmjit it embeds, for PHP 8.6, thread safe (ZTS)
+ The blend2d extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
 Package: php8.6-zts-chardev
 Source: php-chardev
