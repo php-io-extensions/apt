@@ -3,6 +3,8 @@
 # test.sh <major.minor>
 # A suite is Pest when composer.json requires it for development, and otherwise the .phpt files under tests/,
 # run by the run-tests.php that php<major.minor>-zts-dev carries, taken from /zts/ without installing it.
+# The packages composer.json lists in extra.venusian.system.apt.test are installed for the suite alone; where they
+# bring xvfb-run, the suite runs under it, for an extension whose tests open windows.
 set -eu
 
 PHP_SERIES="$1"
@@ -20,6 +22,16 @@ for php in $PHPS; do
     "$php" --ri "$EXTENSION"
 done
 
+TEST_DEPENDS="$("$ZTS" -r 'echo implode(" ", json_decode(file_get_contents("composer.json"), true)["extra"]["venusian"]["system"]["apt"]["test"] ?? []);')"
+if [ -n "$TEST_DEPENDS" ]; then
+    # shellcheck disable=SC2086 # one package per word
+    apt-get install -y --no-install-recommends $TEST_DEPENDS > /dev/null
+fi
+DISPLAY_RUN=""
+if command -v xvfb-run > /dev/null; then
+    DISPLAY_RUN="xvfb-run -a"
+fi
+
 if [ "$PEST" = no ]; then
     find tests -name '*.phpt' | grep -q . || { echo "$EXTENSION has neither a Pest suite nor .phpt tests" >&2; exit 1; }
     mkdir /tmp/zts-dev
@@ -28,7 +40,7 @@ if [ "$PEST" = no ]; then
     for php in $PHPS; do
         echo "== $php tests"
         # -P runs each test on this PHP, with the extension loaded from its .ini as a user's PHP has it
-        NO_INTERACTION=1 "$php" -d memory_limit=512M "$RUN_TESTS" -P -q --show-diff tests
+        NO_INTERACTION=1 $DISPLAY_RUN "$php" -d memory_limit=512M "$RUN_TESTS" -P -q --show-diff tests
     done
     exit 0
 fi
@@ -41,5 +53,5 @@ fi
 
 for php in $PHPS; do
     echo "== $php tests"
-    "$php" -d memory_limit=512M vendor/bin/pest --ci --colors=never
+    $DISPLAY_RUN "$php" -d memory_limit=512M vendor/bin/pest --ci --colors=never
 done

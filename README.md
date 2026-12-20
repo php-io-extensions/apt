@@ -196,6 +196,7 @@ Nothing about an extension is kept in this repository. A build reads it from the
 | `composer.json`: `name`, `description` | the package's homepage on GitHub and its description |
 | `composer.json`: `require` entries named `ext-*` | dependencies. On the system PHP, `ext-curl` becomes `php8.4-curl` unless that PHP has curl compiled in. The thread-safe PHP is one package, so it has to have the extension compiled in, and the build stops if it does not |
 | `composer.json`: `extra.venusian.system.apt.build` | the packages installed before the build, such as `libcurl4-openssl-dev` |
+| `composer.json`: `extra.venusian.system.apt.test` | the packages installed for the test suite alone, after each PHP has reported the extension loaded. Where they include `xvfb`, the suite runs under `xvfb-run`, for an extension whose tests open windows |
 | `LICENSE` | the package's copyright file |
 | `tests/`, and Pest in `require-dev` | the gate: `composer install`, then `vendor/bin/pest`, on both PHPs. Without Pest in `require-dev`, the `.phpt` files under `tests/` are the gate, run by PHP's own `run-tests.php` |
 
