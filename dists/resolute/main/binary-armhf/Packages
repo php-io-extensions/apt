@@ -104,6 +104,24 @@ MD5sum: af2fba3bb0690d61518577db62de4209
 Description: 1:1 PHP bindings of libgpiod 2.2, compiled in: GPIO lines, their settings and edge events, for PHP 8.4
  The gpiod extension, compiled for PHP 8.4 and enabled on install.
 
+Package: php8.4-gtk
+Source: php-gtk
+Version: 0.12.0-1+ubuntu26.04
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 408
+Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.4), libcairo2 (>= 1.10.0), libglib2.0-0t64 (>= 2.54.0), libgtk-4-1 (>= 4.19.4)
+Homepage: https://github.com/php-io-extensions/gtk
+Priority: optional
+Section: php
+Filename: pool/main/p/php-gtk/php8.4-gtk_0.12.0-1+ubuntu26.04_armhf.deb
+Size: 110824
+SHA256: 37a17dd413d6e676aa285c7a41be43d2c74c688a96903b40266824a35a94b91e
+SHA1: 02a99f2dd23264a55aec7902d32faff1cb1bc82c
+MD5sum: ec467a0efbe058f4f24301a028bb9e45
+Description: 1:1 PHP bindings of GTK 4 and the GLib main loop it runs on, as functions and classes named after their C counterparts, for PHP 8.4
+ The gtk extension, compiled for PHP 8.4 and enabled on install.
+
 Package: php8.4-multicurl
 Source: php-multicurl
 Version: 0.12.0-1+ubuntu26.04
@@ -287,6 +305,24 @@ MD5sum: 56a21026bbc3d2ebf13f625699d3a24c
 Description: 1:1 PHP bindings of libgpiod 2.2, compiled in: GPIO lines, their settings and edge events, for PHP 8.4, thread safe (ZTS)
  The gpiod extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
+Package: php8.4-zts-gtk
+Source: php-gtk
+Version: 0.12.0-1+ubuntu26.04
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 407
+Depends: phpapi-20240924-zts, libc6 (>= 2.4), libcairo2 (>= 1.10.0), libglib2.0-0t64 (>= 2.54.0), libgtk-4-1 (>= 4.19.4)
+Homepage: https://github.com/php-io-extensions/gtk
+Priority: optional
+Section: php
+Filename: pool/main/p/php-gtk/php8.4-zts-gtk_0.12.0-1+ubuntu26.04_armhf.deb
+Size: 111430
+SHA256: a3781c9f97204b6244e2406ee10f710eec41ef788c8e9d7f5f6a652a378b7c4b
+SHA1: 24170114be8043cdbb1b422912bfc236ea328522
+MD5sum: 87b23ff89e9915964be7086c15946959
+Description: 1:1 PHP bindings of GTK 4 and the GLib main loop it runs on, as functions and classes named after their C counterparts, for PHP 8.4, thread safe (ZTS)
+ The gtk extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
+
 Package: php8.4-zts-multicurl
 Source: php-multicurl
 Version: 0.12.0-1+ubuntu26.04
@@ -446,6 +482,24 @@ SHA1: 21ff815ce2866ab00cb1f4f8792e723c47a640ba
 MD5sum: 91c480ecfc1223177fcc6cfea750ec08
 Description: 1:1 PHP bindings of libgpiod 2.2, compiled in: GPIO lines, their settings and edge events, for PHP 8.5
  The gpiod extension, compiled for PHP 8.5 and enabled on install.
+
+Package: php8.5-gtk
+Source: php-gtk
+Version: 0.12.0-1+ubuntu26.04
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 408
+Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.4), libcairo2 (>= 1.10.0), libglib2.0-0t64 (>= 2.54.0), libgtk-4-1 (>= 4.19.4)
+Homepage: https://github.com/php-io-extensions/gtk
+Priority: optional
+Section: php
+Filename: pool/main/p/php-gtk/php8.5-gtk_0.12.0-1+ubuntu26.04_armhf.deb
+Size: 110740
+SHA256: 6094cf7f6ed378c873b51180e4a76dbe244e79cdd33f03d3eb5cbeeff753737b
+SHA1: ac582974d337eee97be11b234aee4d514dfd0908
+MD5sum: 7d611d7884cc342fba9cfe1a46c48ba9
+Description: 1:1 PHP bindings of GTK 4 and the GLib main loop it runs on, as functions and classes named after their C counterparts, for PHP 8.5
+ The gtk extension, compiled for PHP 8.5 and enabled on install.
 
 Package: php8.5-multicurl
 Source: php-multicurl
@@ -630,6 +684,24 @@ MD5sum: 4949f5d91c880d14c9835f4bc66e0cee
 Description: 1:1 PHP bindings of libgpiod 2.2, compiled in: GPIO lines, their settings and edge events, for PHP 8.5, thread safe (ZTS)
  The gpiod extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
+Package: php8.5-zts-gtk
+Source: php-gtk
+Version: 0.12.0-1+ubuntu26.04
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 407
+Depends: phpapi-20250925-zts, libc6 (>= 2.4), libcairo2 (>= 1.10.0), libglib2.0-0t64 (>= 2.54.0), libgtk-4-1 (>= 4.19.4)
+Homepage: https://github.com/php-io-extensions/gtk
+Priority: optional
+Section: php
+Filename: pool/main/p/php-gtk/php8.5-zts-gtk_0.12.0-1+ubuntu26.04_armhf.deb
+Size: 111424
+SHA256: 4b6a3fe30f643f9bac77c209a62c772b25e27d06316d310eff09faef7b71a548
+SHA1: 1ff545c499447d1f71fe13e9094f6b5bc47148ca
+MD5sum: 5bb25a46f31619229de5dff270573fe3
+Description: 1:1 PHP bindings of GTK 4 and the GLib main loop it runs on, as functions and classes named after their C counterparts, for PHP 8.5, thread safe (ZTS)
+ The gtk extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
+
 Package: php8.5-zts-multicurl
 Source: php-multicurl
 Version: 0.12.0-1+ubuntu26.04
@@ -789,6 +861,24 @@ SHA1: 50dcc9ae683127474971969346d0b8721d754a73
 MD5sum: 92076d16172b36ec712924672f76cdfe
 Description: 1:1 PHP bindings of libgpiod 2.2, compiled in: GPIO lines, their settings and edge events, for PHP 8.6
  The gpiod extension, compiled for PHP 8.6 and enabled on install.
+
+Package: php8.6-gtk
+Source: php-gtk
+Version: 0.12.0-1+ubuntu26.04
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 408
+Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.4), libcairo2 (>= 1.10.0), libglib2.0-0t64 (>= 2.54.0), libgtk-4-1 (>= 4.19.4)
+Homepage: https://github.com/php-io-extensions/gtk
+Priority: optional
+Section: php
+Filename: pool/main/p/php-gtk/php8.6-gtk_0.12.0-1+ubuntu26.04_armhf.deb
+Size: 109512
+SHA256: fc2a464ee364fba75fe82a39f30b1fc3d05a706a6e594a6b3e0cec6ef3eedf9a
+SHA1: d94363f18b3099c0ccbb89e7d4714923fd411235
+MD5sum: bf260823a85086dde7324af3faa59dbd
+Description: 1:1 PHP bindings of GTK 4 and the GLib main loop it runs on, as functions and classes named after their C counterparts, for PHP 8.6
+ The gtk extension, compiled for PHP 8.6 and enabled on install.
 
 Package: php8.6-multicurl
 Source: php-multicurl
@@ -972,6 +1062,24 @@ SHA1: bb9234ca241ecd14ee8d8256a7869123cb2306b2
 MD5sum: 6580b5c5a3e5f9f7c49c6eee0344798b
 Description: 1:1 PHP bindings of libgpiod 2.2, compiled in: GPIO lines, their settings and edge events, for PHP 8.6, thread safe (ZTS)
  The gpiod extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
+
+Package: php8.6-zts-gtk
+Source: php-gtk
+Version: 0.12.0-1+ubuntu26.04
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 407
+Depends: phpapi-20261112-zts, libc6 (>= 2.4), libcairo2 (>= 1.10.0), libglib2.0-0t64 (>= 2.54.0), libgtk-4-1 (>= 4.19.4)
+Homepage: https://github.com/php-io-extensions/gtk
+Priority: optional
+Section: php
+Filename: pool/main/p/php-gtk/php8.6-zts-gtk_0.12.0-1+ubuntu26.04_armhf.deb
+Size: 109424
+SHA256: d96b5880bf41da6e942661723b792d831a5841c7a54808fe91081349fc5c9571
+SHA1: 40b67be28743a3b6c45376fe1b05980d72af3890
+MD5sum: e097f6a5440564457a89a85f1f4b94d1
+Description: 1:1 PHP bindings of GTK 4 and the GLib main loop it runs on, as functions and classes named after their C counterparts, for PHP 8.6, thread safe (ZTS)
+ The gtk extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
 Package: php8.6-zts-multicurl
 Source: php-multicurl
