@@ -45,7 +45,7 @@ VERSION="$(sed -nE 's/^#[[:space:]]*define PHP_[A-Z0-9_]+_VERSION "([^"]+)".*/\1
 [ -n "$VERSION" ] || { echo "No PHP_*_VERSION in the headers of $EXTENSION" >&2; exit 1; }
 
 if ! ls "$OUT/php${PHP_SERIES}-zts-dev_"*"_${ARCH}.deb" > /dev/null 2>&1; then
-    RELEASE="$RELEASE" "$HERE/../repo/fetch.sh" "^php${PHP_SERIES}-zts(-dev)?_.*_${ARCH}\.deb\$"
+    RELEASE="$RELEASE" "$HERE/../repo/fetch.sh" "^php${PHP_SERIES}-zts(-dev)?_.*_${ARCH}\.deb\$" "$ARCH"
 fi
 cp "$OUT/php${PHP_SERIES}-zts_"*"_${ARCH}.deb" "$OUT/php${PHP_SERIES}-zts-dev_"*"_${ARCH}.deb" "$WORK/zts/" \
     || { echo "No php${PHP_SERIES}-zts for $ARCH is built or published for $RELEASE: RELEASE=$RELEASE php-zts/build.sh $PHP_SERIES $ARCH" >&2; exit 1; }
