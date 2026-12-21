@@ -320,6 +320,24 @@ MD5sum: 01e8c12b7946d8af8eb3a5dcf6802792
 Description: 1:1 PHP bindings of Qt 6 as classes named after their C++ counterparts, for PHP 8.4
  The qt extension, compiled for PHP 8.4 and enabled on install.
 
+Package: php8.4-spirv-cross
+Source: php-spirv-cross
+Version: 0.12.0-1+deb13
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 152
+Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.4), libspirv-cross-c-shared0 (>= 2021.01.15+1.4.304.1)
+Homepage: https://github.com/php-io-extensions/spirv-cross
+Priority: optional
+Section: php
+Filename: pool/main/p/php-spirv-cross/php8.4-spirv-cross_0.12.0-1+deb13_armhf.deb
+Size: 35284
+SHA256: a88e9166023cc636dffef02cbd928dbb8aa8661872ade7ab5e338a8c6d69b69c
+SHA1: e094789cc8603cf1e2e7596582fb4977e15c3b7c
+MD5sum: db18bcd7636071851439f208a409f38d
+Description: 1:1 PHP bindings of SPIRV-Cross's C API: SPIR-V reflected and cross-compiled to MSL, GLSL and HLSL, for PHP 8.4
+ The spirv_cross extension, compiled for PHP 8.4 and enabled on install.
+
 Package: php8.4-zts
 Version: 8.4.28-1+deb13
 Architecture: armhf
@@ -701,6 +719,24 @@ MD5sum: 75e691f5351bfbc9f76d4acad9b7b174
 Description: 1:1 PHP bindings of Qt 6 as classes named after their C++ counterparts, for PHP 8.4, thread safe (ZTS)
  The qt extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
+Package: php8.4-zts-spirv-cross
+Source: php-spirv-cross
+Version: 0.12.0-1+deb13
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 151
+Depends: phpapi-20240924-zts, libc6 (>= 2.4), libspirv-cross-c-shared0 (>= 2021.01.15+1.4.304.1)
+Homepage: https://github.com/php-io-extensions/spirv-cross
+Priority: optional
+Section: php
+Filename: pool/main/p/php-spirv-cross/php8.4-zts-spirv-cross_0.12.0-1+deb13_armhf.deb
+Size: 35180
+SHA256: 522861aabf861c3b32879cb752c54449cd90c4755925c15e52f829927a947d38
+SHA1: 63e58b0949624c80b55b7fa9e9ce50b9ef6c304b
+MD5sum: 85346c1f87e2b9cfb790d59d10a6cde7
+Description: 1:1 PHP bindings of SPIRV-Cross's C API: SPIR-V reflected and cross-compiled to MSL, GLSL and HLSL, for PHP 8.4, thread safe (ZTS)
+ The spirv_cross extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
+
 Package: php8.5-blend2d
 Source: php-blend2d
 Version: 0.12.1-1+deb13
@@ -1022,6 +1058,24 @@ SHA1: 624e5970ced670b4cfab7bc546e3b77462a0c502
 MD5sum: bd877ac0bc494afe8f5bebef666bc116
 Description: 1:1 PHP bindings of Qt 6 as classes named after their C++ counterparts, for PHP 8.5
  The qt extension, compiled for PHP 8.5 and enabled on install.
+
+Package: php8.5-spirv-cross
+Source: php-spirv-cross
+Version: 0.12.0-1+deb13
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 152
+Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.4), libspirv-cross-c-shared0 (>= 2021.01.15+1.4.304.1)
+Homepage: https://github.com/php-io-extensions/spirv-cross
+Priority: optional
+Section: php
+Filename: pool/main/p/php-spirv-cross/php8.5-spirv-cross_0.12.0-1+deb13_armhf.deb
+Size: 35364
+SHA256: 14711a05badcae55b86a9fa7fc2c05ac0371b40a3848f331f495745fe7070f0d
+SHA1: d3ffd9233aa6e553500b0934b12d14bf267bd7d2
+MD5sum: 88b5a1c166f0f749d5e52e1a5f6913d1
+Description: 1:1 PHP bindings of SPIRV-Cross's C API: SPIR-V reflected and cross-compiled to MSL, GLSL and HLSL, for PHP 8.5
+ The spirv_cross extension, compiled for PHP 8.5 and enabled on install.
 
 Package: php8.5-zts
 Version: 8.5.14-1+deb13
@@ -1404,6 +1458,24 @@ MD5sum: 7d943e43edd99c4b8ce97434bf8be856
 Description: 1:1 PHP bindings of Qt 6 as classes named after their C++ counterparts, for PHP 8.5, thread safe (ZTS)
  The qt extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
+Package: php8.5-zts-spirv-cross
+Source: php-spirv-cross
+Version: 0.12.0-1+deb13
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 151
+Depends: phpapi-20250925-zts, libc6 (>= 2.4), libspirv-cross-c-shared0 (>= 2021.01.15+1.4.304.1)
+Homepage: https://github.com/php-io-extensions/spirv-cross
+Priority: optional
+Section: php
+Filename: pool/main/p/php-spirv-cross/php8.5-zts-spirv-cross_0.12.0-1+deb13_armhf.deb
+Size: 35168
+SHA256: d1de393533dbc2ac15c099b7089bcaa2d4c02bf1953c6436bbbef377caacfe6d
+SHA1: bbd010d9001484bc5b917645d59ba07357479341
+MD5sum: 1e8c0c8058cc9e6f758ebcba4eea3d53
+Description: 1:1 PHP bindings of SPIRV-Cross's C API: SPIR-V reflected and cross-compiled to MSL, GLSL and HLSL, for PHP 8.5, thread safe (ZTS)
+ The spirv_cross extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
+
 Package: php8.6-blend2d
 Source: php-blend2d
 Version: 0.12.1-1+deb13
@@ -1725,6 +1797,24 @@ SHA1: ab06e6c8c9666cb46b2bca4f45046e19ecdd5e35
 MD5sum: 87b97105c96d4ef080e4d75074cba3f5
 Description: 1:1 PHP bindings of Qt 6 as classes named after their C++ counterparts, for PHP 8.6
  The qt extension, compiled for PHP 8.6 and enabled on install.
+
+Package: php8.6-spirv-cross
+Source: php-spirv-cross
+Version: 0.12.0-1+deb13
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 152
+Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.4), libspirv-cross-c-shared0 (>= 2021.01.15+1.4.304.1)
+Homepage: https://github.com/php-io-extensions/spirv-cross
+Priority: optional
+Section: php
+Filename: pool/main/p/php-spirv-cross/php8.6-spirv-cross_0.12.0-1+deb13_armhf.deb
+Size: 35452
+SHA256: 4ac33e11a2cc4f4bc8b067e5916b6e038e3aa86f267c5d5b2370a67af87fe434
+SHA1: b7c87f973d118bd0f5da28dc735c225f90ed0185
+MD5sum: 7c5432287e4065153c6a49ba7eaf86e1
+Description: 1:1 PHP bindings of SPIRV-Cross's C API: SPIR-V reflected and cross-compiled to MSL, GLSL and HLSL, for PHP 8.6
+ The spirv_cross extension, compiled for PHP 8.6 and enabled on install.
 
 Package: php8.6-zts
 Version: 8.6.1-1+deb13
@@ -2106,4 +2196,22 @@ SHA1: afb4683ef6b118fb33ce2a8ab934539c93a18f80
 MD5sum: 0bd86f1ed87630dac3fd99586f005ba5
 Description: 1:1 PHP bindings of Qt 6 as classes named after their C++ counterparts, for PHP 8.6, thread safe (ZTS)
  The qt extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
+
+Package: php8.6-zts-spirv-cross
+Source: php-spirv-cross
+Version: 0.12.0-1+deb13
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 151
+Depends: phpapi-20261112-zts, libc6 (>= 2.4), libspirv-cross-c-shared0 (>= 2021.01.15+1.4.304.1)
+Homepage: https://github.com/php-io-extensions/spirv-cross
+Priority: optional
+Section: php
+Filename: pool/main/p/php-spirv-cross/php8.6-zts-spirv-cross_0.12.0-1+deb13_armhf.deb
+Size: 35128
+SHA256: 8d63fc3e92e0988c66ba5da5ec48592ef27c16b726ada909da35f88411f85148
+SHA1: 3a5802ac666f9e9240c3ba057c9ee9149c9ed088
+MD5sum: be7d14afc054f38120920523653a7051
+Description: 1:1 PHP bindings of SPIRV-Cross's C API: SPIR-V reflected and cross-compiled to MSL, GLSL and HLSL, for PHP 8.6, thread safe (ZTS)
+ The spirv_cross extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
