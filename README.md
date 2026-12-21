@@ -7,6 +7,7 @@
 [![Releases](https://img.shields.io/badge/releases-Debian_13_|_Ubuntu_24.04_|_Ubuntu_26.04-a80030?style=flat-square&logo=debian&logoColor=white)](releases)
 [![CPUs](https://img.shields.io/badge/CPUs-amd64_|_arm64_|_armhf-blue?style=flat-square)](#what-is-published)
 [![PHP](https://img.shields.io/badge/PHP-8.4_|_8.5_|_8.6-777bb4?style=flat-square&logo=php&logoColor=white)](php-zts/versions)
+[![Extensions](https://img.shields.io/badge/extensions-26_published-2ea44f?style=flat-square)](#what-is-published)
 </div>
 
 Every php-io-extension is a C extension. [PIE](https://github.com/php/pie) installs one by compiling it on the machine it will run on, which means a compiler, the PHP headers and the library's development files on every machine, and another build for every update.
@@ -23,16 +24,34 @@ The repository also ships a **thread-safe PHP**. Debian, Ubuntu and packages.sur
 
 ## What is published
 
-| Extension | Version | Packages | What it is |
-|---|---|---|---|
-| [epoll](https://github.com/php-io-extensions/epoll) | 0.12.1 | `php8.x-epoll`, `php8.x-zts-epoll` | Linux `epoll(7)` bindings as global PHP functions |
-| [multicurl](https://github.com/php-io-extensions/multicurl) | 0.12.0 | `php8.x-multicurl`, `php8.x-zts-multicurl` | libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles |
-| [posi](https://github.com/php-io-extensions/posi) | 0.12.0 | `php8.x-posi`, `php8.x-zts-posi` | POSIX descriptors, paths, processes and termios, with native buffers for `ioctl()` structs |
-| [chardev](https://github.com/php-io-extensions/chardev) | 0.12.0 | `php8.x-chardev`, `php8.x-zts-chardev` | Linux character device requests that have no library, bound 1:1: spidev, i2c-dev, fbdev, dma-heap and dma-buf |
-| [gpiod](https://github.com/php-io-extensions/gpiod) | 0.12.0 | `php8.x-gpiod`, `php8.x-zts-gpiod` | libgpiod 2.2 bound 1:1 and compiled in: GPIO lines, their settings and edge events |
-| [ftdi](https://github.com/php-io-extensions/ftdi) | 0.12.0 | `php8.x-ftdi`, `php8.x-zts-ftdi` | libftdi1 bound into PHP: FTDI USB devices, MPSSE, async transfers and EEPROM |
-| [glslang](https://github.com/php-io-extensions/glslang) | 0.12.0 | `php8.x-glslang`, `php8.x-zts-glslang` | glslang's C API bound 1:1 and compiled in: GLSL and HLSL compiled to SPIR-V |
-| [parallel](https://github.com/krakjoe/parallel) | 1.2.16 | `php8.x-zts-parallel` | Threads for PHP, by Joe Watkins. Built from its own repository, and for the thread-safe PHP only, which it requires |
+| Extension | Version | Packages | What it is | Used for |
+|---|---|---|---|---|
+| [epoll](https://github.com/php-io-extensions/epoll) | 0.12.1 | `php8.x-epoll`, `php8.x-zts-epoll` | Linux `epoll(7)` bindings as global PHP functions | Event loops |
+| [multicurl](https://github.com/php-io-extensions/multicurl) | 0.12.0 | `php8.x-multicurl`, `php8.x-zts-multicurl` | libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles | Networking, event loops |
+| [posi](https://github.com/php-io-extensions/posi) | 0.12.0 | `php8.x-posi`, `php8.x-zts-posi` | POSIX descriptors, paths, processes and termios, with native buffers for `ioctl()` structs | System, hardware |
+| [chardev](https://github.com/php-io-extensions/chardev) | 0.12.0 | `php8.x-chardev`, `php8.x-zts-chardev` | Linux character device requests that have no library, bound 1:1: spidev, i2c-dev, fbdev, dma-heap and dma-buf | Hardware |
+| [gpiod](https://github.com/php-io-extensions/gpiod) | 0.12.0 | `php8.x-gpiod`, `php8.x-zts-gpiod` | libgpiod 2.2 bound 1:1 and compiled in: GPIO lines, their settings and edge events | Hardware |
+| [ftdi](https://github.com/php-io-extensions/ftdi) | 0.12.0 | `php8.x-ftdi`, `php8.x-zts-ftdi` | libftdi1 bound into PHP: FTDI USB devices, MPSSE, async transfers and EEPROM | Hardware |
+| [glslang](https://github.com/php-io-extensions/glslang) | 0.12.0 | `php8.x-glslang`, `php8.x-zts-glslang` | glslang's C API bound 1:1 and compiled in: GLSL and HLSL compiled to SPIR-V | Shaders, GPU |
+| [drm](https://github.com/php-io-extensions/drm) | 0.12.0 | `php8.x-drm`, `php8.x-zts-drm` | libdrm's mode setting bound 1:1: connectors, modes, dumb buffers and framebuffers | Displays, hardware |
+| [evdev](https://github.com/php-io-extensions/evdev) | 0.12.0 | `php8.x-evdev`, `php8.x-zts-evdev` | libevdev bound 1:1: Linux evdev devices and uinput | Input, hardware |
+| [blend2d](https://github.com/php-io-extensions/blend2d) | 0.12.1 | `php8.x-blend2d`, `php8.x-zts-blend2d` | Blend2D 0.22.0's C API bound 1:1 and compiled in: a 2D vector engine with JIT-compiled pipelines, text, image codecs and multi-threaded rendering | 2D graphics |
+| [freetype](https://github.com/php-io-extensions/freetype) | 0.12.0 | `php8.x-freetype`, `php8.x-zts-freetype` | FreeType 2 bound 1:1: faces, sizes, SFNT tables, glyph loading and rendering | Fonts and text |
+| [fontconfig](https://github.com/php-io-extensions/fontconfig) | 0.12.1 | `php8.x-fontconfig`, `php8.x-zts-fontconfig` | fontconfig bound 1:1: configuration, patterns, matching, sorting, listing, charsets, langsets and caches, and the fcfreetype calls when ext-freetype is loaded | Fonts and text |
+| [pixman](https://github.com/php-io-extensions/pixman) | 0.12.0 | `php8.x-pixman`, `php8.x-zts-pixman` | pixman (0.42.2 or newer) bound 1:1, the pixel-manipulation library under cairo | 2D graphics |
+| [cairo](https://github.com/php-io-extensions/cairo) | 0.12.0 | `php8.x-cairo`, `php8.x-zts-cairo` | cairo (1.18.0 or newer) bound 1:1 | 2D graphics |
+| [lvgl](https://github.com/php-io-extensions/lvgl) | 0.12.0 | `php8.x-lvgl`, `php8.x-zts-lvgl` | LVGL 9.6.0 bound 1:1 and compiled in: displays with caller-owned buffers, the software renderer's draw calls, vector graphics and the canvas widget | UI, 2D graphics |
+| [gtk](https://github.com/php-io-extensions/gtk) | 0.12.0 | `php8.x-gtk`, `php8.x-zts-gtk` | GTK 4 and the GLib main loop it runs on, bound 1:1 as functions and classes named after their C counterparts | UI, windowing |
+| [qt](https://github.com/php-io-extensions/qt) | 0.12.1 | `php8.x-qt`, `php8.x-zts-qt` | Qt 6 bound 1:1 as classes named after their C++ counterparts, with Multimedia and WebEngine | UI, windowing, media |
+| [glfw](https://github.com/php-io-extensions/glfw) | 0.12.0 | `php8.x-glfw`, `php8.x-zts-glfw` | GLFW 3.4 bound 1:1: monitors, windows, hints, callbacks, events, contexts, Vulkan surfaces and native handles. On noble it installs `libglfw3` 3.4 from this repository, newer than Ubuntu's | Windowing, input |
+| [open-gl](https://github.com/php-io-extensions/open-gl) | 0.12.0 | `php8.x-opengl`, `php8.x-zts-opengl` | The OpenGL 4.1 core / OpenGL ES 3 calls both dialects share, bound 1:1, with EGL on Linux | GPU, 3D graphics |
+| [vulkan](https://github.com/php-io-extensions/vulkan) | 0.12.0 | `php8.x-vulkan`, `php8.x-zts-vulkan` | Vulkan bound 1:1: devices, memory, pipelines, commands, swapchains and the Linux dmabuf export | GPU, 3D graphics |
+| [spirv-cross](https://github.com/php-io-extensions/spirv-cross) | 0.12.0 | `php8.x-spirv-cross`, `php8.x-zts-spirv-cross` | SPIRV-Cross's C API bound 1:1: SPIR-V reflected and cross-compiled to MSL, GLSL and HLSL | Shaders, GPU |
+| [gstreamer](https://github.com/php-io-extensions/gstreamer) | 0.12.0 | `php8.x-gstreamer`, `php8.x-zts-gstreamer` | GStreamer 1.24 bound 1:1: core, app, video, audio and pbutils. Installs the base and good plugins with it | Audio, video |
+| [miniaudio](https://github.com/php-io-extensions/miniaudio) | 0.12.0 | `php8.x-miniaudio`, `php8.x-zts-miniaudio` | miniaudio 0.11.26 bound 1:1 and compiled in, over ALSA, PulseAudio and JACK | Audio |
+| [box2d](https://github.com/php-io-extensions/box2d) | 0.12.0 | `php8.x-box2d`, `php8.x-zts-box2d` | Box2D 3.3.0 bound 1:1 and compiled in | Physics |
+| [yuv](https://github.com/php-io-extensions/yuv) | 0.12.0 | `php8.x-yuv`, `php8.x-zts-yuv` | libyuv bound 1:1, plane pointers as integer addresses. On noble it installs `libyuv0` from this repository, newer than Ubuntu's | Video |
+| [parallel](https://github.com/krakjoe/parallel) | 1.2.16 | `php8.x-zts-parallel` | Threads for PHP, by Joe Watkins. Built from its own repository, and for the thread-safe PHP only, which it requires | Concurrency |
 
 All are out for every release, CPU and PHP series below, with the thread-safe PHP itself as `php8.x-zts` and `php8.x-zts-dev`.
 
