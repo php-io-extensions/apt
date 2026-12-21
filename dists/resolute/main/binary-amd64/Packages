@@ -302,6 +302,24 @@ MD5sum: 5f036d662a7ffc81da4583eabcf2f9ae
 Description: libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles, for PHP 8.4
  The multicurl extension, compiled for PHP 8.4 and enabled on install.
 
+Package: php8.4-opengl
+Source: php-opengl
+Version: 0.12.0-1+ubuntu26.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 173
+Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.14), libegl1, libgles2, libwayland-egl1 (>= 1.15.0), libegl-mesa0, libgl1-mesa-dri
+Homepage: https://github.com/php-io-extensions/opengl
+Priority: optional
+Section: php
+Filename: pool/main/p/php-opengl/php8.4-opengl_0.12.0-1+ubuntu26.04_amd64.deb
+Size: 37236
+SHA256: b1c2ffc789ffa6867d8b5b3d9b328a621901d3b5398acf673408134e94a322ef
+SHA1: ec4c8c9a63da93d4bf51cf9db83114975952c7c2
+MD5sum: 6ebdd03c5612aec387cca8b13626d185
+Description: 1:1 PHP bindings of the OpenGL 4.1 core / OpenGL ES 3 calls both dialects share, with CGL on macOS and EGL on Linux, for PHP 8.4
+ The opengl extension, compiled for PHP 8.4 and enabled on install.
+
 Package: php8.4-pixman
 Source: php-pixman
 Version: 0.12.0-1+ubuntu26.04
@@ -737,6 +755,24 @@ MD5sum: ff7b53672196853d4e19c18cb70d854c
 Description: libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles, for PHP 8.4, thread safe (ZTS)
  The multicurl extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
+Package: php8.4-zts-opengl
+Source: php-opengl
+Version: 0.12.0-1+ubuntu26.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 172
+Depends: phpapi-20240924-zts, libc6 (>= 2.14), libegl1, libgles2, libwayland-egl1 (>= 1.15.0), libegl-mesa0, libgl1-mesa-dri
+Homepage: https://github.com/php-io-extensions/opengl
+Priority: optional
+Section: php
+Filename: pool/main/p/php-opengl/php8.4-zts-opengl_0.12.0-1+ubuntu26.04_amd64.deb
+Size: 36832
+SHA256: b6fe8e0cdc4b95f6580242f04eb72241ca5c83af2db26bbbeb16dac6d5a90eb7
+SHA1: 568ec0619c4bd92494e2b5545726630cbfa3629e
+MD5sum: 79bc78868860c15f35ea6db1d1d6b0b0
+Description: 1:1 PHP bindings of the OpenGL 4.1 core / OpenGL ES 3 calls both dialects share, with CGL on macOS and EGL on Linux, for PHP 8.4, thread safe (ZTS)
+ The opengl extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
+
 Package: php8.4-zts-parallel
 Source: php-parallel
 Version: 1.2.16-1+ubuntu26.04
@@ -1148,6 +1184,24 @@ SHA1: d2a89f0250534fcc8be11597a99595b77487608b
 MD5sum: 0b526f79db7acf161db33663bc61fbdc
 Description: libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles, for PHP 8.5
  The multicurl extension, compiled for PHP 8.5 and enabled on install.
+
+Package: php8.5-opengl
+Source: php-opengl
+Version: 0.12.0-1+ubuntu26.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 173
+Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.14), libegl1, libgles2, libwayland-egl1 (>= 1.15.0), libegl-mesa0, libgl1-mesa-dri
+Homepage: https://github.com/php-io-extensions/opengl
+Priority: optional
+Section: php
+Filename: pool/main/p/php-opengl/php8.5-opengl_0.12.0-1+ubuntu26.04_amd64.deb
+Size: 37270
+SHA256: 22d80e084c82f8dfe741095123f906932506863c60127959011f36c32085f525
+SHA1: 372e0428f3b9963c25f713b6c7a73c4598342d73
+MD5sum: 185a5382d6dda52b5ec0a1b19f97548c
+Description: 1:1 PHP bindings of the OpenGL 4.1 core / OpenGL ES 3 calls both dialects share, with CGL on macOS and EGL on Linux, for PHP 8.5
+ The opengl extension, compiled for PHP 8.5 and enabled on install.
 
 Package: php8.5-pixman
 Source: php-pixman
@@ -1584,6 +1638,24 @@ MD5sum: 401776d083c8b85f1fdd7c0169504e5a
 Description: libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles, for PHP 8.5, thread safe (ZTS)
  The multicurl extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
+Package: php8.5-zts-opengl
+Source: php-opengl
+Version: 0.12.0-1+ubuntu26.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 172
+Depends: phpapi-20250925-zts, libc6 (>= 2.14), libegl1, libgles2, libwayland-egl1 (>= 1.15.0), libegl-mesa0, libgl1-mesa-dri
+Homepage: https://github.com/php-io-extensions/opengl
+Priority: optional
+Section: php
+Filename: pool/main/p/php-opengl/php8.5-zts-opengl_0.12.0-1+ubuntu26.04_amd64.deb
+Size: 36820
+SHA256: b962e5a7c28dafe513bb95ccb10858f334aec6b98653a5a15f7d7223063c7fa8
+SHA1: 8e6d05a644a9aa1c91914137180817846b8c0d52
+MD5sum: 63584f7c29ba0724acf5f4a12160885b
+Description: 1:1 PHP bindings of the OpenGL 4.1 core / OpenGL ES 3 calls both dialects share, with CGL on macOS and EGL on Linux, for PHP 8.5, thread safe (ZTS)
+ The opengl extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
+
 Package: php8.5-zts-parallel
 Source: php-parallel
 Version: 1.2.16-1+ubuntu26.04
@@ -1995,6 +2067,24 @@ SHA1: cfc240465a4d839070a29e319ba243cd4d24483d
 MD5sum: 97315321579589f96ca69d8135139cf6
 Description: libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles, for PHP 8.6
  The multicurl extension, compiled for PHP 8.6 and enabled on install.
+
+Package: php8.6-opengl
+Source: php-opengl
+Version: 0.12.0-1+ubuntu26.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 173
+Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.14), libegl1, libgles2, libwayland-egl1 (>= 1.15.0), libegl-mesa0, libgl1-mesa-dri
+Homepage: https://github.com/php-io-extensions/opengl
+Priority: optional
+Section: php
+Filename: pool/main/p/php-opengl/php8.6-opengl_0.12.0-1+ubuntu26.04_amd64.deb
+Size: 37690
+SHA256: 63c4bd103cc09b40e16371c61572b61e5c2136d793a928d4216a179aad4c6696
+SHA1: f5e957e7825eadbb2ba3fa54a251c0fc1cc5d4ba
+MD5sum: 5399206eb852acbc0faa2808efc6585f
+Description: 1:1 PHP bindings of the OpenGL 4.1 core / OpenGL ES 3 calls both dialects share, with CGL on macOS and EGL on Linux, for PHP 8.6
+ The opengl extension, compiled for PHP 8.6 and enabled on install.
 
 Package: php8.6-pixman
 Source: php-pixman
@@ -2430,6 +2520,24 @@ SHA1: 8b163b6b285c60e1c32c927010b218e047fcb5d2
 MD5sum: 67a4aa409f3be29bb34dd2a6bc58010b
 Description: libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles, for PHP 8.6, thread safe (ZTS)
  The multicurl extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
+
+Package: php8.6-zts-opengl
+Source: php-opengl
+Version: 0.12.0-1+ubuntu26.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 172
+Depends: phpapi-20261112-zts, libc6 (>= 2.14), libegl1, libgles2, libwayland-egl1 (>= 1.15.0), libegl-mesa0, libgl1-mesa-dri
+Homepage: https://github.com/php-io-extensions/opengl
+Priority: optional
+Section: php
+Filename: pool/main/p/php-opengl/php8.6-zts-opengl_0.12.0-1+ubuntu26.04_amd64.deb
+Size: 37170
+SHA256: 3660e6bc7e55bd30095c4ddc6ebf5f91af6df3a8f81563d27ed52bd979476e6b
+SHA1: c80dcf2f6acdb2a7c0cc9717f363f9613f1d9a52
+MD5sum: d1709190153219f529bd80af92b0cd7a
+Description: 1:1 PHP bindings of the OpenGL 4.1 core / OpenGL ES 3 calls both dialects share, with CGL on macOS and EGL on Linux, for PHP 8.6, thread safe (ZTS)
+ The opengl extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
 Package: php8.6-zts-parallel
 Source: php-parallel
