@@ -40,7 +40,9 @@ jobs:
           for folder in incoming/packages-*; do
             release="$(basename "$folder" | cut -d- -f2)"
             mkdir -p "dist/$release"
-            find "$folder" -name '*_amd64.deb' -exec basename {} \; | sed 's/_.*//' | { grep -Ev -- '-zts(-dev)?$' || true; } >> "new/$release"
+            # Libraries shipped beside an extension are installed through its dependencies.
+            find "$folder" -name 'php[0-9]*_amd64.deb' -printf '%f\n' |
+              awk -F_ '$1 !~ /-zts(-dev)?$/ { print $1 }' >> "new/$release"
             mv "$folder"/*.deb "dist/$release/"
           done
 
@@ -81,7 +83,7 @@ jobs:
           DOCKER_CONTEXT_NAME: default
           PLATFORMS: linux/amd64
         run: |
-          for release in $(awk '{ print $1 }' releases); do
+          while read -r release _; do
             packages="public/dists/$release/main/binary-amd64/Packages"
             [ -f "$packages" ] || continue
             mapfile -t names < <(for set in sets/*; do
@@ -89,7 +91,7 @@ jobs:
             done | sort -u)
             [ "${#names[@]}" -gt 0 ] || continue
             ./repo/practice.sh "$release" "${names[@]}"
-          done
+          done < releases
 
       - name: Push gh-pages
         run: |

@@ -23,6 +23,8 @@ COPY rules debian/rules
 RUN HOMEPAGE="${HOMEPAGE}" "php${PHP_SERIES}-zts" /build/debian.php "${PACKAGE_VERSION}" "${BUILD_DATE}" $(cat /nts) "${PHP_SERIES}-zts" \
  && chmod +x debian/rules
 # The Debian packages the extension's composer.json lists for its build, if any
+COPY glfw-noble.sh /build/
+RUN if grep -qw libglfw3-dev debian/build-depends && grep -qx VERSION_CODENAME=noble /etc/os-release; then sh /build/glfw-noble.sh; fi
 RUN xargs -r apt-get install -y --no-install-recommends < debian/build-depends
 RUN DEB_BUILD_OPTIONS=noautodbgsym dpkg-buildpackage -b -us -uc
 RUN mkdir /out && mv /build/*.deb /out/
