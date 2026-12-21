@@ -122,6 +122,24 @@ MD5sum: 6f18ebd5b216d18f711e451f8a21d7dd
 Description: 1:1 PHP bindings of fontconfig: configuration, patterns, font matching, sorting and listing, character and language sets, caches, and the fcfreetype calls over ext-freetype faces when it is loaded, for PHP 8.4
  The fontconfig extension, compiled for PHP 8.4 and enabled on install.
 
+Package: php8.4-freetype
+Source: php-freetype
+Version: 0.12.0-1+ubuntu24.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 137
+Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.14), libfreetype6 (>= 2.9.1)
+Homepage: https://github.com/php-io-extensions/freetype
+Priority: optional
+Section: php
+Filename: pool/main/p/php-freetype/php8.4-freetype_0.12.0-1+ubuntu24.04_amd64.deb
+Size: 35682
+SHA256: 5b0a88672734c8f96c13e970562e948030bbf940bfbddd5c600099077c9b1f9c
+SHA1: 9baa543ee9943dab1e35368b47f482f688131139
+MD5sum: 50a270dc3d0a37da2af098f599295468
+Description: 1:1 PHP bindings of FreeType 2: faces, sizes, SFNT tables, glyph loading and rendering, for PHP 8.4
+ The freetype extension, compiled for PHP 8.4 and enabled on install.
+
 Package: php8.4-ftdi
 Source: php-ftdi
 Version: 0.12.0-1+ubuntu24.04
@@ -395,6 +413,24 @@ MD5sum: 353569db4ceddaaf273da843ce90a842
 Description: 1:1 PHP bindings of fontconfig: configuration, patterns, font matching, sorting and listing, character and language sets, caches, and the fcfreetype calls over ext-freetype faces when it is loaded, for PHP 8.4, thread safe (ZTS)
  The fontconfig extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
+Package: php8.4-zts-freetype
+Source: php-freetype
+Version: 0.12.0-1+ubuntu24.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 140
+Depends: phpapi-20240924-zts, libc6 (>= 2.14), libfreetype6 (>= 2.9.1)
+Homepage: https://github.com/php-io-extensions/freetype
+Priority: optional
+Section: php
+Filename: pool/main/p/php-freetype/php8.4-zts-freetype_0.12.0-1+ubuntu24.04_amd64.deb
+Size: 35542
+SHA256: f619fdd642122e5e9c405e591b07d21e8c0ed6419bc705544a99f28119a1d70b
+SHA1: 3a67328ec1ef07f37b85a79c5b4493712ce564c3
+MD5sum: 8a6bf53d14b5b58e0d0a6d994e04f8a2
+Description: 1:1 PHP bindings of FreeType 2: faces, sizes, SFNT tables, glyph loading and rendering, for PHP 8.4, thread safe (ZTS)
+ The freetype extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
+
 Package: php8.4-zts-ftdi
 Source: php-ftdi
 Version: 0.12.0-1+ubuntu24.04
@@ -644,6 +680,24 @@ SHA1: f90fcd606889f69da0e70ba42116227a50bf107e
 MD5sum: 8d2d2ac5c13c8bbfa797ffeaf493cba7
 Description: 1:1 PHP bindings of fontconfig: configuration, patterns, font matching, sorting and listing, character and language sets, caches, and the fcfreetype calls over ext-freetype faces when it is loaded, for PHP 8.5
  The fontconfig extension, compiled for PHP 8.5 and enabled on install.
+
+Package: php8.5-freetype
+Source: php-freetype
+Version: 0.12.0-1+ubuntu24.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 137
+Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.14), libfreetype6 (>= 2.9.1)
+Homepage: https://github.com/php-io-extensions/freetype
+Priority: optional
+Section: php
+Filename: pool/main/p/php-freetype/php8.5-freetype_0.12.0-1+ubuntu24.04_amd64.deb
+Size: 35888
+SHA256: 5434e896fe61044de4187a240836294a12ba5a2aade45e265656d8626287db4c
+SHA1: 27a3481f7cbeda2e47153fdc8411d33f2406e1ef
+MD5sum: 9ae6ca2cce94149304ca489e5168fabb
+Description: 1:1 PHP bindings of FreeType 2: faces, sizes, SFNT tables, glyph loading and rendering, for PHP 8.5
+ The freetype extension, compiled for PHP 8.5 and enabled on install.
 
 Package: php8.5-ftdi
 Source: php-ftdi
@@ -918,6 +972,24 @@ MD5sum: f8ee91d90fbb6b59ed6627738a6ae3af
 Description: 1:1 PHP bindings of fontconfig: configuration, patterns, font matching, sorting and listing, character and language sets, caches, and the fcfreetype calls over ext-freetype faces when it is loaded, for PHP 8.5, thread safe (ZTS)
  The fontconfig extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
+Package: php8.5-zts-freetype
+Source: php-freetype
+Version: 0.12.0-1+ubuntu24.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 140
+Depends: phpapi-20250925-zts, libc6 (>= 2.14), libfreetype6 (>= 2.9.1)
+Homepage: https://github.com/php-io-extensions/freetype
+Priority: optional
+Section: php
+Filename: pool/main/p/php-freetype/php8.5-zts-freetype_0.12.0-1+ubuntu24.04_amd64.deb
+Size: 35492
+SHA256: 970eaccd89c63653e74b4c87b0270e2027ab12799864b073dba2f74181ede615
+SHA1: 33e905e5b26def92ce39db8d4aca0b3d9ea0ed1e
+MD5sum: 5d2660e728f9f3ce269d88a284a28265
+Description: 1:1 PHP bindings of FreeType 2: faces, sizes, SFNT tables, glyph loading and rendering, for PHP 8.5, thread safe (ZTS)
+ The freetype extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
+
 Package: php8.5-zts-ftdi
 Source: php-ftdi
 Version: 0.12.0-1+ubuntu24.04
@@ -1167,6 +1239,24 @@ SHA1: 838eb375dcf9604b38ed104fbebcf3d0bd93d098
 MD5sum: b10110c8245241c412b9383ea65592bf
 Description: 1:1 PHP bindings of fontconfig: configuration, patterns, font matching, sorting and listing, character and language sets, caches, and the fcfreetype calls over ext-freetype faces when it is loaded, for PHP 8.6
  The fontconfig extension, compiled for PHP 8.6 and enabled on install.
+
+Package: php8.6-freetype
+Source: php-freetype
+Version: 0.12.0-1+ubuntu24.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 137
+Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.14), libfreetype6 (>= 2.9.1)
+Homepage: https://github.com/php-io-extensions/freetype
+Priority: optional
+Section: php
+Filename: pool/main/p/php-freetype/php8.6-freetype_0.12.0-1+ubuntu24.04_amd64.deb
+Size: 35946
+SHA256: 08e77e49868c38c13585639702530f4f9abf0c0cd3e88b1fec6fb56db4ab144b
+SHA1: 1ccec29ac87d30e723e7cd5763e455d3b8d60d9c
+MD5sum: cc38517216e6765fd26f698aefc8cb36
+Description: 1:1 PHP bindings of FreeType 2: faces, sizes, SFNT tables, glyph loading and rendering, for PHP 8.6
+ The freetype extension, compiled for PHP 8.6 and enabled on install.
 
 Package: php8.6-ftdi
 Source: php-ftdi
@@ -1440,6 +1530,24 @@ SHA1: eb0a69cf1e35f6f7216cfcb8cdf29c34bf1ca199
 MD5sum: 8681ab41fdc8d1f6f84814a22adbae09
 Description: 1:1 PHP bindings of fontconfig: configuration, patterns, font matching, sorting and listing, character and language sets, caches, and the fcfreetype calls over ext-freetype faces when it is loaded, for PHP 8.6, thread safe (ZTS)
  The fontconfig extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
+
+Package: php8.6-zts-freetype
+Source: php-freetype
+Version: 0.12.0-1+ubuntu24.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 140
+Depends: phpapi-20261112-zts, libc6 (>= 2.14), libfreetype6 (>= 2.9.1)
+Homepage: https://github.com/php-io-extensions/freetype
+Priority: optional
+Section: php
+Filename: pool/main/p/php-freetype/php8.6-zts-freetype_0.12.0-1+ubuntu24.04_amd64.deb
+Size: 35474
+SHA256: 8302fb0bc8b43ae661cb20380b5e87a678f87bc88b45e8c9bf9c101680c94bfa
+SHA1: 6b427012f2e9ee447d9b58349e462b4ece17b930
+MD5sum: 1396b94c41cf2337c776920e4608d396
+Description: 1:1 PHP bindings of FreeType 2: faces, sizes, SFNT tables, glyph loading and rendering, for PHP 8.6, thread safe (ZTS)
+ The freetype extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
 Package: php8.6-zts-ftdi
 Source: php-ftdi
