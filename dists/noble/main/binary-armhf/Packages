@@ -1,3 +1,57 @@
+Package: libglfw3
+Source: glfw3
+Version: 3.4-4~1+ubuntu24.04
+Architecture: armhf
+Maintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>
+Installed-Size: 308
+Depends: libc6 (>= 2.4), libdecor-0-0 (>= 0.1.0), libegl1, libglx0, libopengl0, libwayland-client0 (>= 1.0.2), libwayland-cursor0 (>= 1.0.2), libwayland-egl1 (>= 1.15.0), libx11-6, libx11-xcb1 (>= 2:1.8.7), libxcursor1 (>> 1.1.2), libxext6, libxi6, libxinerama1 (>= 2:1.1.4), libxkbcommon0 (>= 0.5.0), libxrandr2, libxrender1
+Suggests: libgles1 (>= 1.0.0+git20180308), libgles2, libvulkan1 (>= 1.2.131.2)
+Breaks: libglfw3-wayland (<< 3.4-1~)
+Replaces: libglfw3-wayland (<< 3.4-1~)
+Multi-Arch: same
+Homepage: https://www.glfw.org/
+Priority: optional
+Section: libs
+Filename: pool/main/g/glfw3/libglfw3_3.4-4~1+ubuntu24.04_armhf.deb
+Size: 104784
+SHA256: 535da88717f43dfc8c87b17a5e58e6f8e21a14118503126c1bddb7ba5966e0f7
+SHA1: 402664270423bc8ad5c8d5f504e3a43ac5ac9d1f
+MD5sum: 797122bb52f673f933511e55827cc147
+Description: portable library for OpenGL, window and input
+ GLFW is an Open Source, multi-platform library for creating
+ windows with OpenGL contexts and managing input and events.
+ It is easy to integrate into existing applications and does
+ not lay claim to the main loop.
+ .
+ This package provides the shared library built with the X11 and
+ Wayland backends.
+
+Package: libglfw3-dev
+Source: glfw3
+Version: 3.4-4~1+ubuntu24.04
+Architecture: armhf
+Maintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>
+Installed-Size: 294
+Depends: libgl-dev, libglfw3 (= 3.4-4~1+ubuntu24.04)
+Recommends: libegl-dev, libglx-dev, libvulkan-dev, libwayland-dev, libx11-dev, libxrandr-dev
+Suggests: libglfw3-doc
+Multi-Arch: same
+Homepage: https://www.glfw.org/
+Priority: optional
+Section: libdevel
+Filename: pool/main/g/glfw3/libglfw3-dev_3.4-4~1+ubuntu24.04_armhf.deb
+Size: 47438
+SHA256: 54135ade47e9aba7874acb91e254a959fe99aa1e9fcdf55d984ba46b27fab6c3
+SHA1: f0315d671685491a2be5a88c9a0f481962a48b2b
+MD5sum: 6617dee10f1f5ad7d2706d27f074273d
+Description: portable library for OpenGL, window and input (development files)
+ GLFW is an Open Source, multi-platform library for creating
+ windows with OpenGL contexts and managing input and events.
+ It is easy to integrate into existing applications and does
+ not lay claim to the main loop.
+ .
+ This package provides development files.
+
 Package: php8.4-blend2d
 Source: php-blend2d
 Version: 0.12.1-1+ubuntu24.04
@@ -175,6 +229,24 @@ SHA1: ad2e4c5d03de5a0ff5b9adc240582fe900ec54f3
 MD5sum: d59312e97de6a359da9dd71f8c6da772
 Description: PHP bindings of libftdi1: FTDI USB devices, MPSSE, async transfers and EEPROM, for PHP 8.4
  The ftdi extension, compiled for PHP 8.4 and enabled on install.
+
+Package: php8.4-glfw
+Source: php-glfw
+Version: 0.12.0-1+ubuntu24.04
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 120
+Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.4), libglfw3 (>= 3.4)
+Homepage: https://github.com/php-io-extensions/glfw
+Priority: optional
+Section: php
+Filename: pool/main/p/php-glfw/php8.4-glfw_0.12.0-1+ubuntu24.04_armhf.deb
+Size: 34480
+SHA256: daafd17de44e28f2695cd18fc9b01264f631653f5279a611856643292432255b
+SHA1: f07afb8ab7af5b31ac37a8ebb465c90a991c5842
+MD5sum: c12e86f26f43bd990a3094e2624e2433
+Description: 1:1 PHP bindings of GLFW 3.4 for staged windows: monitors and video modes, windows, hints, attributes and callbacks, events, contexts, Vulkan surfaces and native handles, for PHP 8.4
+ The glfw extension, compiled for PHP 8.4 and enabled on install.
 
 Package: php8.4-gpiod
 Source: php-gpiod
@@ -503,6 +575,24 @@ MD5sum: 7a547c555b3839860ef6dd0490aa91df
 Description: PHP bindings of libftdi1: FTDI USB devices, MPSSE, async transfers and EEPROM, for PHP 8.4, thread safe (ZTS)
  The ftdi extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
+Package: php8.4-zts-glfw
+Source: php-glfw
+Version: 0.12.0-1+ubuntu24.04
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 119
+Depends: phpapi-20240924-zts, libc6 (>= 2.4), libglfw3 (>= 3.4)
+Homepage: https://github.com/php-io-extensions/glfw
+Priority: optional
+Section: php
+Filename: pool/main/p/php-glfw/php8.4-zts-glfw_0.12.0-1+ubuntu24.04_armhf.deb
+Size: 35256
+SHA256: 88e593ec3ccf2732017958bb615b2c006a46a3880f7e4e75babb52f2f2d0662a
+SHA1: 06e27dee7ed3a7a7d75dd6caa362db44b78454a9
+MD5sum: d9c950c9be44b048b275e9b19db603e1
+Description: 1:1 PHP bindings of GLFW 3.4 for staged windows: monitors and video modes, windows, hints, attributes and callbacks, events, contexts, Vulkan surfaces and native handles, for PHP 8.4, thread safe (ZTS)
+ The glfw extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
+
 Package: php8.4-zts-gpiod
 Source: php-gpiod
 Version: 0.12.0-1+ubuntu24.04
@@ -806,6 +896,24 @@ SHA1: e924ea33622ea626049894bb287d49faada7bf5f
 MD5sum: 6a251f886f5eeb6da4c23222ed8aa761
 Description: PHP bindings of libftdi1: FTDI USB devices, MPSSE, async transfers and EEPROM, for PHP 8.5
  The ftdi extension, compiled for PHP 8.5 and enabled on install.
+
+Package: php8.5-glfw
+Source: php-glfw
+Version: 0.12.0-1+ubuntu24.04
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 120
+Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.4), libglfw3 (>= 3.4)
+Homepage: https://github.com/php-io-extensions/glfw
+Priority: optional
+Section: php
+Filename: pool/main/p/php-glfw/php8.5-glfw_0.12.0-1+ubuntu24.04_armhf.deb
+Size: 34496
+SHA256: eecb89098cb9d9bf1cdd04fa28fde5198d4c91ddc110efd625cf6fcbeda99f37
+SHA1: 00260c406e932a3422e4338339ad75b957b9e724
+MD5sum: 14c5f58f29016a45e1533b7dff74fdf5
+Description: 1:1 PHP bindings of GLFW 3.4 for staged windows: monitors and video modes, windows, hints, attributes and callbacks, events, contexts, Vulkan surfaces and native handles, for PHP 8.5
+ The glfw extension, compiled for PHP 8.5 and enabled on install.
 
 Package: php8.5-gpiod
 Source: php-gpiod
@@ -1134,6 +1242,24 @@ MD5sum: bdb143cdb38897eb6ef4289d4ef86cf8
 Description: PHP bindings of libftdi1: FTDI USB devices, MPSSE, async transfers and EEPROM, for PHP 8.5, thread safe (ZTS)
  The ftdi extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
+Package: php8.5-zts-glfw
+Source: php-glfw
+Version: 0.12.0-1+ubuntu24.04
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 123
+Depends: phpapi-20250925-zts, libc6 (>= 2.4), libglfw3 (>= 3.4)
+Homepage: https://github.com/php-io-extensions/glfw
+Priority: optional
+Section: php
+Filename: pool/main/p/php-glfw/php8.5-zts-glfw_0.12.0-1+ubuntu24.04_armhf.deb
+Size: 35466
+SHA256: 1d81f76e1f9408fb9e1f98f045ae8f52db0005451fd8171ab65cb6e4046a9761
+SHA1: abf3df0a4dcbe8f7dfd1f1e0291f74948e7d11dc
+MD5sum: 91c3947089fbdbd843dba0d1812e6e79
+Description: 1:1 PHP bindings of GLFW 3.4 for staged windows: monitors and video modes, windows, hints, attributes and callbacks, events, contexts, Vulkan surfaces and native handles, for PHP 8.5, thread safe (ZTS)
+ The glfw extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
+
 Package: php8.5-zts-gpiod
 Source: php-gpiod
 Version: 0.12.0-1+ubuntu24.04
@@ -1437,6 +1563,24 @@ SHA1: 511d2ba652ef9d0d45f9a0429161a9b4138dd950
 MD5sum: 787f1ac0b7cbe8d4fab096c828326797
 Description: PHP bindings of libftdi1: FTDI USB devices, MPSSE, async transfers and EEPROM, for PHP 8.6
  The ftdi extension, compiled for PHP 8.6 and enabled on install.
+
+Package: php8.6-glfw
+Source: php-glfw
+Version: 0.12.0-1+ubuntu24.04
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 120
+Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.4), libglfw3 (>= 3.4)
+Homepage: https://github.com/php-io-extensions/glfw
+Priority: optional
+Section: php
+Filename: pool/main/p/php-glfw/php8.6-glfw_0.12.0-1+ubuntu24.04_armhf.deb
+Size: 34380
+SHA256: 3d63e721203761a77fca4b0608d6d94fc41ba3ac16e3380093ea6fa7a45a7921
+SHA1: 1e2091d25669d1a9ad9a37d5cf76b11563127070
+MD5sum: 048b7eb098e87fd14c95ea5bf52abb7d
+Description: 1:1 PHP bindings of GLFW 3.4 for staged windows: monitors and video modes, windows, hints, attributes and callbacks, events, contexts, Vulkan surfaces and native handles, for PHP 8.6
+ The glfw extension, compiled for PHP 8.6 and enabled on install.
 
 Package: php8.6-gpiod
 Source: php-gpiod
@@ -1764,6 +1908,24 @@ SHA1: 91ff536788603aa4b25a990fa749c0b78245a644
 MD5sum: 55e16a5215442c59e1ea37ef7da0840d
 Description: PHP bindings of libftdi1: FTDI USB devices, MPSSE, async transfers and EEPROM, for PHP 8.6, thread safe (ZTS)
  The ftdi extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
+
+Package: php8.6-zts-glfw
+Source: php-glfw
+Version: 0.12.0-1+ubuntu24.04
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 119
+Depends: phpapi-20261112-zts, libc6 (>= 2.4), libglfw3 (>= 3.4)
+Homepage: https://github.com/php-io-extensions/glfw
+Priority: optional
+Section: php
+Filename: pool/main/p/php-glfw/php8.6-zts-glfw_0.12.0-1+ubuntu24.04_armhf.deb
+Size: 35056
+SHA256: 24004ac1f094364f21bcecc47deffeaeb4469e0c102a9aed24c72766fef781ac
+SHA1: bab589f566696d717075c3804982f2d7ffcce566
+MD5sum: f9b7110fb850ec8dedc48dba984c35f4
+Description: 1:1 PHP bindings of GLFW 3.4 for staged windows: monitors and video modes, windows, hints, attributes and callbacks, events, contexts, Vulkan surfaces and native handles, for PHP 8.6, thread safe (ZTS)
+ The glfw extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
 Package: php8.6-zts-gpiod
 Source: php-gpiod

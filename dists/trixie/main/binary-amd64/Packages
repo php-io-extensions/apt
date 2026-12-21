@@ -176,6 +176,24 @@ MD5sum: 474c17634a814aac4e70bb0830b94ed2
 Description: PHP bindings of libftdi1: FTDI USB devices, MPSSE, async transfers and EEPROM, for PHP 8.4
  The ftdi extension, compiled for PHP 8.4 and enabled on install.
 
+Package: php8.4-glfw
+Source: php-glfw
+Version: 0.12.0-1+deb13
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 189
+Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.14), libglfw3 (>= 3.4)
+Homepage: https://github.com/php-io-extensions/glfw
+Priority: optional
+Section: php
+Filename: pool/main/p/php-glfw/php8.4-glfw_0.12.0-1+deb13_amd64.deb
+Size: 37360
+SHA256: fbbb8de4275c79d825dda8dfe1a3be897a7fb259dd475fb080665c2e0fb1e801
+SHA1: 02b7390874283d3e92ffec1e1ee156cebafcc70b
+MD5sum: a0031d80ed8a7b58af6bae25479eeb54
+Description: 1:1 PHP bindings of GLFW 3.4 for staged windows: monitors and video modes, windows, hints, attributes and callbacks, events, contexts, Vulkan surfaces and native handles, for PHP 8.4
+ The glfw extension, compiled for PHP 8.4 and enabled on install.
+
 Package: php8.4-gpiod
 Source: php-gpiod
 Version: 0.12.0-1+deb13
@@ -503,6 +521,24 @@ MD5sum: d348cd9f28a08df602f63d3cb74c2ad8
 Description: PHP bindings of libftdi1: FTDI USB devices, MPSSE, async transfers and EEPROM, for PHP 8.4, thread safe (ZTS)
  The ftdi extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
+Package: php8.4-zts-glfw
+Source: php-glfw
+Version: 0.12.0-1+deb13
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 192
+Depends: phpapi-20240924-zts, libc6 (>= 2.14), libglfw3 (>= 3.4)
+Homepage: https://github.com/php-io-extensions/glfw
+Priority: optional
+Section: php
+Filename: pool/main/p/php-glfw/php8.4-zts-glfw_0.12.0-1+deb13_amd64.deb
+Size: 37548
+SHA256: 6be1e8f8959f4615985d734e77c546b59bb3c4dd7b692033bdb2b9f9d2613224
+SHA1: 5021a42ae80c94f20f11af823f137607339f6f0c
+MD5sum: a0be4bfe92a432094d17ed2e9fc64a56
+Description: 1:1 PHP bindings of GLFW 3.4 for staged windows: monitors and video modes, windows, hints, attributes and callbacks, events, contexts, Vulkan surfaces and native handles, for PHP 8.4, thread safe (ZTS)
+ The glfw extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
+
 Package: php8.4-zts-gpiod
 Source: php-gpiod
 Version: 0.12.0-1+deb13
@@ -806,6 +842,24 @@ SHA1: 773999c2e3f8652e2700183be4fbb001147eb7f1
 MD5sum: 10be79a38be75326df554ab3435fb73f
 Description: PHP bindings of libftdi1: FTDI USB devices, MPSSE, async transfers and EEPROM, for PHP 8.5
  The ftdi extension, compiled for PHP 8.5 and enabled on install.
+
+Package: php8.5-glfw
+Source: php-glfw
+Version: 0.12.0-1+deb13
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 189
+Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.14), libglfw3 (>= 3.4)
+Homepage: https://github.com/php-io-extensions/glfw
+Priority: optional
+Section: php
+Filename: pool/main/p/php-glfw/php8.5-glfw_0.12.0-1+deb13_amd64.deb
+Size: 37344
+SHA256: d3ef04ee9c26b4175099c0b6aa5dcd512335adfcc387a3180266e6891201e546
+SHA1: 385f3cf72a614f5d09419ec267f5a5b8a4693ac9
+MD5sum: c41703596afab95accd5c785d6398f0f
+Description: 1:1 PHP bindings of GLFW 3.4 for staged windows: monitors and video modes, windows, hints, attributes and callbacks, events, contexts, Vulkan surfaces and native handles, for PHP 8.5
+ The glfw extension, compiled for PHP 8.5 and enabled on install.
 
 Package: php8.5-gpiod
 Source: php-gpiod
@@ -1134,6 +1188,24 @@ MD5sum: 3eb976f38e557edbf325a19541a5a0db
 Description: PHP bindings of libftdi1: FTDI USB devices, MPSSE, async transfers and EEPROM, for PHP 8.5, thread safe (ZTS)
  The ftdi extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
+Package: php8.5-zts-glfw
+Source: php-glfw
+Version: 0.12.0-1+deb13
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 192
+Depends: phpapi-20250925-zts, libc6 (>= 2.14), libglfw3 (>= 3.4)
+Homepage: https://github.com/php-io-extensions/glfw
+Priority: optional
+Section: php
+Filename: pool/main/p/php-glfw/php8.5-zts-glfw_0.12.0-1+deb13_amd64.deb
+Size: 37632
+SHA256: 151a6bdc89ef2a90afb9064682b0bd72163cae51d2541cf5de861d90265cb594
+SHA1: 8794e0f9c55bd76447063da2562668d025f2b59e
+MD5sum: f6b16e6f18be8a34788da05921b69471
+Description: 1:1 PHP bindings of GLFW 3.4 for staged windows: monitors and video modes, windows, hints, attributes and callbacks, events, contexts, Vulkan surfaces and native handles, for PHP 8.5, thread safe (ZTS)
+ The glfw extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
+
 Package: php8.5-zts-gpiod
 Source: php-gpiod
 Version: 0.12.0-1+deb13
@@ -1437,6 +1509,24 @@ SHA1: 42db4e9058abec42e21e9ed211957bfb9cc24c80
 MD5sum: 72f43322ed61faa4bc2b0f24c8fac466
 Description: PHP bindings of libftdi1: FTDI USB devices, MPSSE, async transfers and EEPROM, for PHP 8.6
  The ftdi extension, compiled for PHP 8.6 and enabled on install.
+
+Package: php8.6-glfw
+Source: php-glfw
+Version: 0.12.0-1+deb13
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 193
+Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.14), libglfw3 (>= 3.4)
+Homepage: https://github.com/php-io-extensions/glfw
+Priority: optional
+Section: php
+Filename: pool/main/p/php-glfw/php8.6-glfw_0.12.0-1+deb13_amd64.deb
+Size: 37872
+SHA256: f5ec3a3ec73b98d084632bd1b3804b41a2cba429cbd75f33863fb35a8a0688d3
+SHA1: d1dbf8a942ae92df040a1343f89dc63ae3e69a04
+MD5sum: 7ad57de8f3addb33c71819995349e064
+Description: 1:1 PHP bindings of GLFW 3.4 for staged windows: monitors and video modes, windows, hints, attributes and callbacks, events, contexts, Vulkan surfaces and native handles, for PHP 8.6
+ The glfw extension, compiled for PHP 8.6 and enabled on install.
 
 Package: php8.6-gpiod
 Source: php-gpiod
@@ -1764,6 +1854,24 @@ SHA1: 5801eea586089e526deb8015f1d0f3b751569402
 MD5sum: 698efc0a5d267fbc3988e62d2522a701
 Description: PHP bindings of libftdi1: FTDI USB devices, MPSSE, async transfers and EEPROM, for PHP 8.6, thread safe (ZTS)
  The ftdi extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
+
+Package: php8.6-zts-glfw
+Source: php-glfw
+Version: 0.12.0-1+deb13
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 196
+Depends: phpapi-20261112-zts, libc6 (>= 2.14), libglfw3 (>= 3.4)
+Homepage: https://github.com/php-io-extensions/glfw
+Priority: optional
+Section: php
+Filename: pool/main/p/php-glfw/php8.6-zts-glfw_0.12.0-1+deb13_amd64.deb
+Size: 37876
+SHA256: c7ed4e7a69b70edbf71526670e68a091a22d5266ab7db14ae915c146910c535f
+SHA1: c593c7bff2ce2a8b1295163f534e377e1631610c
+MD5sum: c51f3ad5ef9b4495e58cb50ecbfc0ade
+Description: 1:1 PHP bindings of GLFW 3.4 for staged windows: monitors and video modes, windows, hints, attributes and callbacks, events, contexts, Vulkan surfaces and native handles, for PHP 8.6, thread safe (ZTS)
+ The glfw extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
 Package: php8.6-zts-gpiod
 Source: php-gpiod
