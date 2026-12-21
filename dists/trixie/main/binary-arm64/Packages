@@ -446,6 +446,24 @@ MD5sum: 7f30d4f21a78d8c19e1e031897b2634c
 Description: 1:1 PHP bindings of Vulkan: devices, memory, pipelines, commands, swapchains and the Linux dmabuf export, for PHP 8.4
  The vulkan extension, compiled for PHP 8.4 and enabled on install.
 
+Package: php8.4-yuv
+Source: php-yuv
+Version: 0.12.0-1+deb13
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 665
+Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.17), libyuv0 (>= 0.0.1904)
+Homepage: https://github.com/php-io-extensions/yuv
+Priority: optional
+Section: php
+Filename: pool/main/p/php-yuv/php8.4-yuv_0.12.0-1+deb13_arm64.deb
+Size: 56712
+SHA256: f6b0931aecad4c8be55f0061a6df1c7ce804a706e1287782b7e5b5089a2dc14e
+SHA1: 7d675671c35ef9fc234614a8829864c3c1222b10
+MD5sum: d79a06b3d0e54912e51b855a9490dcca
+Description: 1:1 PHP bindings of libyuv. Plane pointers are integer addresses., for PHP 8.4
+ The yuv extension, compiled for PHP 8.4 and enabled on install.
+
 Package: php8.4-zts
 Version: 8.4.28-1+deb13
 Architecture: arm64
@@ -953,6 +971,24 @@ MD5sum: ed55bb123e94fc7e6a8434f897ff91bb
 Description: 1:1 PHP bindings of Vulkan: devices, memory, pipelines, commands, swapchains and the Linux dmabuf export, for PHP 8.4, thread safe (ZTS)
  The vulkan extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
+Package: php8.4-zts-yuv
+Source: php-yuv
+Version: 0.12.0-1+deb13
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 664
+Depends: phpapi-20240924-zts, libc6 (>= 2.17), libyuv0 (>= 0.0.1904)
+Homepage: https://github.com/php-io-extensions/yuv
+Priority: optional
+Section: php
+Filename: pool/main/p/php-yuv/php8.4-zts-yuv_0.12.0-1+deb13_arm64.deb
+Size: 56284
+SHA256: 422bb7b896f5fd36a79e1243f3e1a88f9162972424743039a6006f5275a85e8d
+SHA1: c43dddfced1d68d4fe4143c7e874179f96273a34
+MD5sum: 9697ba4bb1d6e265f0267c00e70c260d
+Description: 1:1 PHP bindings of libyuv. Plane pointers are integer addresses., for PHP 8.4, thread safe (ZTS)
+ The yuv extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
+
 Package: php8.5-blend2d
 Source: php-blend2d
 Version: 0.12.1-1+deb13
@@ -1400,6 +1436,24 @@ SHA1: b66b30f4f97aebda4a8bce09c822c785f9bfad29
 MD5sum: 68f1ad5f56fcbaf010ab9c6a45530efb
 Description: 1:1 PHP bindings of Vulkan: devices, memory, pipelines, commands, swapchains and the Linux dmabuf export, for PHP 8.5
  The vulkan extension, compiled for PHP 8.5 and enabled on install.
+
+Package: php8.5-yuv
+Source: php-yuv
+Version: 0.12.0-1+deb13
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 665
+Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.17), libyuv0 (>= 0.0.1904)
+Homepage: https://github.com/php-io-extensions/yuv
+Priority: optional
+Section: php
+Filename: pool/main/p/php-yuv/php8.5-yuv_0.12.0-1+deb13_arm64.deb
+Size: 57288
+SHA256: 0b927ea3a64f8ffc1038dba42d789dd594d6a82970732a0845a8458f1e67ae8d
+SHA1: ec130ce340be3451eccb653fb427e7c004869cff
+MD5sum: 1c50178029572033abc66b63843369b1
+Description: 1:1 PHP bindings of libyuv. Plane pointers are integer addresses., for PHP 8.5
+ The yuv extension, compiled for PHP 8.5 and enabled on install.
 
 Package: php8.5-zts
 Version: 8.5.14-1+deb13
@@ -1908,6 +1962,24 @@ MD5sum: 92393566ceab16c810bd88352339780f
 Description: 1:1 PHP bindings of Vulkan: devices, memory, pipelines, commands, swapchains and the Linux dmabuf export, for PHP 8.5, thread safe (ZTS)
  The vulkan extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
+Package: php8.5-zts-yuv
+Source: php-yuv
+Version: 0.12.0-1+deb13
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 664
+Depends: phpapi-20250925-zts, libc6 (>= 2.17), libyuv0 (>= 0.0.1904)
+Homepage: https://github.com/php-io-extensions/yuv
+Priority: optional
+Section: php
+Filename: pool/main/p/php-yuv/php8.5-zts-yuv_0.12.0-1+deb13_arm64.deb
+Size: 56096
+SHA256: fb691d0f5a15589c144e42a9ff57ad032cc0a8c1e02f57427676d3e60841724c
+SHA1: 4c59759943a7abbcc871eb9086e2b8d4545cd8d3
+MD5sum: 30ebe8bb4af029d61c820c39c47657c6
+Description: 1:1 PHP bindings of libyuv. Plane pointers are integer addresses., for PHP 8.5, thread safe (ZTS)
+ The yuv extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
+
 Package: php8.6-blend2d
 Source: php-blend2d
 Version: 0.12.1-1+deb13
@@ -2355,6 +2427,24 @@ SHA1: d5fa2ffa98c85ff06a0ae23a8fc6e61cf17b1e29
 MD5sum: 9c7793342fac50887961bcff185a4fcf
 Description: 1:1 PHP bindings of Vulkan: devices, memory, pipelines, commands, swapchains and the Linux dmabuf export, for PHP 8.6
  The vulkan extension, compiled for PHP 8.6 and enabled on install.
+
+Package: php8.6-yuv
+Source: php-yuv
+Version: 0.12.0-1+deb13
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 665
+Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.17), libyuv0 (>= 0.0.1904)
+Homepage: https://github.com/php-io-extensions/yuv
+Priority: optional
+Section: php
+Filename: pool/main/p/php-yuv/php8.6-yuv_0.12.0-1+deb13_arm64.deb
+Size: 57296
+SHA256: 7210b018fc89ec72e7a3bfba5bf2532ad9ee4bbfb8bfb89d2915f894ae8e8c1b
+SHA1: ee4ee3f1b09a224e4c89f1fe7ab82b4b97bcf5e9
+MD5sum: 2a48728c45491e61549d6ca9314e2545
+Description: 1:1 PHP bindings of libyuv. Plane pointers are integer addresses., for PHP 8.6
+ The yuv extension, compiled for PHP 8.6 and enabled on install.
 
 Package: php8.6-zts
 Version: 8.6.1-1+deb13
@@ -2862,4 +2952,22 @@ SHA1: b3c178e6a5af021f79558e636de9798d00b5b111
 MD5sum: 481bfa7ea1705492acf61544e6b20e7b
 Description: 1:1 PHP bindings of Vulkan: devices, memory, pipelines, commands, swapchains and the Linux dmabuf export, for PHP 8.6, thread safe (ZTS)
  The vulkan extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
+
+Package: php8.6-zts-yuv
+Source: php-yuv
+Version: 0.12.0-1+deb13
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 664
+Depends: phpapi-20261112-zts, libc6 (>= 2.17), libyuv0 (>= 0.0.1904)
+Homepage: https://github.com/php-io-extensions/yuv
+Priority: optional
+Section: php
+Filename: pool/main/p/php-yuv/php8.6-zts-yuv_0.12.0-1+deb13_arm64.deb
+Size: 56712
+SHA256: f5012f790a97b3e2360ae3316a8e5902acd377e29c240fc9e981a2eed5dbd4c4
+SHA1: 9356e5906f12d26645094c301e530dc1b3a93416
+MD5sum: 3f866e39755d69036ea460192b50e582
+Description: 1:1 PHP bindings of libyuv. Plane pointers are integer addresses., for PHP 8.6, thread safe (ZTS)
+ The yuv extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
