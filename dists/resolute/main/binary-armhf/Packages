@@ -212,6 +212,24 @@ MD5sum: af2fba3bb0690d61518577db62de4209
 Description: 1:1 PHP bindings of libgpiod 2.2, compiled in: GPIO lines, their settings and edge events, for PHP 8.4
  The gpiod extension, compiled for PHP 8.4 and enabled on install.
 
+Package: php8.4-gstreamer
+Source: php-gstreamer
+Version: 0.12.0-1+ubuntu26.04
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 152
+Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.4), libglib2.0-0t64 (>= 2.12.0), libgstreamer-plugins-base1.0-0 (>= 1.10.0), libgstreamer1.0-0 (>= 1.14.0), gstreamer1.0-plugins-base, gstreamer1.0-plugins-good
+Homepage: https://github.com/php-io-extensions/gstreamer
+Priority: optional
+Section: php
+Filename: pool/main/p/php-gstreamer/php8.4-gstreamer_0.12.0-1+ubuntu26.04_armhf.deb
+Size: 29110
+SHA256: a9676a7c3652ce920606ecd7b07f585b5c61acfe49e11b345fddcf81a38603e1
+SHA1: 8e1203500bc722c30e57299eebc789f5e5896c8a
+MD5sum: ef69ced7fdccfda5945326dd57a6dbe0
+Description: 1:1 PHP bindings of GStreamer 1.24: gstreamer, gstreamer-app, gstreamer-video, gstreamer-audio and gstreamer-pbutils, for PHP 8.4
+ The gstreamer extension, compiled for PHP 8.4 and enabled on install.
+
 Package: php8.4-gtk
 Source: php-gtk
 Version: 0.12.0-1+ubuntu26.04
@@ -611,6 +629,24 @@ MD5sum: 56a21026bbc3d2ebf13f625699d3a24c
 Description: 1:1 PHP bindings of libgpiod 2.2, compiled in: GPIO lines, their settings and edge events, for PHP 8.4, thread safe (ZTS)
  The gpiod extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
+Package: php8.4-zts-gstreamer
+Source: php-gstreamer
+Version: 0.12.0-1+ubuntu26.04
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 151
+Depends: phpapi-20240924-zts, libc6 (>= 2.4), libglib2.0-0t64 (>= 2.12.0), libgstreamer-plugins-base1.0-0 (>= 1.10.0), libgstreamer1.0-0 (>= 1.14.0), gstreamer1.0-plugins-base, gstreamer1.0-plugins-good
+Homepage: https://github.com/php-io-extensions/gstreamer
+Priority: optional
+Section: php
+Filename: pool/main/p/php-gstreamer/php8.4-zts-gstreamer_0.12.0-1+ubuntu26.04_armhf.deb
+Size: 28730
+SHA256: debbd5ff1ad23169effa322a47252429459b80d481a65d64c2c2c90641c79117
+SHA1: ea371eb7211c69e77853be774672bae75925e71f
+MD5sum: 6ff041f7b5d928a93aa8770140a100ce
+Description: 1:1 PHP bindings of GStreamer 1.24: gstreamer, gstreamer-app, gstreamer-video, gstreamer-audio and gstreamer-pbutils, for PHP 8.4, thread safe (ZTS)
+ The gstreamer extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
+
 Package: php8.4-zts-gtk
 Source: php-gtk
 Version: 0.12.0-1+ubuntu26.04
@@ -986,6 +1022,24 @@ SHA1: 21ff815ce2866ab00cb1f4f8792e723c47a640ba
 MD5sum: 91c480ecfc1223177fcc6cfea750ec08
 Description: 1:1 PHP bindings of libgpiod 2.2, compiled in: GPIO lines, their settings and edge events, for PHP 8.5
  The gpiod extension, compiled for PHP 8.5 and enabled on install.
+
+Package: php8.5-gstreamer
+Source: php-gstreamer
+Version: 0.12.0-1+ubuntu26.04
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 152
+Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.4), libglib2.0-0t64 (>= 2.12.0), libgstreamer-plugins-base1.0-0 (>= 1.10.0), libgstreamer1.0-0 (>= 1.14.0), gstreamer1.0-plugins-base, gstreamer1.0-plugins-good
+Homepage: https://github.com/php-io-extensions/gstreamer
+Priority: optional
+Section: php
+Filename: pool/main/p/php-gstreamer/php8.5-gstreamer_0.12.0-1+ubuntu26.04_armhf.deb
+Size: 29136
+SHA256: 4ae476a4fa110dd63a01a4c37a34a9821deb2e8b3a65fe7491aadad3f5a95200
+SHA1: 25e241f854216c10d9ad58914ef511b9ac6e1688
+MD5sum: e7b1891a13e304f119cb5d50a98c97a5
+Description: 1:1 PHP bindings of GStreamer 1.24: gstreamer, gstreamer-app, gstreamer-video, gstreamer-audio and gstreamer-pbutils, for PHP 8.5
+ The gstreamer extension, compiled for PHP 8.5 and enabled on install.
 
 Package: php8.5-gtk
 Source: php-gtk
@@ -1386,6 +1440,24 @@ MD5sum: 4949f5d91c880d14c9835f4bc66e0cee
 Description: 1:1 PHP bindings of libgpiod 2.2, compiled in: GPIO lines, their settings and edge events, for PHP 8.5, thread safe (ZTS)
  The gpiod extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
+Package: php8.5-zts-gstreamer
+Source: php-gstreamer
+Version: 0.12.0-1+ubuntu26.04
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 151
+Depends: phpapi-20250925-zts, libc6 (>= 2.4), libglib2.0-0t64 (>= 2.12.0), libgstreamer-plugins-base1.0-0 (>= 1.10.0), libgstreamer1.0-0 (>= 1.14.0), gstreamer1.0-plugins-base, gstreamer1.0-plugins-good
+Homepage: https://github.com/php-io-extensions/gstreamer
+Priority: optional
+Section: php
+Filename: pool/main/p/php-gstreamer/php8.5-zts-gstreamer_0.12.0-1+ubuntu26.04_armhf.deb
+Size: 28778
+SHA256: 57b6e0b90b81750cdad82a3eca5a5b285f7dba25001f9f90b37969d6c4a68473
+SHA1: 404a83d8a395ece52c4f5631f9a3c27bb0d13b58
+MD5sum: 5ab2e3103f58a5c4f1030a63246321a1
+Description: 1:1 PHP bindings of GStreamer 1.24: gstreamer, gstreamer-app, gstreamer-video, gstreamer-audio and gstreamer-pbutils, for PHP 8.5, thread safe (ZTS)
+ The gstreamer extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
+
 Package: php8.5-zts-gtk
 Source: php-gtk
 Version: 0.12.0-1+ubuntu26.04
@@ -1761,6 +1833,24 @@ SHA1: 50dcc9ae683127474971969346d0b8721d754a73
 MD5sum: 92076d16172b36ec712924672f76cdfe
 Description: 1:1 PHP bindings of libgpiod 2.2, compiled in: GPIO lines, their settings and edge events, for PHP 8.6
  The gpiod extension, compiled for PHP 8.6 and enabled on install.
+
+Package: php8.6-gstreamer
+Source: php-gstreamer
+Version: 0.12.0-1+ubuntu26.04
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 152
+Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.4), libglib2.0-0t64 (>= 2.12.0), libgstreamer-plugins-base1.0-0 (>= 1.10.0), libgstreamer1.0-0 (>= 1.14.0), gstreamer1.0-plugins-base, gstreamer1.0-plugins-good
+Homepage: https://github.com/php-io-extensions/gstreamer
+Priority: optional
+Section: php
+Filename: pool/main/p/php-gstreamer/php8.6-gstreamer_0.12.0-1+ubuntu26.04_armhf.deb
+Size: 28948
+SHA256: f071ef44e90c6c618c38bd92a63078aa7a2a5cfb41fe75404a922ea28342d5d7
+SHA1: 64fcc4db29d7d099b250ab159289d5228978bc76
+MD5sum: b0de2e9c5ade9c7332f8c6181251c1f2
+Description: 1:1 PHP bindings of GStreamer 1.24: gstreamer, gstreamer-app, gstreamer-video, gstreamer-audio and gstreamer-pbutils, for PHP 8.6
+ The gstreamer extension, compiled for PHP 8.6 and enabled on install.
 
 Package: php8.6-gtk
 Source: php-gtk
@@ -2160,6 +2250,24 @@ SHA1: bb9234ca241ecd14ee8d8256a7869123cb2306b2
 MD5sum: 6580b5c5a3e5f9f7c49c6eee0344798b
 Description: 1:1 PHP bindings of libgpiod 2.2, compiled in: GPIO lines, their settings and edge events, for PHP 8.6, thread safe (ZTS)
  The gpiod extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
+
+Package: php8.6-zts-gstreamer
+Source: php-gstreamer
+Version: 0.12.0-1+ubuntu26.04
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 151
+Depends: phpapi-20261112-zts, libc6 (>= 2.4), libglib2.0-0t64 (>= 2.12.0), libgstreamer-plugins-base1.0-0 (>= 1.10.0), libgstreamer1.0-0 (>= 1.14.0), gstreamer1.0-plugins-base, gstreamer1.0-plugins-good
+Homepage: https://github.com/php-io-extensions/gstreamer
+Priority: optional
+Section: php
+Filename: pool/main/p/php-gstreamer/php8.6-zts-gstreamer_0.12.0-1+ubuntu26.04_armhf.deb
+Size: 28664
+SHA256: 45a888172500bcc1f7d371ef569306a940a6b543a18b491637f32f7ddbacf4d0
+SHA1: ce9f7267817ccb090bc2a02f8d25677457b0cf33
+MD5sum: 7a284a782d75e7ec5aaa92003e3c369f
+Description: 1:1 PHP bindings of GStreamer 1.24: gstreamer, gstreamer-app, gstreamer-video, gstreamer-audio and gstreamer-pbutils, for PHP 8.6, thread safe (ZTS)
+ The gstreamer extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
 Package: php8.6-zts-gtk
 Source: php-gtk
