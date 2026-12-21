@@ -39,7 +39,7 @@ $options = array_map(
     array_filter(
         $composer['php-ext']['configure-options'] ?? [],
         fn (array $option): bool => ! $option['needs-value']
-            && in_array($option['name'], ["enable-{$extension}", "with-{$extension}"], true),
+            && in_array($option['name'], ["enable-{$extension}", "with-{$extension}", "enable-{$name}", "with-{$name}"], true),
     ),
 );
 

@@ -26,6 +26,13 @@ RUN HOMEPAGE="${HOMEPAGE}" "php${PHP_SERIES}-zts" /build/debian.php "${PACKAGE_V
 COPY glfw-noble.sh /build/
 RUN if grep -qw libglfw3-dev debian/build-depends && grep -qx VERSION_CODENAME=noble /etc/os-release; then sh /build/glfw-noble.sh; fi
 RUN xargs -r apt-get install -y --no-install-recommends < debian/build-depends
+# Noble's loader is sufficient, but its headers predate Vulkan 1.4.309.
+RUN if grep -qw libvulkan-dev debian/build-depends && grep -qx VERSION_CODENAME=noble /etc/os-release; then \
+      apt-get install -y --no-install-recommends ca-certificates curl && \
+      curl -fsSL --retry 4 https://github.com/KhronosGroup/Vulkan-Headers/archive/refs/tags/v1.4.309.tar.gz -o /tmp/vulkan.tar.gz && \
+      echo '437925ada160d86ed763d29dcb9318c1bb0d024d7deaf77bc7c170b8eb6b6f10  /tmp/vulkan.tar.gz' | sha256sum -c - && \
+      tar -xzf /tmp/vulkan.tar.gz -C /usr/local --strip-components=1 Vulkan-Headers-1.4.309/include; \
+    fi
 RUN DEB_BUILD_OPTIONS=noautodbgsym dpkg-buildpackage -b -us -uc
 RUN mkdir /out && mv /build/*.deb /out/
 
