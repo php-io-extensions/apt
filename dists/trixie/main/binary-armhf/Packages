@@ -212,6 +212,24 @@ MD5sum: 88ba611f7a902d3645d083a30da62d2d
 Description: libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles, for PHP 8.4
  The multicurl extension, compiled for PHP 8.4 and enabled on install.
 
+Package: php8.4-pixman
+Source: php-pixman
+Version: 0.12.0-1+deb13
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 216
+Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.4), libpixman-1-0 (>= 0.44.0)
+Homepage: https://github.com/php-io-extensions/pixman
+Priority: optional
+Section: php
+Filename: pool/main/p/php-pixman/php8.4-pixman_0.12.0-1+deb13_armhf.deb
+Size: 44224
+SHA256: af7ebecd84d51ac958f1f71e335e6e6ed22400879ce96cb7e7e8e4ad26740a1f
+SHA1: aeb654d13ca85ff66579f404628fb1f04e0ff6c0
+MD5sum: 2c82da7f44730699fa970ddefa2a40c0
+Description: 1:1 PHP bindings of the system's pixman (0.42.2 or newer), the pixel-manipulation library under cairo and the X server, for PHP 8.4
+ The pixman extension, compiled for PHP 8.4 and enabled on install.
+
 Package: php8.4-posi
 Source: php-posi
 Version: 0.12.0-1+deb13
@@ -521,6 +539,24 @@ MD5sum: 0a6fe0a8a7189eee833d8837a8a7c309
 Description: A succinct parallel concurrency API for PHP 8, for PHP 8.4, thread safe (ZTS)
  The parallel extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
+Package: php8.4-zts-pixman
+Source: php-pixman
+Version: 0.12.0-1+deb13
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 215
+Depends: phpapi-20240924-zts, libc6 (>= 2.4), libpixman-1-0 (>= 0.44.0)
+Homepage: https://github.com/php-io-extensions/pixman
+Priority: optional
+Section: php
+Filename: pool/main/p/php-pixman/php8.4-zts-pixman_0.12.0-1+deb13_armhf.deb
+Size: 44116
+SHA256: 1ca9080c17c8a66cfcf6ce25a0daf2d43a7caf29d7016ca51769ea4ab98340eb
+SHA1: 8bc37c2ede07f65291c34571ec21ebc26719a9aa
+MD5sum: 9ea19378dab0c54a7a59fee18c840047
+Description: 1:1 PHP bindings of the system's pixman (0.42.2 or newer), the pixel-manipulation library under cairo and the X server, for PHP 8.4, thread safe (ZTS)
+ The pixman extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
+
 Package: php8.4-zts-posi
 Source: php-posi
 Version: 0.12.0-1+deb13
@@ -770,6 +806,24 @@ SHA1: 232b21d9b8792e6344899275c3bfc8db1aa10c42
 MD5sum: 0d66d047ae14cdfd12731a1705813bd6
 Description: libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles, for PHP 8.5
  The multicurl extension, compiled for PHP 8.5 and enabled on install.
+
+Package: php8.5-pixman
+Source: php-pixman
+Version: 0.12.0-1+deb13
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 216
+Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.4), libpixman-1-0 (>= 0.44.0)
+Homepage: https://github.com/php-io-extensions/pixman
+Priority: optional
+Section: php
+Filename: pool/main/p/php-pixman/php8.5-pixman_0.12.0-1+deb13_armhf.deb
+Size: 43956
+SHA256: 2095776d1171a644d501692f073e1c8c3298980a0ac9d94e1366a660c5a23e0a
+SHA1: a368067668519d91299bbca1feb1ee704c17cd23
+MD5sum: 5b20965421035c698d52d0cfa80955b1
+Description: 1:1 PHP bindings of the system's pixman (0.42.2 or newer), the pixel-manipulation library under cairo and the X server, for PHP 8.5
+ The pixman extension, compiled for PHP 8.5 and enabled on install.
 
 Package: php8.5-posi
 Source: php-posi
@@ -1080,6 +1134,24 @@ MD5sum: 0d2533b017452f6f050b8355b2269efd
 Description: A succinct parallel concurrency API for PHP 8, for PHP 8.5, thread safe (ZTS)
  The parallel extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
+Package: php8.5-zts-pixman
+Source: php-pixman
+Version: 0.12.0-1+deb13
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 215
+Depends: phpapi-20250925-zts, libc6 (>= 2.4), libpixman-1-0 (>= 0.44.0)
+Homepage: https://github.com/php-io-extensions/pixman
+Priority: optional
+Section: php
+Filename: pool/main/p/php-pixman/php8.5-zts-pixman_0.12.0-1+deb13_armhf.deb
+Size: 44124
+SHA256: e983d007c79a3f219b3c849479b4dec2ba200ebfdbf476fbd8005ccd15eaed88
+SHA1: 3c19e2b279dd69cbf9c547cf7aaa1985eb67e621
+MD5sum: 55de1f56ff2da682a2bce0dca02df305
+Description: 1:1 PHP bindings of the system's pixman (0.42.2 or newer), the pixel-manipulation library under cairo and the X server, for PHP 8.5, thread safe (ZTS)
+ The pixman extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
+
 Package: php8.5-zts-posi
 Source: php-posi
 Version: 0.12.0-1+deb13
@@ -1329,6 +1401,24 @@ SHA1: f0cc586c21a106cd07f51de516766eb6e8802da3
 MD5sum: baae9e261e4e6caa5645b2220b2657bf
 Description: libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles, for PHP 8.6
  The multicurl extension, compiled for PHP 8.6 and enabled on install.
+
+Package: php8.6-pixman
+Source: php-pixman
+Version: 0.12.0-1+deb13
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 216
+Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.4), libpixman-1-0 (>= 0.44.0)
+Homepage: https://github.com/php-io-extensions/pixman
+Priority: optional
+Section: php
+Filename: pool/main/p/php-pixman/php8.6-pixman_0.12.0-1+deb13_armhf.deb
+Size: 44208
+SHA256: 80533354c2ee7867feccde2e68feb42a7de04e0c5f0e012d09125a9b5c21cad4
+SHA1: 052fe7662560a1e9a7a463e3e7493650a1f4697d
+MD5sum: fe782970ce2377fc37edf6e5fe7d7609
+Description: 1:1 PHP bindings of the system's pixman (0.42.2 or newer), the pixel-manipulation library under cairo and the X server, for PHP 8.6
+ The pixman extension, compiled for PHP 8.6 and enabled on install.
 
 Package: php8.6-posi
 Source: php-posi
@@ -1638,6 +1728,24 @@ SHA1: c3c51aa11bdc7565cb0bef6cfb5e291828bd8635
 MD5sum: d36acf26e6dfb09b07bd413fd2c712a7
 Description: A succinct parallel concurrency API for PHP 8, for PHP 8.6, thread safe (ZTS)
  The parallel extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
+
+Package: php8.6-zts-pixman
+Source: php-pixman
+Version: 0.12.0-1+deb13
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 215
+Depends: phpapi-20261112-zts, libc6 (>= 2.4), libpixman-1-0 (>= 0.44.0)
+Homepage: https://github.com/php-io-extensions/pixman
+Priority: optional
+Section: php
+Filename: pool/main/p/php-pixman/php8.6-zts-pixman_0.12.0-1+deb13_armhf.deb
+Size: 43748
+SHA256: 02b13d9d0a6665e6c8b7b89af36f8d796060a190ffe5652fd1cccccd8ffd9f64
+SHA1: a26061a300947aec257cabdc537c6ce3e8fb2923
+MD5sum: 4e0cd3f933c9e47ec720e4670602bd56
+Description: 1:1 PHP bindings of the system's pixman (0.42.2 or newer), the pixel-manipulation library under cairo and the X server, for PHP 8.6, thread safe (ZTS)
+ The pixman extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
 Package: php8.6-zts-posi
 Source: php-posi
