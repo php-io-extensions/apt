@@ -16,6 +16,24 @@ MD5sum: 5168e59281e9b7a5ac92b4f13ff8cb58
 Description: 1:1 PHP bindings of Blend2D 0.22.0's C API, a 2D vector graphics engine with JIT-compiled pipelines (paths, strokes, gradients, patterns, images, fonts and text, PNG/JPEG/BMP/QOI codecs, multi-threaded rendering), compiled into the extension with the asmjit it embeds, for PHP 8.4
  The blend2d extension, compiled for PHP 8.4 and enabled on install.
 
+Package: php8.4-cairo
+Source: php-cairo
+Version: 0.12.0-1+deb13
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 280
+Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.4), libcairo2 (>= 1.18.0)
+Homepage: https://github.com/php-io-extensions/cairo
+Priority: optional
+Section: php
+Filename: pool/main/p/php-cairo/php8.4-cairo_0.12.0-1+deb13_armhf.deb
+Size: 65396
+SHA256: 2ae44153ee9a1016a058f340d4cddb8961070b04fbe2ed3b25c64947963c1e89
+SHA1: 89bb842204e4324f3b12431b55f669fc65e35e06
+MD5sum: e077f4f38aae7689cb52d56cf871116c
+Description: 1:1 PHP bindings for the system cairo graphics library (1.18.0 or newer), for PHP 8.4
+ The cairo extension, compiled for PHP 8.4 and enabled on install.
+
 Package: php8.4-chardev
 Source: php-chardev
 Version: 0.12.0-1+deb13
@@ -305,6 +323,24 @@ SHA1: c6597fd2d0f2cf5b4d640bf5d72181610dbe13a8
 MD5sum: 4fe97231535d99f86ffa7299622ebbc3
 Description: 1:1 PHP bindings of Blend2D 0.22.0's C API, a 2D vector graphics engine with JIT-compiled pipelines (paths, strokes, gradients, patterns, images, fonts and text, PNG/JPEG/BMP/QOI codecs, multi-threaded rendering), compiled into the extension with the asmjit it embeds, for PHP 8.4, thread safe (ZTS)
  The blend2d extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
+
+Package: php8.4-zts-cairo
+Source: php-cairo
+Version: 0.12.0-1+deb13
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 343
+Depends: phpapi-20240924-zts, libc6 (>= 2.4), libcairo2 (>= 1.18.0)
+Homepage: https://github.com/php-io-extensions/cairo
+Priority: optional
+Section: php
+Filename: pool/main/p/php-cairo/php8.4-zts-cairo_0.12.0-1+deb13_armhf.deb
+Size: 67248
+SHA256: 15fc041dca4dfd92f9e98a4d2940db9aba4e078b45149d1396978596433493d3
+SHA1: 26ef664b7aab62312064f780b4ff6db074102b9b
+MD5sum: 030f809eae560e5d2fe09c80e4c52f84
+Description: 1:1 PHP bindings for the system cairo graphics library (1.18.0 or newer), for PHP 8.4, thread safe (ZTS)
+ The cairo extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
 Package: php8.4-zts-chardev
 Source: php-chardev
@@ -611,6 +647,24 @@ MD5sum: cd89bc7e1d2eb7fa4c15d4394abb6287
 Description: 1:1 PHP bindings of Blend2D 0.22.0's C API, a 2D vector graphics engine with JIT-compiled pipelines (paths, strokes, gradients, patterns, images, fonts and text, PNG/JPEG/BMP/QOI codecs, multi-threaded rendering), compiled into the extension with the asmjit it embeds, for PHP 8.5
  The blend2d extension, compiled for PHP 8.5 and enabled on install.
 
+Package: php8.5-cairo
+Source: php-cairo
+Version: 0.12.0-1+deb13
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 280
+Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.4), libcairo2 (>= 1.18.0)
+Homepage: https://github.com/php-io-extensions/cairo
+Priority: optional
+Section: php
+Filename: pool/main/p/php-cairo/php8.5-cairo_0.12.0-1+deb13_armhf.deb
+Size: 65308
+SHA256: 6a2acbb097cbf6108f937126573843b35fa8ba2c72546e2aab2ab8f963dc3a3c
+SHA1: 73accc339679516437cc02d2c2b716c2417a6ee2
+MD5sum: fd9cee5dc327411fedd660ace70e373f
+Description: 1:1 PHP bindings for the system cairo graphics library (1.18.0 or newer), for PHP 8.5
+ The cairo extension, compiled for PHP 8.5 and enabled on install.
+
 Package: php8.5-chardev
 Source: php-chardev
 Version: 0.12.0-1+deb13
@@ -900,6 +954,24 @@ SHA1: c59735280c96e341b7be667b695273b431fe5bba
 MD5sum: a45757b37cf2552152277b49d362b1dd
 Description: 1:1 PHP bindings of Blend2D 0.22.0's C API, a 2D vector graphics engine with JIT-compiled pipelines (paths, strokes, gradients, patterns, images, fonts and text, PNG/JPEG/BMP/QOI codecs, multi-threaded rendering), compiled into the extension with the asmjit it embeds, for PHP 8.5, thread safe (ZTS)
  The blend2d extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
+
+Package: php8.5-zts-cairo
+Source: php-cairo
+Version: 0.12.0-1+deb13
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 343
+Depends: phpapi-20250925-zts, libc6 (>= 2.4), libcairo2 (>= 1.18.0)
+Homepage: https://github.com/php-io-extensions/cairo
+Priority: optional
+Section: php
+Filename: pool/main/p/php-cairo/php8.5-zts-cairo_0.12.0-1+deb13_armhf.deb
+Size: 67088
+SHA256: 812fa9e9cafed64cc3e4c5534fdca4cbd4734045587a4f12666c6a0e33a4ddcb
+SHA1: 40f669212be697b26c1506f2ad599b1403ddc750
+MD5sum: 0f45ba9d3c8d4691d9946529a2042fd8
+Description: 1:1 PHP bindings for the system cairo graphics library (1.18.0 or newer), for PHP 8.5, thread safe (ZTS)
+ The cairo extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
 Package: php8.5-zts-chardev
 Source: php-chardev
@@ -1206,6 +1278,24 @@ MD5sum: d64d3f04ed437b9d5324ac3136e1ce14
 Description: 1:1 PHP bindings of Blend2D 0.22.0's C API, a 2D vector graphics engine with JIT-compiled pipelines (paths, strokes, gradients, patterns, images, fonts and text, PNG/JPEG/BMP/QOI codecs, multi-threaded rendering), compiled into the extension with the asmjit it embeds, for PHP 8.6
  The blend2d extension, compiled for PHP 8.6 and enabled on install.
 
+Package: php8.6-cairo
+Source: php-cairo
+Version: 0.12.0-1+deb13
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 280
+Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.4), libcairo2 (>= 1.18.0)
+Homepage: https://github.com/php-io-extensions/cairo
+Priority: optional
+Section: php
+Filename: pool/main/p/php-cairo/php8.6-cairo_0.12.0-1+deb13_armhf.deb
+Size: 65876
+SHA256: aac79119bcfc76cdef0ff02056bb16184d3f59368e0a866515140232ade71fea
+SHA1: 8992dea45ea23ed2d66970ec4593ba6ab508cf72
+MD5sum: c34d4b27f83241fe9651cc35bddb1c09
+Description: 1:1 PHP bindings for the system cairo graphics library (1.18.0 or newer), for PHP 8.6
+ The cairo extension, compiled for PHP 8.6 and enabled on install.
+
 Package: php8.6-chardev
 Source: php-chardev
 Version: 0.12.0-1+deb13
@@ -1495,6 +1585,24 @@ SHA1: afbb5d6860ed36287432a727b3dfb1a3b8c582d6
 MD5sum: 69f9911c7807ce06c27b63bd8e98f0c1
 Description: 1:1 PHP bindings of Blend2D 0.22.0's C API, a 2D vector graphics engine with JIT-compiled pipelines (paths, strokes, gradients, patterns, images, fonts and text, PNG/JPEG/BMP/QOI codecs, multi-threaded rendering), compiled into the extension with the asmjit it embeds, for PHP 8.6, thread safe (ZTS)
  The blend2d extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
+
+Package: php8.6-zts-cairo
+Source: php-cairo
+Version: 0.12.0-1+deb13
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 343
+Depends: phpapi-20261112-zts, libc6 (>= 2.4), libcairo2 (>= 1.18.0)
+Homepage: https://github.com/php-io-extensions/cairo
+Priority: optional
+Section: php
+Filename: pool/main/p/php-cairo/php8.6-zts-cairo_0.12.0-1+deb13_armhf.deb
+Size: 67508
+SHA256: f835a7b8c3049aad124b749dab3a3bf7957a70462296e021603001c996cb8cfa
+SHA1: 33eb79b10c3aeb15c2a309d8123fc38a6868ab98
+MD5sum: 2d32e1b36663f0a114a1301be5d388f5
+Description: 1:1 PHP bindings for the system cairo graphics library (1.18.0 or newer), for PHP 8.6, thread safe (ZTS)
+ The cairo extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
 Package: php8.6-zts-chardev
 Source: php-chardev

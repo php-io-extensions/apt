@@ -16,6 +16,24 @@ MD5sum: 4ededbf4f1153a1548d14a2dc364348a
 Description: 1:1 PHP bindings of Blend2D 0.22.0's C API, a 2D vector graphics engine with JIT-compiled pipelines (paths, strokes, gradients, patterns, images, fonts and text, PNG/JPEG/BMP/QOI codecs, multi-threaded rendering), compiled into the extension with the asmjit it embeds, for PHP 8.4
  The blend2d extension, compiled for PHP 8.4 and enabled on install.
 
+Package: php8.4-cairo
+Source: php-cairo
+Version: 0.12.0-1+ubuntu24.04
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 537
+Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.17), libcairo2 (>= 1.18.0)
+Homepage: https://github.com/php-io-extensions/cairo
+Priority: optional
+Section: php
+Filename: pool/main/p/php-cairo/php8.4-cairo_0.12.0-1+ubuntu24.04_arm64.deb
+Size: 86866
+SHA256: ea0c7bd6732838bafc4aa51a72b1fd9f539e5a19b0388558e9b4fbede2945ca5
+SHA1: 3024364d9776359d383d6cc7b1ebf6abc7cf2978
+MD5sum: d045d3be6d4e29f44185fbb303864848
+Description: 1:1 PHP bindings for the system cairo graphics library (1.18.0 or newer), for PHP 8.4
+ The cairo extension, compiled for PHP 8.4 and enabled on install.
+
 Package: php8.4-chardev
 Source: php-chardev
 Version: 0.12.0-1+ubuntu24.04
@@ -305,6 +323,24 @@ SHA1: a41be3fd16f4bf054782b4b5958d1bf3a7166c68
 MD5sum: 48cf8f9dd4ccf503515c029de7633243
 Description: 1:1 PHP bindings of Blend2D 0.22.0's C API, a 2D vector graphics engine with JIT-compiled pipelines (paths, strokes, gradients, patterns, images, fonts and text, PNG/JPEG/BMP/QOI codecs, multi-threaded rendering), compiled into the extension with the asmjit it embeds, for PHP 8.4, thread safe (ZTS)
  The blend2d extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
+
+Package: php8.4-zts-cairo
+Source: php-cairo
+Version: 0.12.0-1+ubuntu24.04
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 536
+Depends: phpapi-20240924-zts, libc6 (>= 2.17), libcairo2 (>= 1.18.0)
+Homepage: https://github.com/php-io-extensions/cairo
+Priority: optional
+Section: php
+Filename: pool/main/p/php-cairo/php8.4-zts-cairo_0.12.0-1+ubuntu24.04_arm64.deb
+Size: 87092
+SHA256: 26e5e171343924364b9170a86d4c6005352618dabbd44b3a33c1f638852ecbab
+SHA1: 6283f9670197a5a23d625c93c1ad903603e41b4c
+MD5sum: 6973b703dc10c69ff86077ed823c1215
+Description: 1:1 PHP bindings for the system cairo graphics library (1.18.0 or newer), for PHP 8.4, thread safe (ZTS)
+ The cairo extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
 Package: php8.4-zts-chardev
 Source: php-chardev
@@ -611,6 +647,24 @@ MD5sum: f0db1af8e5473c7e9e22f174544a86d4
 Description: 1:1 PHP bindings of Blend2D 0.22.0's C API, a 2D vector graphics engine with JIT-compiled pipelines (paths, strokes, gradients, patterns, images, fonts and text, PNG/JPEG/BMP/QOI codecs, multi-threaded rendering), compiled into the extension with the asmjit it embeds, for PHP 8.5
  The blend2d extension, compiled for PHP 8.5 and enabled on install.
 
+Package: php8.5-cairo
+Source: php-cairo
+Version: 0.12.0-1+ubuntu24.04
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 537
+Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.17), libcairo2 (>= 1.18.0)
+Homepage: https://github.com/php-io-extensions/cairo
+Priority: optional
+Section: php
+Filename: pool/main/p/php-cairo/php8.5-cairo_0.12.0-1+ubuntu24.04_arm64.deb
+Size: 87208
+SHA256: 6a22dd30b8b6678b3f562b2de0640719d238c5114c31bdab9643434e6459172f
+SHA1: fb1f59f81f7508f08a9f67df8731a3392928da87
+MD5sum: 2282e7aef43e79b358b41781c02b73a6
+Description: 1:1 PHP bindings for the system cairo graphics library (1.18.0 or newer), for PHP 8.5
+ The cairo extension, compiled for PHP 8.5 and enabled on install.
+
 Package: php8.5-chardev
 Source: php-chardev
 Version: 0.12.0-1+ubuntu24.04
@@ -900,6 +954,24 @@ SHA1: 0143dab6508ff74078ee881ed5ae85df2f097a7e
 MD5sum: 63f1429dc5a0959ab7c334e219672671
 Description: 1:1 PHP bindings of Blend2D 0.22.0's C API, a 2D vector graphics engine with JIT-compiled pipelines (paths, strokes, gradients, patterns, images, fonts and text, PNG/JPEG/BMP/QOI codecs, multi-threaded rendering), compiled into the extension with the asmjit it embeds, for PHP 8.5, thread safe (ZTS)
  The blend2d extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
+
+Package: php8.5-zts-cairo
+Source: php-cairo
+Version: 0.12.0-1+ubuntu24.04
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 536
+Depends: phpapi-20250925-zts, libc6 (>= 2.17), libcairo2 (>= 1.18.0)
+Homepage: https://github.com/php-io-extensions/cairo
+Priority: optional
+Section: php
+Filename: pool/main/p/php-cairo/php8.5-zts-cairo_0.12.0-1+ubuntu24.04_arm64.deb
+Size: 87042
+SHA256: 89d2b5f438d3d450f678bb005322c9eb9a54038cba209a2fe1e37ce08b953c62
+SHA1: ee7625f4a5fa2edda573f7b9c23cbd45cd614742
+MD5sum: c65b6c6182a0ac96f85cdf85add1c6f1
+Description: 1:1 PHP bindings for the system cairo graphics library (1.18.0 or newer), for PHP 8.5, thread safe (ZTS)
+ The cairo extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
 Package: php8.5-zts-chardev
 Source: php-chardev
@@ -1206,6 +1278,24 @@ MD5sum: 3e6fbf148e3421edc856a5d5ac2fc605
 Description: 1:1 PHP bindings of Blend2D 0.22.0's C API, a 2D vector graphics engine with JIT-compiled pipelines (paths, strokes, gradients, patterns, images, fonts and text, PNG/JPEG/BMP/QOI codecs, multi-threaded rendering), compiled into the extension with the asmjit it embeds, for PHP 8.6
  The blend2d extension, compiled for PHP 8.6 and enabled on install.
 
+Package: php8.6-cairo
+Source: php-cairo
+Version: 0.12.0-1+ubuntu24.04
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 537
+Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.17), libcairo2 (>= 1.18.0)
+Homepage: https://github.com/php-io-extensions/cairo
+Priority: optional
+Section: php
+Filename: pool/main/p/php-cairo/php8.6-cairo_0.12.0-1+ubuntu24.04_arm64.deb
+Size: 89800
+SHA256: ab561ab1f521f8a19bdaea5209bb9bc3cf9afe35b43eb45404fa9a423364625d
+SHA1: 325584f0f2c5b2ea3dd41d45ff60c3f5b57f12ff
+MD5sum: 0a0a587edaf6e085859c8899e8422c0c
+Description: 1:1 PHP bindings for the system cairo graphics library (1.18.0 or newer), for PHP 8.6
+ The cairo extension, compiled for PHP 8.6 and enabled on install.
+
 Package: php8.6-chardev
 Source: php-chardev
 Version: 0.12.0-1+ubuntu24.04
@@ -1495,6 +1585,24 @@ SHA1: 76bca33abda94ab8bea2d01ae63211663b65dc7c
 MD5sum: 2c569dd0890430dbfeb8c3c0effdf7b0
 Description: 1:1 PHP bindings of Blend2D 0.22.0's C API, a 2D vector graphics engine with JIT-compiled pipelines (paths, strokes, gradients, patterns, images, fonts and text, PNG/JPEG/BMP/QOI codecs, multi-threaded rendering), compiled into the extension with the asmjit it embeds, for PHP 8.6, thread safe (ZTS)
  The blend2d extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
+
+Package: php8.6-zts-cairo
+Source: php-cairo
+Version: 0.12.0-1+ubuntu24.04
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 536
+Depends: phpapi-20261112-zts, libc6 (>= 2.17), libcairo2 (>= 1.18.0)
+Homepage: https://github.com/php-io-extensions/cairo
+Priority: optional
+Section: php
+Filename: pool/main/p/php-cairo/php8.6-zts-cairo_0.12.0-1+ubuntu24.04_arm64.deb
+Size: 90012
+SHA256: a511f2241cf45fd6f39ff05f841e561c788d332030184815a0f91faf6d1a08d6
+SHA1: 7e93b7967ea2b5fcee8735e4a392de78916eb1d0
+MD5sum: 897958dae74f7b2fc717ede59cb773dc
+Description: 1:1 PHP bindings for the system cairo graphics library (1.18.0 or newer), for PHP 8.6, thread safe (ZTS)
+ The cairo extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
 Package: php8.6-zts-chardev
 Source: php-chardev
