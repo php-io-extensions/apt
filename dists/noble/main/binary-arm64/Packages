@@ -248,6 +248,24 @@ MD5sum: 681b50ddb1360ce6e6c6f0f8e52f886a
 Description: 1:1 PHP bindings of GLFW 3.4 for staged windows: monitors and video modes, windows, hints, attributes and callbacks, events, contexts, Vulkan surfaces and native handles, for PHP 8.4
  The glfw extension, compiled for PHP 8.4 and enabled on install.
 
+Package: php8.4-glslang
+Source: php-glslang
+Version: 0.12.0-1+ubuntu24.04
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 7456
+Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.38), libstdc++6 (>= 13.1)
+Homepage: https://github.com/php-io-extensions/glslang
+Priority: optional
+Section: php
+Filename: pool/main/p/php-glslang/php8.4-glslang_0.12.0-1+ubuntu24.04_arm64.deb
+Size: 2265978
+SHA256: f0e31ac5ffa7190b7f075b1e34d1a50017bbe14df2a9b951cbe14c318a7279e6
+SHA1: a5e2c27000beb984bfe67a249134c86b027acb46
+MD5sum: e75286ce9c0308b3cb1971a6f3758156
+Description: 1:1 PHP bindings of glslang's C API: GLSL and HLSL compiled to SPIR-V, for PHP 8.4
+ The glslang extension, compiled for PHP 8.4 and enabled on install.
+
 Package: php8.4-gpiod
 Source: php-gpiod
 Version: 0.12.0-1+ubuntu24.04
@@ -665,6 +683,24 @@ MD5sum: 366be0a9361b79b6a2c2fd1be8ac3076
 Description: 1:1 PHP bindings of GLFW 3.4 for staged windows: monitors and video modes, windows, hints, attributes and callbacks, events, contexts, Vulkan surfaces and native handles, for PHP 8.4, thread safe (ZTS)
  The glfw extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
+Package: php8.4-zts-glslang
+Source: php-glslang
+Version: 0.12.0-1+ubuntu24.04
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 7455
+Depends: phpapi-20240924-zts, libc6 (>= 2.38), libstdc++6 (>= 13.1)
+Homepage: https://github.com/php-io-extensions/glslang
+Priority: optional
+Section: php
+Filename: pool/main/p/php-glslang/php8.4-zts-glslang_0.12.0-1+ubuntu24.04_arm64.deb
+Size: 2266760
+SHA256: 699405b36d4489127be0375d46d8f2ccd6bcd5955e45cd257cf209c486e457bd
+SHA1: d993989d52a8e7a75490a9825ad4130ade432b5e
+MD5sum: ddd04181785abe5fcb69f93b5fd645ef
+Description: 1:1 PHP bindings of glslang's C API: GLSL and HLSL compiled to SPIR-V, for PHP 8.4, thread safe (ZTS)
+ The glslang extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
+
 Package: php8.4-zts-gpiod
 Source: php-gpiod
 Version: 0.12.0-1+ubuntu24.04
@@ -1058,6 +1094,24 @@ SHA1: 869ceb2c3cf38f9b48e19ab6d2ae99fcef032d61
 MD5sum: 58b5a5bd2eb9046f8e4fd38bcf266fb8
 Description: 1:1 PHP bindings of GLFW 3.4 for staged windows: monitors and video modes, windows, hints, attributes and callbacks, events, contexts, Vulkan surfaces and native handles, for PHP 8.5
  The glfw extension, compiled for PHP 8.5 and enabled on install.
+
+Package: php8.5-glslang
+Source: php-glslang
+Version: 0.12.0-1+ubuntu24.04
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 7456
+Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.38), libstdc++6 (>= 13.1)
+Homepage: https://github.com/php-io-extensions/glslang
+Priority: optional
+Section: php
+Filename: pool/main/p/php-glslang/php8.5-glslang_0.12.0-1+ubuntu24.04_arm64.deb
+Size: 2266570
+SHA256: 9531908e3f79961be5050b3e57ed9a2584f0d549d55d59a39a901fcf5b65fbea
+SHA1: d50d1c60cf4d44cbed7fb97b8c3107600d5cfcbf
+MD5sum: cce432d82e99e91ea1723f2639a4ce72
+Description: 1:1 PHP bindings of glslang's C API: GLSL and HLSL compiled to SPIR-V, for PHP 8.5
+ The glslang extension, compiled for PHP 8.5 and enabled on install.
 
 Package: php8.5-gpiod
 Source: php-gpiod
@@ -1476,6 +1530,24 @@ MD5sum: 91c7bb06d32786f253b726f07671e619
 Description: 1:1 PHP bindings of GLFW 3.4 for staged windows: monitors and video modes, windows, hints, attributes and callbacks, events, contexts, Vulkan surfaces and native handles, for PHP 8.5, thread safe (ZTS)
  The glfw extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
+Package: php8.5-zts-glslang
+Source: php-glslang
+Version: 0.12.0-1+ubuntu24.04
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 7455
+Depends: phpapi-20250925-zts, libc6 (>= 2.38), libstdc++6 (>= 13.1)
+Homepage: https://github.com/php-io-extensions/glslang
+Priority: optional
+Section: php
+Filename: pool/main/p/php-glslang/php8.5-zts-glslang_0.12.0-1+ubuntu24.04_arm64.deb
+Size: 2267450
+SHA256: 7008c45e538d3a6cadffc127da47a9dedb8d6670362868791533f8d23715a14b
+SHA1: b2c4c0cf1ad90ce22e18b84ce8c6d02b5a1c64a2
+MD5sum: c696fdd6b301c240267e9aa773bb80ac
+Description: 1:1 PHP bindings of glslang's C API: GLSL and HLSL compiled to SPIR-V, for PHP 8.5, thread safe (ZTS)
+ The glslang extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
+
 Package: php8.5-zts-gpiod
 Source: php-gpiod
 Version: 0.12.0-1+ubuntu24.04
@@ -1869,6 +1941,24 @@ SHA1: e366218180c870702aac2fe90c89b116447d171f
 MD5sum: 062a6cb943012af5b7451346fc33c13f
 Description: 1:1 PHP bindings of GLFW 3.4 for staged windows: monitors and video modes, windows, hints, attributes and callbacks, events, contexts, Vulkan surfaces and native handles, for PHP 8.6
  The glfw extension, compiled for PHP 8.6 and enabled on install.
+
+Package: php8.6-glslang
+Source: php-glslang
+Version: 0.12.0-1+ubuntu24.04
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 7456
+Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.38), libstdc++6 (>= 13.1)
+Homepage: https://github.com/php-io-extensions/glslang
+Priority: optional
+Section: php
+Filename: pool/main/p/php-glslang/php8.6-glslang_0.12.0-1+ubuntu24.04_arm64.deb
+Size: 2266822
+SHA256: b446efcb6ec8b7da7902fdf06d5f34ae8ea793b0f86a9779a92032625a8a87c7
+SHA1: f5966fac962f85741935e0ff47425958063328db
+MD5sum: 898289bcdca2e8895ae187128f438c86
+Description: 1:1 PHP bindings of glslang's C API: GLSL and HLSL compiled to SPIR-V, for PHP 8.6
+ The glslang extension, compiled for PHP 8.6 and enabled on install.
 
 Package: php8.6-gpiod
 Source: php-gpiod
@@ -2286,6 +2376,24 @@ SHA1: 1ef830558a24b732955c3b446cae370b6655d680
 MD5sum: f4d485a87c73d0607a6f9494473f7513
 Description: 1:1 PHP bindings of GLFW 3.4 for staged windows: monitors and video modes, windows, hints, attributes and callbacks, events, contexts, Vulkan surfaces and native handles, for PHP 8.6, thread safe (ZTS)
  The glfw extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
+
+Package: php8.6-zts-glslang
+Source: php-glslang
+Version: 0.12.0-1+ubuntu24.04
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 7455
+Depends: phpapi-20261112-zts, libc6 (>= 2.38), libstdc++6 (>= 13.1)
+Homepage: https://github.com/php-io-extensions/glslang
+Priority: optional
+Section: php
+Filename: pool/main/p/php-glslang/php8.6-zts-glslang_0.12.0-1+ubuntu24.04_arm64.deb
+Size: 2266476
+SHA256: f6c0ad6063239e8699d1bae92ed9949c77c58365176e4c185b99c2063f765ebe
+SHA1: cf883a6c56e0b93f86586118051349a6b3fcb432
+MD5sum: d964b3fbc4c364afb0d3e4a4ac181730
+Description: 1:1 PHP bindings of glslang's C API: GLSL and HLSL compiled to SPIR-V, for PHP 8.6, thread safe (ZTS)
+ The glslang extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
 Package: php8.6-zts-gpiod
 Source: php-gpiod
