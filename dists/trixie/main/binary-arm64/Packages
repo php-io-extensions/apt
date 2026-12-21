@@ -106,7 +106,7 @@ Description: I/O and concurrency extensions, for PHP 8.4
 
 Package: php8.4-fontconfig
 Source: php-fontconfig
-Version: 0.12.0-1+deb13
+Version: 0.12.1-1+deb13
 Architecture: arm64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 345
@@ -114,11 +114,11 @@ Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.17), libfontcon
 Homepage: https://github.com/php-io-extensions/fontconfig
 Priority: optional
 Section: php
-Filename: pool/main/p/php-fontconfig/php8.4-fontconfig_0.12.0-1+deb13_arm64.deb
-Size: 50100
-SHA256: 03c8df602c07bcd67a5745e63022649d6a6ae9493718a2ccbd8acb7147bc60e9
-SHA1: 55e94fd66ed7a14bbf169ced7be3edbd4b955214
-MD5sum: 6e09def30aed2f67cf129f2d2395e8f1
+Filename: pool/main/p/php-fontconfig/php8.4-fontconfig_0.12.1-1+deb13_arm64.deb
+Size: 50016
+SHA256: 4171e30a46a8069d419b98b995fc58588b34291ccb282ff5d6c701394183bc05
+SHA1: 8b01fa65b5e3f585fa45ca3323e96ac6e8497176
+MD5sum: d35119005f4d4a6f38b2fb399e115a94
 Description: 1:1 PHP bindings of fontconfig: configuration, patterns, font matching, sorting and listing, character and language sets, caches, and the fcfreetype calls over ext-freetype faces when it is loaded, for PHP 8.4
  The fontconfig extension, compiled for PHP 8.4 and enabled on install.
 
@@ -397,7 +397,7 @@ Description: I/O and concurrency extensions, for PHP 8.4, thread safe (ZTS)
 
 Package: php8.4-zts-fontconfig
 Source: php-fontconfig
-Version: 0.12.0-1+deb13
+Version: 0.12.1-1+deb13
 Architecture: arm64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 344
@@ -405,11 +405,11 @@ Depends: phpapi-20240924-zts, libc6 (>= 2.17), libfontconfig1 (>= 2.14.2)
 Homepage: https://github.com/php-io-extensions/fontconfig
 Priority: optional
 Section: php
-Filename: pool/main/p/php-fontconfig/php8.4-zts-fontconfig_0.12.0-1+deb13_arm64.deb
-Size: 50424
-SHA256: d3dce2249a109ce5db173299025a83c5011d8cbbee1d080bc5b152e0985b8aad
-SHA1: c295fd57441992b92b24ed94acbf8a9607c22644
-MD5sum: cc48dd1f6ae1b7b0c72daf5c04110afa
+Filename: pool/main/p/php-fontconfig/php8.4-zts-fontconfig_0.12.1-1+deb13_arm64.deb
+Size: 50452
+SHA256: 95a0f47315f6a1fe81461c54a1fe8d1b8e9a6c3b4dfb52dda9c294522fa83382
+SHA1: 0ac18295295a35367529db1a19b3160d6ac09f81
+MD5sum: ca68d6ad46aa034216c2265748b4dfca
 Description: 1:1 PHP bindings of fontconfig: configuration, patterns, font matching, sorting and listing, character and language sets, caches, and the fcfreetype calls over ext-freetype faces when it is loaded, for PHP 8.4, thread safe (ZTS)
  The fontconfig extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
@@ -665,7 +665,7 @@ Description: I/O and concurrency extensions, for PHP 8.5
 
 Package: php8.5-fontconfig
 Source: php-fontconfig
-Version: 0.12.0-1+deb13
+Version: 0.12.1-1+deb13
 Architecture: arm64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 345
@@ -673,11 +673,11 @@ Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.17), libfontcon
 Homepage: https://github.com/php-io-extensions/fontconfig
 Priority: optional
 Section: php
-Filename: pool/main/p/php-fontconfig/php8.5-fontconfig_0.12.0-1+deb13_arm64.deb
-Size: 50240
-SHA256: 71c029767a9b702e3a830f5067513871e7a98bf435e1dc68c99a912444dabaf5
-SHA1: 0022467dd15d0ac358c057d926b8dcc084ce50dd
-MD5sum: 327209b8cf750065b2b030ad1ce513a9
+Filename: pool/main/p/php-fontconfig/php8.5-fontconfig_0.12.1-1+deb13_arm64.deb
+Size: 50236
+SHA256: 26ec81b4753c635654969b0a98e61c75ab4d6a72d73f6eaf5bff60b13f888439
+SHA1: 1730a3b5e810b3ef8e385e72680ae64ab804d1c9
+MD5sum: d62053df5212afa9391e3f898e80f3c1
 Description: 1:1 PHP bindings of fontconfig: configuration, patterns, font matching, sorting and listing, character and language sets, caches, and the fcfreetype calls over ext-freetype faces when it is loaded, for PHP 8.5
  The fontconfig extension, compiled for PHP 8.5 and enabled on install.
 
@@ -956,7 +956,7 @@ Description: I/O and concurrency extensions, for PHP 8.5, thread safe (ZTS)
 
 Package: php8.5-zts-fontconfig
 Source: php-fontconfig
-Version: 0.12.0-1+deb13
+Version: 0.12.1-1+deb13
 Architecture: arm64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 344
@@ -964,11 +964,11 @@ Depends: phpapi-20250925-zts, libc6 (>= 2.17), libfontconfig1 (>= 2.14.2)
 Homepage: https://github.com/php-io-extensions/fontconfig
 Priority: optional
 Section: php
-Filename: pool/main/p/php-fontconfig/php8.5-zts-fontconfig_0.12.0-1+deb13_arm64.deb
-Size: 50296
-SHA256: e59681f0eabd913a65b335e5f5fa0d931bfa6c76ad4d4e21e325657654d814d6
-SHA1: eb85ed26a466a04de89cacc538ce470dde15f040
-MD5sum: b33177413be400ff4b228157750b956e
+Filename: pool/main/p/php-fontconfig/php8.5-zts-fontconfig_0.12.1-1+deb13_arm64.deb
+Size: 50420
+SHA256: ae4e2fab20ab2703b85bd98fd4d98a04fec8c46df3337f741f7c81fa89b8212c
+SHA1: 08d95f654eb70ebab00f40e82abafd2bc50b8737
+MD5sum: 983b6fc754c7484d1de2a349d0bc4142
 Description: 1:1 PHP bindings of fontconfig: configuration, patterns, font matching, sorting and listing, character and language sets, caches, and the fcfreetype calls over ext-freetype faces when it is loaded, for PHP 8.5, thread safe (ZTS)
  The fontconfig extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
@@ -1224,7 +1224,7 @@ Description: I/O and concurrency extensions, for PHP 8.6
 
 Package: php8.6-fontconfig
 Source: php-fontconfig
-Version: 0.12.0-1+deb13
+Version: 0.12.1-1+deb13
 Architecture: arm64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 345
@@ -1232,11 +1232,11 @@ Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.17), libfontcon
 Homepage: https://github.com/php-io-extensions/fontconfig
 Priority: optional
 Section: php
-Filename: pool/main/p/php-fontconfig/php8.6-fontconfig_0.12.0-1+deb13_arm64.deb
-Size: 51304
-SHA256: 32eaea7b9f7da3d90b606668ba4b99652cb719049f0b89563db0418a018f7de9
-SHA1: dfc45ec08a16a727cfa21de5fb4e4ab210442fd4
-MD5sum: 1d28e71fd9e009250f04c45dcf6df2a0
+Filename: pool/main/p/php-fontconfig/php8.6-fontconfig_0.12.1-1+deb13_arm64.deb
+Size: 51256
+SHA256: 053940f23ccfdcd8b6dd07904005783699c7533861a7c94d3a14750ef7824cf0
+SHA1: 85fac4ca3d5430eb0253c46c04407f89f73ed491
+MD5sum: a45a42a04caa905ee9acc2bc00d39347
 Description: 1:1 PHP bindings of fontconfig: configuration, patterns, font matching, sorting and listing, character and language sets, caches, and the fcfreetype calls over ext-freetype faces when it is loaded, for PHP 8.6
  The fontconfig extension, compiled for PHP 8.6 and enabled on install.
 
@@ -1515,7 +1515,7 @@ Description: I/O and concurrency extensions, for PHP 8.6, thread safe (ZTS)
 
 Package: php8.6-zts-fontconfig
 Source: php-fontconfig
-Version: 0.12.0-1+deb13
+Version: 0.12.1-1+deb13
 Architecture: arm64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 344
@@ -1523,11 +1523,11 @@ Depends: phpapi-20261112-zts, libc6 (>= 2.17), libfontconfig1 (>= 2.14.2)
 Homepage: https://github.com/php-io-extensions/fontconfig
 Priority: optional
 Section: php
-Filename: pool/main/p/php-fontconfig/php8.6-zts-fontconfig_0.12.0-1+deb13_arm64.deb
-Size: 51320
-SHA256: 11936835caff9992b056d924b9dbf0bb43d50f4f3fe23f6f8916d26ddf2b5789
-SHA1: 1072edbc4d0fc14344183c04549cf3cda34cda86
-MD5sum: b7bd756e4e16582226a03e647c8307c9
+Filename: pool/main/p/php-fontconfig/php8.6-zts-fontconfig_0.12.1-1+deb13_arm64.deb
+Size: 51680
+SHA256: 8cc0c16e59b0528701b5cb742f858795ba82c570f98a351703a26596ccc2d58c
+SHA1: 3abbc76bec3d8a1808e2b2a9e85c588134b171f4
+MD5sum: e589b69195f7eab4c6d7a65b6547b107
 Description: 1:1 PHP bindings of fontconfig: configuration, patterns, font matching, sorting and listing, character and language sets, caches, and the fcfreetype calls over ext-freetype faces when it is loaded, for PHP 8.6, thread safe (ZTS)
  The fontconfig extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
