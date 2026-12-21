@@ -104,6 +104,24 @@ MD5sum: 854f7f7a1c06897dfd9e67c74218d1d5
 Description: I/O and concurrency extensions, for PHP 8.4
  Installs epoll, multicurl and posi for PHP 8.4, each enabled.
 
+Package: php8.4-fontconfig
+Source: php-fontconfig
+Version: 0.12.0-1+deb13
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 216
+Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.4), libfontconfig1 (>= 2.14.2)
+Homepage: https://github.com/php-io-extensions/fontconfig
+Priority: optional
+Section: php
+Filename: pool/main/p/php-fontconfig/php8.4-fontconfig_0.12.0-1+deb13_armhf.deb
+Size: 45204
+SHA256: ae2375aa8e77c7e86bab53abcaacb20a488db0821613aac705827ccaf577f9b3
+SHA1: d8608815893d41002ebc1ed666ed545b370450f0
+MD5sum: c9a21b5d6d30182ac652a225b05b6587
+Description: 1:1 PHP bindings of fontconfig: configuration, patterns, font matching, sorting and listing, character and language sets, caches, and the fcfreetype calls over ext-freetype faces when it is loaded, for PHP 8.4
+ The fontconfig extension, compiled for PHP 8.4 and enabled on install.
+
 Package: php8.4-ftdi
 Source: php-ftdi
 Version: 0.12.0-1+deb13
@@ -359,6 +377,24 @@ MD5sum: 55da32dfae0ea7009ea3f543af84a215
 Description: I/O and concurrency extensions, for PHP 8.4, thread safe (ZTS)
  Installs parallel, epoll, multicurl and posi for PHP 8.4, thread safe (ZTS), each enabled.
 
+Package: php8.4-zts-fontconfig
+Source: php-fontconfig
+Version: 0.12.0-1+deb13
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 215
+Depends: phpapi-20240924-zts, libc6 (>= 2.4), libfontconfig1 (>= 2.14.2)
+Homepage: https://github.com/php-io-extensions/fontconfig
+Priority: optional
+Section: php
+Filename: pool/main/p/php-fontconfig/php8.4-zts-fontconfig_0.12.0-1+deb13_armhf.deb
+Size: 45344
+SHA256: e20fc4b944def5dc047f07f9dd39e2126cc5a40195a0d98146422d9b49f18c54
+SHA1: fdd75a65567b9974a1ae7c3720ca85b901cab925
+MD5sum: 4c149082d9bf9a4a426b9e05d6c0af06
+Description: 1:1 PHP bindings of fontconfig: configuration, patterns, font matching, sorting and listing, character and language sets, caches, and the fcfreetype calls over ext-freetype faces when it is loaded, for PHP 8.4, thread safe (ZTS)
+ The fontconfig extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
+
 Package: php8.4-zts-ftdi
 Source: php-ftdi
 Version: 0.12.0-1+deb13
@@ -590,6 +626,24 @@ SHA1: 1969dc487939a807db6250a325e4f7158a6d2cf9
 MD5sum: 1dd1840634fc10b2f9b2a4882f82db0c
 Description: I/O and concurrency extensions, for PHP 8.5
  Installs epoll, multicurl and posi for PHP 8.5, each enabled.
+
+Package: php8.5-fontconfig
+Source: php-fontconfig
+Version: 0.12.0-1+deb13
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 216
+Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.4), libfontconfig1 (>= 2.14.2)
+Homepage: https://github.com/php-io-extensions/fontconfig
+Priority: optional
+Section: php
+Filename: pool/main/p/php-fontconfig/php8.5-fontconfig_0.12.0-1+deb13_armhf.deb
+Size: 45516
+SHA256: d9a0d17cbdac0abb676f9c61e5cd7c182df99c5291672d29b1f01703aad747e0
+SHA1: 102e11324f2264bef1243ba61a1a03eb009b756a
+MD5sum: e3f344119328b25f05967a8831719431
+Description: 1:1 PHP bindings of fontconfig: configuration, patterns, font matching, sorting and listing, character and language sets, caches, and the fcfreetype calls over ext-freetype faces when it is loaded, for PHP 8.5
+ The fontconfig extension, compiled for PHP 8.5 and enabled on install.
 
 Package: php8.5-ftdi
 Source: php-ftdi
@@ -846,6 +900,24 @@ MD5sum: 60c2bfdad65ed7df85f77bc35d330eb8
 Description: I/O and concurrency extensions, for PHP 8.5, thread safe (ZTS)
  Installs parallel, epoll, multicurl and posi for PHP 8.5, thread safe (ZTS), each enabled.
 
+Package: php8.5-zts-fontconfig
+Source: php-fontconfig
+Version: 0.12.0-1+deb13
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 215
+Depends: phpapi-20250925-zts, libc6 (>= 2.4), libfontconfig1 (>= 2.14.2)
+Homepage: https://github.com/php-io-extensions/fontconfig
+Priority: optional
+Section: php
+Filename: pool/main/p/php-fontconfig/php8.5-zts-fontconfig_0.12.0-1+deb13_armhf.deb
+Size: 45948
+SHA256: 61dd6db93e321b01613b64bbf654a4b995b920375a18d1ce06c83adb6554829c
+SHA1: 03abbc9ec703494a6aab02b8b8e6dafac3283d9b
+MD5sum: 2c5dcf174c3eb0fdb0aadd44773160ef
+Description: 1:1 PHP bindings of fontconfig: configuration, patterns, font matching, sorting and listing, character and language sets, caches, and the fcfreetype calls over ext-freetype faces when it is loaded, for PHP 8.5, thread safe (ZTS)
+ The fontconfig extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
+
 Package: php8.5-zts-ftdi
 Source: php-ftdi
 Version: 0.12.0-1+deb13
@@ -1077,6 +1149,24 @@ SHA1: 0a2224f1e69afa56a6aad615f968892217969920
 MD5sum: 18044598af05cab66fdd4ccb79d06429
 Description: I/O and concurrency extensions, for PHP 8.6
  Installs epoll, multicurl and posi for PHP 8.6, each enabled.
+
+Package: php8.6-fontconfig
+Source: php-fontconfig
+Version: 0.12.0-1+deb13
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 216
+Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.4), libfontconfig1 (>= 2.14.2)
+Homepage: https://github.com/php-io-extensions/fontconfig
+Priority: optional
+Section: php
+Filename: pool/main/p/php-fontconfig/php8.6-fontconfig_0.12.0-1+deb13_armhf.deb
+Size: 45024
+SHA256: 1813cbc1e191fc0cefb8d8a5376b3976e71fe4567b3920c0ff6626ae7d0e3764
+SHA1: 1e6e2ad98672ff16358e3e7a5add530f4d3ec2ee
+MD5sum: fe1f7c623422fd42f61858e9e9a41472
+Description: 1:1 PHP bindings of fontconfig: configuration, patterns, font matching, sorting and listing, character and language sets, caches, and the fcfreetype calls over ext-freetype faces when it is loaded, for PHP 8.6
+ The fontconfig extension, compiled for PHP 8.6 and enabled on install.
 
 Package: php8.6-ftdi
 Source: php-ftdi
@@ -1332,6 +1422,24 @@ SHA1: 38591a6ced72803b60c19b5975eb8e79e6896486
 MD5sum: 84a193608a05ec611bc78ce805f233bd
 Description: I/O and concurrency extensions, for PHP 8.6, thread safe (ZTS)
  Installs parallel, epoll, multicurl and posi for PHP 8.6, thread safe (ZTS), each enabled.
+
+Package: php8.6-zts-fontconfig
+Source: php-fontconfig
+Version: 0.12.0-1+deb13
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 215
+Depends: phpapi-20261112-zts, libc6 (>= 2.4), libfontconfig1 (>= 2.14.2)
+Homepage: https://github.com/php-io-extensions/fontconfig
+Priority: optional
+Section: php
+Filename: pool/main/p/php-fontconfig/php8.6-zts-fontconfig_0.12.0-1+deb13_armhf.deb
+Size: 45104
+SHA256: 5dcad37ea6263f68a7635b46dd1ca3a26340e8c6a256a3d2ba8c8e0e4260cd53
+SHA1: ffc2e566485de4444216a8f4e7a584da3e396f06
+MD5sum: 09cf9439c2f48c14fa28bfa4c601d6bd
+Description: 1:1 PHP bindings of fontconfig: configuration, patterns, font matching, sorting and listing, character and language sets, caches, and the fcfreetype calls over ext-freetype faces when it is loaded, for PHP 8.6, thread safe (ZTS)
+ The fontconfig extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
 Package: php8.6-zts-ftdi
 Source: php-ftdi
