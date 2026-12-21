@@ -338,6 +338,24 @@ MD5sum: a10efffb34c2ada20c0b21b890fbac7b
 Description: 1:1 PHP bindings of LVGL 9.6.0, an embedded graphics library (displays with caller-owned buffers, flush callbacks and partial refresh, the software renderer's draw calls, vector graphics through its internal ThorVG, draw buffers, colors and the canvas widget), compiled into the extension, for PHP 8.4
  The lvgl extension, compiled for PHP 8.4 and enabled on install.
 
+Package: php8.4-miniaudio
+Source: php-miniaudio
+Version: 0.12.0-1+ubuntu24.04
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 1298
+Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.34), libasound2t64, libpulse0, libjack-jackd2-0 | libjack-0.125
+Homepage: https://github.com/php-io-extensions/miniaudio
+Priority: optional
+Section: php
+Filename: pool/main/p/php-miniaudio/php8.4-miniaudio_0.12.0-1+ubuntu24.04_armhf.deb
+Size: 497514
+SHA256: 7294c61bfafdb43f60933993432f0c3ce5fc7c416e12d50e945602526c0f0944
+SHA1: 21c1fef5ef3795f1c1452ad6680410f5e7be5d1b
+MD5sum: 033bc14afa7f3e365266e70a696e9514
+Description: 1:1 PHP bindings of miniaudio 0.11.26, with the library compiled into the extension, for PHP 8.4
+ The miniaudio extension, compiled for PHP 8.4 and enabled on install.
+
 Package: php8.4-multicurl
 Source: php-multicurl
 Version: 0.12.0-1+ubuntu24.04
@@ -791,6 +809,24 @@ MD5sum: 4bc3cf81839de196838f46a57eaee2a7
 Description: 1:1 PHP bindings of LVGL 9.6.0, an embedded graphics library (displays with caller-owned buffers, flush callbacks and partial refresh, the software renderer's draw calls, vector graphics through its internal ThorVG, draw buffers, colors and the canvas widget), compiled into the extension, for PHP 8.4, thread safe (ZTS)
  The lvgl extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
+Package: php8.4-zts-miniaudio
+Source: php-miniaudio
+Version: 0.12.0-1+ubuntu24.04
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 1297
+Depends: phpapi-20240924-zts, libc6 (>= 2.34), libasound2t64, libpulse0, libjack-jackd2-0 | libjack-0.125
+Homepage: https://github.com/php-io-extensions/miniaudio
+Priority: optional
+Section: php
+Filename: pool/main/p/php-miniaudio/php8.4-zts-miniaudio_0.12.0-1+ubuntu24.04_armhf.deb
+Size: 497886
+SHA256: 2f05d289d74b13916267c47ce099b7189e8ee255de185833ed5d1e0b73eb7670
+SHA1: dfbc508fa28bc1f5674d9327a91d6e8dd56e09fb
+MD5sum: bc33a67cdf9c4b3d93ac974118dfecc2
+Description: 1:1 PHP bindings of miniaudio 0.11.26, with the library compiled into the extension, for PHP 8.4, thread safe (ZTS)
+ The miniaudio extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
+
 Package: php8.4-zts-multicurl
 Source: php-multicurl
 Version: 0.12.0-1+ubuntu24.04
@@ -1220,6 +1256,24 @@ SHA1: 18c5da4b5e543072c3b3e87f22eff394da12f41d
 MD5sum: 92588410c0fa225cf82084ecdbac9a1b
 Description: 1:1 PHP bindings of LVGL 9.6.0, an embedded graphics library (displays with caller-owned buffers, flush callbacks and partial refresh, the software renderer's draw calls, vector graphics through its internal ThorVG, draw buffers, colors and the canvas widget), compiled into the extension, for PHP 8.5
  The lvgl extension, compiled for PHP 8.5 and enabled on install.
+
+Package: php8.5-miniaudio
+Source: php-miniaudio
+Version: 0.12.0-1+ubuntu24.04
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 1298
+Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.34), libasound2t64, libpulse0, libjack-jackd2-0 | libjack-0.125
+Homepage: https://github.com/php-io-extensions/miniaudio
+Priority: optional
+Section: php
+Filename: pool/main/p/php-miniaudio/php8.5-miniaudio_0.12.0-1+ubuntu24.04_armhf.deb
+Size: 497310
+SHA256: b68ee5d7997d303ad0d7916abee1fc6fddddb05f1748ca945d89d9a8f45b8cec
+SHA1: 67bc07a65fad8b39190aad3017042eb64a9b883f
+MD5sum: 5ecd642dfa6db6ae45a112c32e71af0d
+Description: 1:1 PHP bindings of miniaudio 0.11.26, with the library compiled into the extension, for PHP 8.5
+ The miniaudio extension, compiled for PHP 8.5 and enabled on install.
 
 Package: php8.5-multicurl
 Source: php-multicurl
@@ -1674,6 +1728,24 @@ MD5sum: 606c3e0bab8e2a5efed3257633e66b06
 Description: 1:1 PHP bindings of LVGL 9.6.0, an embedded graphics library (displays with caller-owned buffers, flush callbacks and partial refresh, the software renderer's draw calls, vector graphics through its internal ThorVG, draw buffers, colors and the canvas widget), compiled into the extension, for PHP 8.5, thread safe (ZTS)
  The lvgl extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
+Package: php8.5-zts-miniaudio
+Source: php-miniaudio
+Version: 0.12.0-1+ubuntu24.04
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 1297
+Depends: phpapi-20250925-zts, libc6 (>= 2.34), libasound2t64, libpulse0, libjack-jackd2-0 | libjack-0.125
+Homepage: https://github.com/php-io-extensions/miniaudio
+Priority: optional
+Section: php
+Filename: pool/main/p/php-miniaudio/php8.5-zts-miniaudio_0.12.0-1+ubuntu24.04_armhf.deb
+Size: 497838
+SHA256: da519406a2cafbd6d08f903afaba876aafafefdaa7d1963c506b93cb75808cb0
+SHA1: 90b92a6bbdef151f16729a1383e42cd7abd38f90
+MD5sum: b25f34f7a7552d33a005aac8ef557ccc
+Description: 1:1 PHP bindings of miniaudio 0.11.26, with the library compiled into the extension, for PHP 8.5, thread safe (ZTS)
+ The miniaudio extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
+
 Package: php8.5-zts-multicurl
 Source: php-multicurl
 Version: 0.12.0-1+ubuntu24.04
@@ -2103,6 +2175,24 @@ SHA1: 1bcf5aa147524c5ee1e67693451fa573addcdcba
 MD5sum: 8d72618bee6fb64232c3471d45e572cf
 Description: 1:1 PHP bindings of LVGL 9.6.0, an embedded graphics library (displays with caller-owned buffers, flush callbacks and partial refresh, the software renderer's draw calls, vector graphics through its internal ThorVG, draw buffers, colors and the canvas widget), compiled into the extension, for PHP 8.6
  The lvgl extension, compiled for PHP 8.6 and enabled on install.
+
+Package: php8.6-miniaudio
+Source: php-miniaudio
+Version: 0.12.0-1+ubuntu24.04
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 1302
+Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.34), libasound2t64, libpulse0, libjack-jackd2-0 | libjack-0.125
+Homepage: https://github.com/php-io-extensions/miniaudio
+Priority: optional
+Section: php
+Filename: pool/main/p/php-miniaudio/php8.6-miniaudio_0.12.0-1+ubuntu24.04_armhf.deb
+Size: 496884
+SHA256: e4383fb8bde1b1a30687ff24db4473dc68ddc755488736f4deecae3d734b2db5
+SHA1: 8d963836868fbc41e2d00dc3d90be17fed9ab738
+MD5sum: 086f36b796df41e3ae1a995dbfd6e136
+Description: 1:1 PHP bindings of miniaudio 0.11.26, with the library compiled into the extension, for PHP 8.6
+ The miniaudio extension, compiled for PHP 8.6 and enabled on install.
 
 Package: php8.6-multicurl
 Source: php-multicurl
@@ -2556,6 +2646,24 @@ SHA1: ed25e1958da20b9604dc1e00096ea46c871a6115
 MD5sum: 8bf547c1466d9532e8acff31776ed70d
 Description: 1:1 PHP bindings of LVGL 9.6.0, an embedded graphics library (displays with caller-owned buffers, flush callbacks and partial refresh, the software renderer's draw calls, vector graphics through its internal ThorVG, draw buffers, colors and the canvas widget), compiled into the extension, for PHP 8.6, thread safe (ZTS)
  The lvgl extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
+
+Package: php8.6-zts-miniaudio
+Source: php-miniaudio
+Version: 0.12.0-1+ubuntu24.04
+Architecture: armhf
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 1301
+Depends: phpapi-20261112-zts, libc6 (>= 2.34), libasound2t64, libpulse0, libjack-jackd2-0 | libjack-0.125
+Homepage: https://github.com/php-io-extensions/miniaudio
+Priority: optional
+Section: php
+Filename: pool/main/p/php-miniaudio/php8.6-zts-miniaudio_0.12.0-1+ubuntu24.04_armhf.deb
+Size: 497186
+SHA256: 2418f948b16d7cf1c7afd551e086afb816a42906f83a77db52a30717ab56428e
+SHA1: cbf96c8faf594cb4d4fc44e05877f33ee3491a37
+MD5sum: 48aa50d15f7040bc8d5a002b90cf5bff
+Description: 1:1 PHP bindings of miniaudio 0.11.26, with the library compiled into the extension, for PHP 8.6, thread safe (ZTS)
+ The miniaudio extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
 Package: php8.6-zts-multicurl
 Source: php-multicurl
