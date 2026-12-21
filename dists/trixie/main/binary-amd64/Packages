@@ -356,6 +356,24 @@ MD5sum: 4fee25fbdadb1ea6342fcc31f2cc9e76
 Description: 1:1 PHP bindings of the OpenGL 4.1 core / OpenGL ES 3 calls both dialects share, with CGL on macOS and EGL on Linux, for PHP 8.4
  The opengl extension, compiled for PHP 8.4 and enabled on install.
 
+Package: php8.4-pango
+Source: php-pango
+Version: 0.12.0-1+deb13
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 333
+Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.14), libglib2.0-0t64 (>= 2.12.0), libpango-1.0-0 (>= 1.52.0), libpangocairo-1.0-0 (>= 1.22.0), libpangoft2-1.0-0 (>= 1.47.0)
+Homepage: https://github.com/php-io-extensions/pango
+Priority: optional
+Section: php
+Filename: pool/main/p/php-pango/php8.4-pango_0.12.0-1+deb13_amd64.deb
+Size: 60028
+SHA256: 6c67228a7d8eefeea33d8159973bff29a0729cb5618f987f7cbe1a5b3ad8c5b3
+SHA1: 0282bb7c2c998a13d537913b3ab09bf3aa57046e
+MD5sum: 4d46373c8e05847af3d2bd16c9dea4dd
+Description: 1:1 PHP bindings of Pango: font maps, contexts, fonts, layouts, glyph strings, attributes and pangocairo drawing; cairo, fontconfig and HarfBuzz objects cross as addresses, for PHP 8.4
+ The pango extension, compiled for PHP 8.4 and enabled on install.
+
 Package: php8.4-pixman
 Source: php-pixman
 Version: 0.12.0-1+deb13
@@ -863,6 +881,24 @@ MD5sum: e664b5e789f84a55d6bdfad377dd56f4
 Description: 1:1 PHP bindings of the OpenGL 4.1 core / OpenGL ES 3 calls both dialects share, with CGL on macOS and EGL on Linux, for PHP 8.4, thread safe (ZTS)
  The opengl extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
+Package: php8.4-zts-pango
+Source: php-pango
+Version: 0.12.0-1+deb13
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 336
+Depends: phpapi-20240924-zts, libc6 (>= 2.14), libglib2.0-0t64 (>= 2.12.0), libpango-1.0-0 (>= 1.52.0), libpangocairo-1.0-0 (>= 1.22.0), libpangoft2-1.0-0 (>= 1.47.0)
+Homepage: https://github.com/php-io-extensions/pango
+Priority: optional
+Section: php
+Filename: pool/main/p/php-pango/php8.4-zts-pango_0.12.0-1+deb13_amd64.deb
+Size: 59496
+SHA256: 848eb6f6f57ffafe26e5df6ed8d718226a73351b7f837cb111ec4fb3e5c7af02
+SHA1: 5f61f26b5bebeec3ea37f511e7ded06d59468c07
+MD5sum: e62409c81347c19cf9fdce628c05cda4
+Description: 1:1 PHP bindings of Pango: font maps, contexts, fonts, layouts, glyph strings, attributes and pangocairo drawing; cairo, fontconfig and HarfBuzz objects cross as addresses, for PHP 8.4, thread safe (ZTS)
+ The pango extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
+
 Package: php8.4-zts-parallel
 Source: php-parallel
 Version: 1.2.16-1+deb13
@@ -1346,6 +1382,24 @@ SHA1: 672a610a9767d64f4097ff344e781e95692c47a8
 MD5sum: a199a3f641106fa3c159bda81c63bb84
 Description: 1:1 PHP bindings of the OpenGL 4.1 core / OpenGL ES 3 calls both dialects share, with CGL on macOS and EGL on Linux, for PHP 8.5
  The opengl extension, compiled for PHP 8.5 and enabled on install.
+
+Package: php8.5-pango
+Source: php-pango
+Version: 0.12.0-1+deb13
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 333
+Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.14), libglib2.0-0t64 (>= 2.12.0), libpango-1.0-0 (>= 1.52.0), libpangocairo-1.0-0 (>= 1.22.0), libpangoft2-1.0-0 (>= 1.47.0)
+Homepage: https://github.com/php-io-extensions/pango
+Priority: optional
+Section: php
+Filename: pool/main/p/php-pango/php8.5-pango_0.12.0-1+deb13_amd64.deb
+Size: 60028
+SHA256: 4c335b33c93d5f4bf54c04f4b9867a7f972aff1e4f205cc396d08319fddbea25
+SHA1: 5c9df4e9daf1a333b6c41f6ef114cf72e8bb8d16
+MD5sum: faafdbb0574856a79d8f3a6925ea1297
+Description: 1:1 PHP bindings of Pango: font maps, contexts, fonts, layouts, glyph strings, attributes and pangocairo drawing; cairo, fontconfig and HarfBuzz objects cross as addresses, for PHP 8.5
+ The pango extension, compiled for PHP 8.5 and enabled on install.
 
 Package: php8.5-pixman
 Source: php-pixman
@@ -1854,6 +1908,24 @@ MD5sum: 2df8876bd46703f7b19cc17552459a85
 Description: 1:1 PHP bindings of the OpenGL 4.1 core / OpenGL ES 3 calls both dialects share, with CGL on macOS and EGL on Linux, for PHP 8.5, thread safe (ZTS)
  The opengl extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
+Package: php8.5-zts-pango
+Source: php-pango
+Version: 0.12.0-1+deb13
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 336
+Depends: phpapi-20250925-zts, libc6 (>= 2.14), libglib2.0-0t64 (>= 2.12.0), libpango-1.0-0 (>= 1.52.0), libpangocairo-1.0-0 (>= 1.22.0), libpangoft2-1.0-0 (>= 1.47.0)
+Homepage: https://github.com/php-io-extensions/pango
+Priority: optional
+Section: php
+Filename: pool/main/p/php-pango/php8.5-zts-pango_0.12.0-1+deb13_amd64.deb
+Size: 59656
+SHA256: 7dd7b25161ec7836753b1435967b0a6fd6523ca3744c5b5f8c2717818feea023
+SHA1: 9f0299015704c9d11fd62134793318de24cc2b1d
+MD5sum: 09d468e4ee786111000a5ebdf359b48f
+Description: 1:1 PHP bindings of Pango: font maps, contexts, fonts, layouts, glyph strings, attributes and pangocairo drawing; cairo, fontconfig and HarfBuzz objects cross as addresses, for PHP 8.5, thread safe (ZTS)
+ The pango extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
+
 Package: php8.5-zts-parallel
 Source: php-parallel
 Version: 1.2.16-1+deb13
@@ -2337,6 +2409,24 @@ SHA1: bf198f60c8d0d1b7ca4812336b80042852d5bacf
 MD5sum: e48bbc61fc61da24bcd4021fdd7cdf49
 Description: 1:1 PHP bindings of the OpenGL 4.1 core / OpenGL ES 3 calls both dialects share, with CGL on macOS and EGL on Linux, for PHP 8.6
  The opengl extension, compiled for PHP 8.6 and enabled on install.
+
+Package: php8.6-pango
+Source: php-pango
+Version: 0.12.0-1+deb13
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 337
+Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.14), libglib2.0-0t64 (>= 2.12.0), libpango-1.0-0 (>= 1.52.0), libpangocairo-1.0-0 (>= 1.22.0), libpangoft2-1.0-0 (>= 1.47.0)
+Homepage: https://github.com/php-io-extensions/pango
+Priority: optional
+Section: php
+Filename: pool/main/p/php-pango/php8.6-pango_0.12.0-1+deb13_amd64.deb
+Size: 60624
+SHA256: 6605ad1d10350400a957f4be046e259aac2a01c310f2c84953dde56433ca271f
+SHA1: e8c466feedd0abd52af72fb874eac41a87e8d432
+MD5sum: 189400a23cbec46f1cf7b7bb87f1cdd3
+Description: 1:1 PHP bindings of Pango: font maps, contexts, fonts, layouts, glyph strings, attributes and pangocairo drawing; cairo, fontconfig and HarfBuzz objects cross as addresses, for PHP 8.6
+ The pango extension, compiled for PHP 8.6 and enabled on install.
 
 Package: php8.6-pixman
 Source: php-pixman
@@ -2844,6 +2934,24 @@ SHA1: 34dbd32a1d6bb21abaf4424175a2d9dbed932c0f
 MD5sum: 8adbb1c07d174f2119b3b38984aff4bd
 Description: 1:1 PHP bindings of the OpenGL 4.1 core / OpenGL ES 3 calls both dialects share, with CGL on macOS and EGL on Linux, for PHP 8.6, thread safe (ZTS)
  The opengl extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
+
+Package: php8.6-zts-pango
+Source: php-pango
+Version: 0.12.0-1+deb13
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 336
+Depends: phpapi-20261112-zts, libc6 (>= 2.14), libglib2.0-0t64 (>= 2.12.0), libpango-1.0-0 (>= 1.52.0), libpangocairo-1.0-0 (>= 1.22.0), libpangoft2-1.0-0 (>= 1.47.0)
+Homepage: https://github.com/php-io-extensions/pango
+Priority: optional
+Section: php
+Filename: pool/main/p/php-pango/php8.6-zts-pango_0.12.0-1+deb13_amd64.deb
+Size: 60056
+SHA256: 0dec70a0c8f78572fa3e722c581b2a86ea7fc8917fc3a520f29173785f14abca
+SHA1: 29f35d7e1c7c57686ff8d6b02aeb3f41d5cfa3a0
+MD5sum: 84fb96ca66fd7c9ff607f0a3025595c1
+Description: 1:1 PHP bindings of Pango: font maps, contexts, fonts, layouts, glyph strings, attributes and pangocairo drawing; cairo, fontconfig and HarfBuzz objects cross as addresses, for PHP 8.6, thread safe (ZTS)
+ The pango extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
 Package: php8.6-zts-parallel
 Source: php-parallel
