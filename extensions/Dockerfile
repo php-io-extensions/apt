@@ -25,6 +25,8 @@ RUN HOMEPAGE="${HOMEPAGE}" "php${PHP_SERIES}-zts" /build/debian.php "${PACKAGE_V
 # The Debian packages the extension's composer.json lists for its build, if any
 COPY glfw-noble.sh /build/
 RUN if grep -qw libglfw3-dev debian/build-depends && grep -qx VERSION_CODENAME=noble /etc/os-release; then sh /build/glfw-noble.sh; fi
+COPY libyuv-noble.sh /build/
+RUN if grep -qw libyuv-dev debian/build-depends && grep -qx VERSION_CODENAME=noble /etc/os-release; then sh /build/libyuv-noble.sh; fi
 RUN xargs -r apt-get install -y --no-install-recommends < debian/build-depends
 # Noble's loader is sufficient, but its headers predate Vulkan 1.4.309.
 RUN if grep -qw libvulkan-dev debian/build-depends && grep -qx VERSION_CODENAME=noble /etc/os-release; then \
