@@ -4,7 +4,7 @@ Hash: SHA512
 Origin: php-io-extensions
 Label: php-io-extensions
 Codename: resolute
-Date: Mon, 21 Dec 2026 02:54:15 UTC
+Date: Mon, 21 Dec 2026 03:18:35 UTC
 Architectures: amd64 arm64 armhf
 Components: main
 MD5Sum:
@@ -39,8 +39,8 @@ SHA256:
  88b49417ce03a4467afc1bab6e328a7ec253630887dfd2447ecdf51cb57186c2 87 main/binary-armhf/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQXx6C51OnZyrr3oU4eQJvu9CEVjAUCayiU1wAKCRAeQJvu9CEV
-jOaQAP9ZsbmcNCTKmn+7W4R11UN+JxFdLTc13oaM4cl2NzdVTAD/V2DH5RcG2ew4
-EQws+gr+qPIhrfBrMO5cD/jVrhfxGAg=
-=gAqX
+iHUEARYKAB0WIQQXx6C51OnZyrr3oU4eQJvu9CEVjAUCayiaiwAKCRAeQJvu9CEV
+jB09AP4pNrSmJcstGm1GkkCv0BqprtdKlyHRoGEVWfoqcyGP7gEA+iX9ttPmvitL
++8jYw/WxH/VRZF9ezi9yLy0RXkGALwE=
+=9j8v
 -----END PGP SIGNATURE-----
