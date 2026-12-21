@@ -4,43 +4,43 @@ Hash: SHA512
 Origin: php-io-extensions
 Label: php-io-extensions
 Codename: noble
-Date: Sun, 20 Dec 2026 23:04:51 UTC
+Date: Mon, 21 Dec 2026 00:57:02 UTC
 Architectures: amd64 arm64 armhf
 Components: main
 MD5Sum:
- ae000c71fd9bbe7334b3dc5d697b1e4b 63609 main/binary-amd64/Packages
- d08217b6cabbd67bade4095a0ecc8070 11202 main/binary-amd64/Packages.gz
+ 36c99c7fd8058e2edcff4ff5baf3f913 68250 main/binary-amd64/Packages
+ 9818fe85ef5342af07363ae1a7553f40 11928 main/binary-amd64/Packages.gz
  8703b323c96eede2fff628b0fd6c3704 87 main/binary-amd64/Release
- d5a58cb6377489ccdd28e2003f2001c4 63609 main/binary-arm64/Packages
- 71ba8eeb58d471c9dc14d14d9712e76f 11150 main/binary-arm64/Packages.gz
+ 1a2887fd4cea6182377780dc7c906e83 68250 main/binary-arm64/Packages
+ d6bc33d8b556e83cd48a0a1280188dce 11896 main/binary-arm64/Packages.gz
  ff93aa0ac750a111f33faf6a93b932c1 87 main/binary-arm64/Release
- a8b8139c2fe2a3e0b31533e923a27179 63666 main/binary-armhf/Packages
- 83a6f2288dbcf18fa0ee5ac567fef823 11195 main/binary-armhf/Packages.gz
+ 0cee1c04bb167b49341b3d90137290f5 68295 main/binary-armhf/Packages
+ f639832fa22075b640c7e7c10d31c22c 11934 main/binary-armhf/Packages.gz
  61a66f2b5188b64021387f1a7ec1e34b 87 main/binary-armhf/Release
 SHA1:
- deecf6a04323a5060d28391c0c614e1b931c02fa 63609 main/binary-amd64/Packages
- 07a74aa7bed4f5150303e76bbe7d5446f3df3e2b 11202 main/binary-amd64/Packages.gz
+ 02b52b46fe39785ebcf314cadebd617d4da9c02b 68250 main/binary-amd64/Packages
+ 80d0d844b771e5264ebce22e485845d8c0279d8b 11928 main/binary-amd64/Packages.gz
  51650e3e3659fde3eeb266f331ac20d69d711ff1 87 main/binary-amd64/Release
- a03c7aa38bdd2c9d52e379125efb7fecf2491740 63609 main/binary-arm64/Packages
- 96d4fb140e8b316076902558aff287624c9fc64b 11150 main/binary-arm64/Packages.gz
+ c8896052272de9892b3df15c9624fd3a41e03d11 68250 main/binary-arm64/Packages
+ 0e323345ddb40b55c27762d726587b7d1687ae81 11896 main/binary-arm64/Packages.gz
  10731930a979c31648c235d528e9ab15a3ed65c2 87 main/binary-arm64/Release
- a125053dda6f6432390c976592f3bbf1d36e8496 63666 main/binary-armhf/Packages
- 9469d5b6e67a3a3ed248a18ae5496b0d7f54354b 11195 main/binary-armhf/Packages.gz
+ 94bb1e8776dbe1b5e3a4bf37bf3a9eee9dd95640 68295 main/binary-armhf/Packages
+ 44c6d832a8d520ae8966a9e85b6a8b9b95f70e14 11934 main/binary-armhf/Packages.gz
  5a924ca8c15ca91666affae0d96d5122e5305f06 87 main/binary-armhf/Release
 SHA256:
- f29e15598e9ece8acbb3247daead258ec8da5c83059a9e9c029abbd6447fe60e 63609 main/binary-amd64/Packages
- 2480d2e83bfc0776d40fdbb27e67cca14e49566ec837c84db703c3aaa7fccc9c 11202 main/binary-amd64/Packages.gz
+ bc11e1c6348cd0a95dd52a37ff02bd244de8dca67b12318e933b8573608c0bab 68250 main/binary-amd64/Packages
+ 25551d9225db5cf22df86969355e1b8d15038a14f25ca6f1fbadfae358c9ba29 11928 main/binary-amd64/Packages.gz
  483084d9fa6898eadc06689fbf7e5a70b88e48ac59c96dda92db19b23972b904 87 main/binary-amd64/Release
- bf6049dfd54b4528dedf71d1f143ff821a1cfb9615a53ec8a3aa2edc6d77325d 63609 main/binary-arm64/Packages
- 6d8d47a9d59193a8c544648892879a20495cee273bd27b3846e4c78c259a55b7 11150 main/binary-arm64/Packages.gz
+ 507664c3e3ac90b5bdcd8599d2fd3aaf64a8d5133ba7a9298c0a0406d0920c74 68250 main/binary-arm64/Packages
+ de64d9d8a88e14efe32450a13f93a795e013cc86f21cf34f4d5aa935ccd6e556 11896 main/binary-arm64/Packages.gz
  1bdd4a4a5f61c30eb98fc634f8b49241de05491fe27ae4072cddfecfd2754c89 87 main/binary-arm64/Release
- 788bb31a786eef61ccc0e2af5e89f80e33a3c0c9830d72b78e5711effe838a65 63666 main/binary-armhf/Packages
- 6c6da8a98f22f909421cde56694829e951e047b0dab9b7c0ab092372f57a0266 11195 main/binary-armhf/Packages.gz
+ f69fab9a9ab00aff4ab09b61a5b77cd4fd5fbab299bc8f8c90e2a0b9521ec0fe 68295 main/binary-armhf/Packages
+ eb9b66d772143ab5aa1a60797840a712f4d6fe05af6a321b76a9f11ab21a2ae7 11934 main/binary-armhf/Packages.gz
  88b49417ce03a4467afc1bab6e328a7ec253630887dfd2447ecdf51cb57186c2 87 main/binary-armhf/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQXx6C51OnZyrr3oU4eQJvu9CEVjAUCayhfEwAKCRAeQJvu9CEV
-jFzAAP40wvyj63PxXZodb1L15s1mtiLF8Xd/0Za4iI1GBnvmUwEAlGn/P5kl1ReY
-AED7qlmoM+DR5c8WtRw+SFYhBsdfYQo=
-=5bcn
+iHUEARYKAB0WIQQXx6C51OnZyrr3oU4eQJvu9CEVjAUCayh5XgAKCRAeQJvu9CEV
+jP0GAQCsaaliTfVkGlmetMLUdGBS/rWl6rLfWWPKz1Vc43A99QD5AV9OpiGJcMAf
+yR5PqPozWqsq3qyLwocNDAkZZDdHnQc=
+=43j9
 -----END PGP SIGNATURE-----

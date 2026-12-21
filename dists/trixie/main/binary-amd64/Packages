@@ -70,6 +70,24 @@ MD5sum: 7ccd52426f9a39ccab336821ac4a4050
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.4
  The epoll extension, compiled for PHP 8.4 and enabled on install.
 
+Package: php8.4-evdev
+Source: php-evdev
+Version: 0.12.0-1+deb13
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 125
+Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.14), libevdev2 (>= 1.10.0)
+Homepage: https://github.com/php-io-extensions/evdev
+Priority: optional
+Section: php
+Filename: pool/main/p/php-evdev/php8.4-evdev_0.12.0-1+deb13_amd64.deb
+Size: 22576
+SHA256: fedd868c0c0a1f079e2b26453e639b4d1ac976727fe887f8db16917c9b0b70ac
+SHA1: d2c3303cb965f514885f3d9eb3cdfb2dd7e5e9f1
+MD5sum: 519d526d8c7aff1b3dd2319148bb509e
+Description: 1:1 PHP bindings of libevdev: Linux evdev devices and uinput, for PHP 8.4
+ The evdev extension, compiled for PHP 8.4 and enabled on install.
+
 Package: php8.4-extended
 Version: 1+deb13
 Architecture: all
@@ -307,6 +325,24 @@ MD5sum: 6e5533067441a4e8fc46f06697b66c0e
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.4, thread safe (ZTS)
  The epoll extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
+Package: php8.4-zts-evdev
+Source: php-evdev
+Version: 0.12.0-1+deb13
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 124
+Depends: phpapi-20240924-zts, libc6 (>= 2.14), libevdev2 (>= 1.10.0)
+Homepage: https://github.com/php-io-extensions/evdev
+Priority: optional
+Section: php
+Filename: pool/main/p/php-evdev/php8.4-zts-evdev_0.12.0-1+deb13_amd64.deb
+Size: 22608
+SHA256: 125f42facf8bc8887aa814acc8a780da7e7e193e3b54b731f91351d5784094ab
+SHA1: 2565c67e139bea06fe6960e0ce019e736acd04ee
+MD5sum: 21cae3cfccb59b970ed1a7d08529281f
+Description: 1:1 PHP bindings of libevdev: Linux evdev devices and uinput, for PHP 8.4, thread safe (ZTS)
+ The evdev extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
+
 Package: php8.4-zts-extended
 Version: 1+deb13
 Architecture: all
@@ -520,6 +556,24 @@ SHA1: 7a3976df6024a7b34848f27c5d7a11813b5741dc
 MD5sum: fb9bf81ab5f717f505a3e84033ddd14b
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.5
  The epoll extension, compiled for PHP 8.5 and enabled on install.
+
+Package: php8.5-evdev
+Source: php-evdev
+Version: 0.12.0-1+deb13
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 125
+Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.14), libevdev2 (>= 1.10.0)
+Homepage: https://github.com/php-io-extensions/evdev
+Priority: optional
+Section: php
+Filename: pool/main/p/php-evdev/php8.5-evdev_0.12.0-1+deb13_amd64.deb
+Size: 22620
+SHA256: 4b396f27ffee7f4ead673912b3e49411c0460851006b6df2530b39562d012711
+SHA1: 431e5c3b63897ee0e58790cc8439ae7ed150c815
+MD5sum: 8dae446a08b42c045de5fa3ee030550f
+Description: 1:1 PHP bindings of libevdev: Linux evdev devices and uinput, for PHP 8.5
+ The evdev extension, compiled for PHP 8.5 and enabled on install.
 
 Package: php8.5-extended
 Version: 1+deb13
@@ -758,6 +812,24 @@ MD5sum: 77e25a68aaf15a59b2ea87be8b4a3129
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.5, thread safe (ZTS)
  The epoll extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
+Package: php8.5-zts-evdev
+Source: php-evdev
+Version: 0.12.0-1+deb13
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 124
+Depends: phpapi-20250925-zts, libc6 (>= 2.14), libevdev2 (>= 1.10.0)
+Homepage: https://github.com/php-io-extensions/evdev
+Priority: optional
+Section: php
+Filename: pool/main/p/php-evdev/php8.5-zts-evdev_0.12.0-1+deb13_amd64.deb
+Size: 22688
+SHA256: d2d8f811b0f0a73a4d36ab72594544d0b8d176a91daabdd4e0e889a1aaceefaf
+SHA1: 5f95bfb2bb9534b4723e36597b0e7f77df9cbceb
+MD5sum: 3a336210590f037696fed3e5bfb1ac88
+Description: 1:1 PHP bindings of libevdev: Linux evdev devices and uinput, for PHP 8.5, thread safe (ZTS)
+ The evdev extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
+
 Package: php8.5-zts-extended
 Version: 1+deb13
 Architecture: all
@@ -971,6 +1043,24 @@ SHA1: c2d28a780ac6c046062560d93b73eb5ba7e21c83
 MD5sum: c04b36c9aab7db6206532358b13e01f8
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.6
  The epoll extension, compiled for PHP 8.6 and enabled on install.
+
+Package: php8.6-evdev
+Source: php-evdev
+Version: 0.12.0-1+deb13
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 125
+Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.14), libevdev2 (>= 1.10.0)
+Homepage: https://github.com/php-io-extensions/evdev
+Priority: optional
+Section: php
+Filename: pool/main/p/php-evdev/php8.6-evdev_0.12.0-1+deb13_amd64.deb
+Size: 22860
+SHA256: 48f8dc885c436a6c4222cce2a25f14d3e551a75d4c2493c43ef841b19d30bc4d
+SHA1: 89020eca97962e1c93e4d068a3db7dd86bb0763a
+MD5sum: f75c28aae91fe171ae2461d462db22be
+Description: 1:1 PHP bindings of libevdev: Linux evdev devices and uinput, for PHP 8.6
+ The evdev extension, compiled for PHP 8.6 and enabled on install.
 
 Package: php8.6-extended
 Version: 1+deb13
@@ -1208,6 +1298,24 @@ SHA1: 965f035f1b9536949475b1658237544b85843dd4
 MD5sum: 01452aa9bd97c15d083d85e93aedff6d
 Description: Linux epoll(7) bindings as global PHP functions, for PHP 8.6, thread safe (ZTS)
  The epoll extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
+
+Package: php8.6-zts-evdev
+Source: php-evdev
+Version: 0.12.0-1+deb13
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 124
+Depends: phpapi-20261112-zts, libc6 (>= 2.14), libevdev2 (>= 1.10.0)
+Homepage: https://github.com/php-io-extensions/evdev
+Priority: optional
+Section: php
+Filename: pool/main/p/php-evdev/php8.6-zts-evdev_0.12.0-1+deb13_amd64.deb
+Size: 22604
+SHA256: bd0c98bb5c6dc2630097f156d30e54a8deb59559e73b35c42a9e2fd9c3544cae
+SHA1: 9c444b2c6a4811bd17c1647cc04d3918bd540624
+MD5sum: e90b500eb8a75517696a8082c47b46e0
+Description: 1:1 PHP bindings of libevdev: Linux evdev devices and uinput, for PHP 8.6, thread safe (ZTS)
+ The evdev extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
 Package: php8.6-zts-extended
 Version: 1+deb13
