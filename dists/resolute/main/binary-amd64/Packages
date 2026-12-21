@@ -230,6 +230,24 @@ MD5sum: 0cf7b13a677b78670b688ee2c5192265
 Description: 1:1 PHP bindings of GTK 4 and the GLib main loop it runs on, as functions and classes named after their C counterparts, for PHP 8.4
  The gtk extension, compiled for PHP 8.4 and enabled on install.
 
+Package: php8.4-lvgl
+Source: php-lvgl
+Version: 0.12.0-1+ubuntu26.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 1033
+Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.43), libfreetype6 (>= 2.9.1), libjpeg8 (>= 8c), libpng16-16t64 (>= 1.6.46), libstdc++6 (>= 5)
+Homepage: https://github.com/php-io-extensions/lvgl
+Priority: optional
+Section: php
+Filename: pool/main/p/php-lvgl/php8.4-lvgl_0.12.0-1+ubuntu26.04_amd64.deb
+Size: 420190
+SHA256: 4b6b2626b3dd2801c9854c13ce105f4857a64731b755b62071693490e3c1757b
+SHA1: af059d3cdb875f94ecf08883467a557132d1c484
+MD5sum: 312f12cef93bfb11c8992406608c6f46
+Description: 1:1 PHP bindings of LVGL 9.6.0, an embedded graphics library (displays with caller-owned buffers, flush callbacks and partial refresh, the software renderer's draw calls, vector graphics through its internal ThorVG, draw buffers, colors and the canvas widget), compiled into the extension, for PHP 8.4
+ The lvgl extension, compiled for PHP 8.4 and enabled on install.
+
 Package: php8.4-multicurl
 Source: php-multicurl
 Version: 0.12.0-1+ubuntu26.04
@@ -575,6 +593,24 @@ MD5sum: 10785be6476e394a0f52286c9f8b4b32
 Description: 1:1 PHP bindings of GTK 4 and the GLib main loop it runs on, as functions and classes named after their C counterparts, for PHP 8.4, thread safe (ZTS)
  The gtk extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
+Package: php8.4-zts-lvgl
+Source: php-lvgl
+Version: 0.12.0-1+ubuntu26.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 1060
+Depends: phpapi-20240924-zts, libc6 (>= 2.43), libfreetype6 (>= 2.9.1), libjpeg8 (>= 8c), libpng16-16t64 (>= 1.6.46), libstdc++6 (>= 5)
+Homepage: https://github.com/php-io-extensions/lvgl
+Priority: optional
+Section: php
+Filename: pool/main/p/php-lvgl/php8.4-zts-lvgl_0.12.0-1+ubuntu26.04_amd64.deb
+Size: 427260
+SHA256: 9837fd8ca5fe59d77478128543f1f4a83ba6b84ccc00ede99d50771d8ce3effb
+SHA1: 511c1cbf42e6c1eed5b14f615e4d7f0448ed1ccc
+MD5sum: 0474ae66e868c137898bc945f4803183
+Description: 1:1 PHP bindings of LVGL 9.6.0, an embedded graphics library (displays with caller-owned buffers, flush callbacks and partial refresh, the software renderer's draw calls, vector graphics through its internal ThorVG, draw buffers, colors and the canvas widget), compiled into the extension, for PHP 8.4, thread safe (ZTS)
+ The lvgl extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
+
 Package: php8.4-zts-multicurl
 Source: php-multicurl
 Version: 0.12.0-1+ubuntu26.04
@@ -896,6 +932,24 @@ SHA1: 7e1f45ee6846d3197f809b012ff525d5f3dde441
 MD5sum: b6f42634ceaad188766e8a43d3dd0c5e
 Description: 1:1 PHP bindings of GTK 4 and the GLib main loop it runs on, as functions and classes named after their C counterparts, for PHP 8.5
  The gtk extension, compiled for PHP 8.5 and enabled on install.
+
+Package: php8.5-lvgl
+Source: php-lvgl
+Version: 0.12.0-1+ubuntu26.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 1033
+Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.43), libfreetype6 (>= 2.9.1), libjpeg8 (>= 8c), libpng16-16t64 (>= 1.6.46), libstdc++6 (>= 5)
+Homepage: https://github.com/php-io-extensions/lvgl
+Priority: optional
+Section: php
+Filename: pool/main/p/php-lvgl/php8.5-lvgl_0.12.0-1+ubuntu26.04_amd64.deb
+Size: 420044
+SHA256: 7fc74cf6c49b7030907833636a0d357b1797a45e6f55e731f0c72780acd5e38a
+SHA1: 404f111f936d8f6786a28013280a948d42bea6c6
+MD5sum: 227c7d55f9ef9a75226c81d2cd906c89
+Description: 1:1 PHP bindings of LVGL 9.6.0, an embedded graphics library (displays with caller-owned buffers, flush callbacks and partial refresh, the software renderer's draw calls, vector graphics through its internal ThorVG, draw buffers, colors and the canvas widget), compiled into the extension, for PHP 8.5
+ The lvgl extension, compiled for PHP 8.5 and enabled on install.
 
 Package: php8.5-multicurl
 Source: php-multicurl
@@ -1242,6 +1296,24 @@ MD5sum: 5969cc5b74a49da0c7ad6535463e5b3b
 Description: 1:1 PHP bindings of GTK 4 and the GLib main loop it runs on, as functions and classes named after their C counterparts, for PHP 8.5, thread safe (ZTS)
  The gtk extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
+Package: php8.5-zts-lvgl
+Source: php-lvgl
+Version: 0.12.0-1+ubuntu26.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 1060
+Depends: phpapi-20250925-zts, libc6 (>= 2.43), libfreetype6 (>= 2.9.1), libjpeg8 (>= 8c), libpng16-16t64 (>= 1.6.46), libstdc++6 (>= 5)
+Homepage: https://github.com/php-io-extensions/lvgl
+Priority: optional
+Section: php
+Filename: pool/main/p/php-lvgl/php8.5-zts-lvgl_0.12.0-1+ubuntu26.04_amd64.deb
+Size: 427080
+SHA256: e73cb9226ae40b94f7941411cc571888b3525cd10bda3623035a91a30c18399f
+SHA1: f18fb6d60b029d55b7bad7f471d302a98b8b6185
+MD5sum: 278f0d0779ec880b61f751d277624a15
+Description: 1:1 PHP bindings of LVGL 9.6.0, an embedded graphics library (displays with caller-owned buffers, flush callbacks and partial refresh, the software renderer's draw calls, vector graphics through its internal ThorVG, draw buffers, colors and the canvas widget), compiled into the extension, for PHP 8.5, thread safe (ZTS)
+ The lvgl extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
+
 Package: php8.5-zts-multicurl
 Source: php-multicurl
 Version: 0.12.0-1+ubuntu26.04
@@ -1563,6 +1635,24 @@ SHA1: f19738651a46883d0c91d922cc8fc9d8c6a718c3
 MD5sum: 427738ce15e0bba43dfa9eeaa18ff570
 Description: 1:1 PHP bindings of GTK 4 and the GLib main loop it runs on, as functions and classes named after their C counterparts, for PHP 8.6
  The gtk extension, compiled for PHP 8.6 and enabled on install.
+
+Package: php8.6-lvgl
+Source: php-lvgl
+Version: 0.12.0-1+ubuntu26.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 1037
+Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.43), libfreetype6 (>= 2.9.1), libjpeg8 (>= 8c), libpng16-16t64 (>= 1.6.46), libstdc++6 (>= 5)
+Homepage: https://github.com/php-io-extensions/lvgl
+Priority: optional
+Section: php
+Filename: pool/main/p/php-lvgl/php8.6-lvgl_0.12.0-1+ubuntu26.04_amd64.deb
+Size: 420828
+SHA256: 49fcfd50da52fb9a76549bb68f8694a8b52499bd1364fa751daaf87138c849a6
+SHA1: 1747c8a392c1130e48cc8f826e15e006f916c179
+MD5sum: df90368b13bc642c7143120a04aba56f
+Description: 1:1 PHP bindings of LVGL 9.6.0, an embedded graphics library (displays with caller-owned buffers, flush callbacks and partial refresh, the software renderer's draw calls, vector graphics through its internal ThorVG, draw buffers, colors and the canvas widget), compiled into the extension, for PHP 8.6
+ The lvgl extension, compiled for PHP 8.6 and enabled on install.
 
 Package: php8.6-multicurl
 Source: php-multicurl
@@ -1908,6 +1998,24 @@ SHA1: dfc018f0628cd1c0697ee083f4e2332a9f8a01d8
 MD5sum: a83c20a5b778b2ff786e8aead65fe22c
 Description: 1:1 PHP bindings of GTK 4 and the GLib main loop it runs on, as functions and classes named after their C counterparts, for PHP 8.6, thread safe (ZTS)
  The gtk extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
+
+Package: php8.6-zts-lvgl
+Source: php-lvgl
+Version: 0.12.0-1+ubuntu26.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 1064
+Depends: phpapi-20261112-zts, libc6 (>= 2.43), libfreetype6 (>= 2.9.1), libjpeg8 (>= 8c), libpng16-16t64 (>= 1.6.46), libstdc++6 (>= 5)
+Homepage: https://github.com/php-io-extensions/lvgl
+Priority: optional
+Section: php
+Filename: pool/main/p/php-lvgl/php8.6-zts-lvgl_0.12.0-1+ubuntu26.04_amd64.deb
+Size: 427476
+SHA256: dce548594d4adfceac50236f8780ad0e09043b4c145306e2b9b056339b94eb55
+SHA1: 76ecfaaa925e5879305d6c37a8a0fcd5e698ab89
+MD5sum: dec84fe7d3d03704098fb618e2bc2c7d
+Description: 1:1 PHP bindings of LVGL 9.6.0, an embedded graphics library (displays with caller-owned buffers, flush callbacks and partial refresh, the software renderer's draw calls, vector graphics through its internal ThorVG, draw buffers, colors and the canvas widget), compiled into the extension, for PHP 8.6, thread safe (ZTS)
+ The lvgl extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
 Package: php8.6-zts-multicurl
 Source: php-multicurl
