@@ -70,6 +70,24 @@ MD5sum: 4ededbf4f1153a1548d14a2dc364348a
 Description: 1:1 PHP bindings of Blend2D 0.22.0's C API, a 2D vector graphics engine with JIT-compiled pipelines (paths, strokes, gradients, patterns, images, fonts and text, PNG/JPEG/BMP/QOI codecs, multi-threaded rendering), compiled into the extension with the asmjit it embeds, for PHP 8.4
  The blend2d extension, compiled for PHP 8.4 and enabled on install.
 
+Package: php8.4-box2d
+Source: php-box2d
+Version: 0.12.0-1+ubuntu24.04
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 1625
+Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.34)
+Homepage: https://github.com/php-io-extensions/box2d
+Priority: optional
+Section: php
+Filename: pool/main/p/php-box2d/php8.4-box2d_0.12.0-1+ubuntu24.04_arm64.deb
+Size: 448096
+SHA256: 28e8e81d07c33da9476fd51ebdeab2a8994dab4f5d218f09d0b96e9207392e5f
+SHA1: f3189ff749f4c98fad5b63cbff3cf15312ed17d4
+MD5sum: f5c9b229590bbcf1366f99392670824c
+Description: 1:1 PHP bindings of Box2D 3.3.0, with the library compiled into the extension, for PHP 8.4
+ The box2d extension, compiled for PHP 8.4 and enabled on install.
+
 Package: php8.4-cairo
 Source: php-cairo
 Version: 0.12.0-1+ubuntu24.04
@@ -521,6 +539,24 @@ SHA1: a41be3fd16f4bf054782b4b5958d1bf3a7166c68
 MD5sum: 48cf8f9dd4ccf503515c029de7633243
 Description: 1:1 PHP bindings of Blend2D 0.22.0's C API, a 2D vector graphics engine with JIT-compiled pipelines (paths, strokes, gradients, patterns, images, fonts and text, PNG/JPEG/BMP/QOI codecs, multi-threaded rendering), compiled into the extension with the asmjit it embeds, for PHP 8.4, thread safe (ZTS)
  The blend2d extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
+
+Package: php8.4-zts-box2d
+Source: php-box2d
+Version: 0.12.0-1+ubuntu24.04
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 1560
+Depends: phpapi-20240924-zts, libc6 (>= 2.34)
+Homepage: https://github.com/php-io-extensions/box2d
+Priority: optional
+Section: php
+Filename: pool/main/p/php-box2d/php8.4-zts-box2d_0.12.0-1+ubuntu24.04_arm64.deb
+Size: 444760
+SHA256: 3777288fd81cd6dffeb067ca879740db93499d80467dadbdb45b51b94180d4e8
+SHA1: a04779a0a8035eaab91ef5391a61e3c9094dfd9d
+MD5sum: ec76a4f7d92e66493b6c46f4cdb6ca02
+Description: 1:1 PHP bindings of Box2D 3.3.0, with the library compiled into the extension, for PHP 8.4, thread safe (ZTS)
+ The box2d extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
 Package: php8.4-zts-cairo
 Source: php-cairo
@@ -989,6 +1025,24 @@ MD5sum: f0db1af8e5473c7e9e22f174544a86d4
 Description: 1:1 PHP bindings of Blend2D 0.22.0's C API, a 2D vector graphics engine with JIT-compiled pipelines (paths, strokes, gradients, patterns, images, fonts and text, PNG/JPEG/BMP/QOI codecs, multi-threaded rendering), compiled into the extension with the asmjit it embeds, for PHP 8.5
  The blend2d extension, compiled for PHP 8.5 and enabled on install.
 
+Package: php8.5-box2d
+Source: php-box2d
+Version: 0.12.0-1+ubuntu24.04
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 1625
+Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.34)
+Homepage: https://github.com/php-io-extensions/box2d
+Priority: optional
+Section: php
+Filename: pool/main/p/php-box2d/php8.5-box2d_0.12.0-1+ubuntu24.04_arm64.deb
+Size: 446786
+SHA256: 4f6339138f5adcec12c5b23e2b45b6ccc7fcf59cb048527c541f74a206624f3e
+SHA1: d9fcb44983b5ed29553af33192daa27cf7c6ae59
+MD5sum: 0bf9244994afb6f8ba1ea4fd09cbf030
+Description: 1:1 PHP bindings of Box2D 3.3.0, with the library compiled into the extension, for PHP 8.5
+ The box2d extension, compiled for PHP 8.5 and enabled on install.
+
 Package: php8.5-cairo
 Source: php-cairo
 Version: 0.12.0-1+ubuntu24.04
@@ -1440,6 +1494,24 @@ SHA1: 0143dab6508ff74078ee881ed5ae85df2f097a7e
 MD5sum: 63f1429dc5a0959ab7c334e219672671
 Description: 1:1 PHP bindings of Blend2D 0.22.0's C API, a 2D vector graphics engine with JIT-compiled pipelines (paths, strokes, gradients, patterns, images, fonts and text, PNG/JPEG/BMP/QOI codecs, multi-threaded rendering), compiled into the extension with the asmjit it embeds, for PHP 8.5, thread safe (ZTS)
  The blend2d extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
+
+Package: php8.5-zts-box2d
+Source: php-box2d
+Version: 0.12.0-1+ubuntu24.04
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 1560
+Depends: phpapi-20250925-zts, libc6 (>= 2.34)
+Homepage: https://github.com/php-io-extensions/box2d
+Priority: optional
+Section: php
+Filename: pool/main/p/php-box2d/php8.5-zts-box2d_0.12.0-1+ubuntu24.04_arm64.deb
+Size: 444890
+SHA256: 3a282392a933f7fef544ab4dac44c1ad8e6030a118460d77f09201fefaaa8e34
+SHA1: a0e951d5077f5213cfc5321a34fd6b96e9338a49
+MD5sum: 6461038ad2bd09cc0378f8a35074e0d3
+Description: 1:1 PHP bindings of Box2D 3.3.0, with the library compiled into the extension, for PHP 8.5, thread safe (ZTS)
+ The box2d extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
 Package: php8.5-zts-cairo
 Source: php-cairo
@@ -1908,6 +1980,24 @@ MD5sum: 3e6fbf148e3421edc856a5d5ac2fc605
 Description: 1:1 PHP bindings of Blend2D 0.22.0's C API, a 2D vector graphics engine with JIT-compiled pipelines (paths, strokes, gradients, patterns, images, fonts and text, PNG/JPEG/BMP/QOI codecs, multi-threaded rendering), compiled into the extension with the asmjit it embeds, for PHP 8.6
  The blend2d extension, compiled for PHP 8.6 and enabled on install.
 
+Package: php8.6-box2d
+Source: php-box2d
+Version: 0.12.0-1+ubuntu24.04
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 1625
+Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.34)
+Homepage: https://github.com/php-io-extensions/box2d
+Priority: optional
+Section: php
+Filename: pool/main/p/php-box2d/php8.6-box2d_0.12.0-1+ubuntu24.04_arm64.deb
+Size: 454690
+SHA256: 6f9724fbeaca9e721e628ce0532c0451bb41eff3c6e56cc3ff74d97897bc16af
+SHA1: 29a9aae3a0f9f57f0f7d88e2b1ff2808081f364a
+MD5sum: 51bb0022247362745950d198f7bac54a
+Description: 1:1 PHP bindings of Box2D 3.3.0, with the library compiled into the extension, for PHP 8.6
+ The box2d extension, compiled for PHP 8.6 and enabled on install.
+
 Package: php8.6-cairo
 Source: php-cairo
 Version: 0.12.0-1+ubuntu24.04
@@ -2359,6 +2449,24 @@ SHA1: 76bca33abda94ab8bea2d01ae63211663b65dc7c
 MD5sum: 2c569dd0890430dbfeb8c3c0effdf7b0
 Description: 1:1 PHP bindings of Blend2D 0.22.0's C API, a 2D vector graphics engine with JIT-compiled pipelines (paths, strokes, gradients, patterns, images, fonts and text, PNG/JPEG/BMP/QOI codecs, multi-threaded rendering), compiled into the extension with the asmjit it embeds, for PHP 8.6, thread safe (ZTS)
  The blend2d extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
+
+Package: php8.6-zts-box2d
+Source: php-box2d
+Version: 0.12.0-1+ubuntu24.04
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 1624
+Depends: phpapi-20261112-zts, libc6 (>= 2.34)
+Homepage: https://github.com/php-io-extensions/box2d
+Priority: optional
+Section: php
+Filename: pool/main/p/php-box2d/php8.6-zts-box2d_0.12.0-1+ubuntu24.04_arm64.deb
+Size: 448160
+SHA256: db0261273ca5017a999eb874b9f55b7228b8cb51faa43e14d8e9a188956cc280
+SHA1: e4c173821134e2d8a5e1ac82dcfb6960f4fcbebb
+MD5sum: 6b885a65821fcbed5227d3fee93abe2b
+Description: 1:1 PHP bindings of Box2D 3.3.0, with the library compiled into the extension, for PHP 8.6, thread safe (ZTS)
+ The box2d extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
 Package: php8.6-zts-cairo
 Source: php-cairo
