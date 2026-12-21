@@ -31,6 +31,7 @@ The repository also ships a **thread-safe PHP**. Debian, Ubuntu and packages.sur
 | [chardev](https://github.com/php-io-extensions/chardev) | 0.12.0 | `php8.x-chardev`, `php8.x-zts-chardev` | Linux character device requests that have no library, bound 1:1: spidev, i2c-dev, fbdev, dma-heap and dma-buf |
 | [gpiod](https://github.com/php-io-extensions/gpiod) | 0.12.0 | `php8.x-gpiod`, `php8.x-zts-gpiod` | libgpiod 2.2 bound 1:1 and compiled in: GPIO lines, their settings and edge events |
 | [ftdi](https://github.com/php-io-extensions/ftdi) | 0.12.0 | `php8.x-ftdi`, `php8.x-zts-ftdi` | libftdi1 bound into PHP: FTDI USB devices, MPSSE, async transfers and EEPROM |
+| [glslang](https://github.com/php-io-extensions/glslang) | 0.12.0 | `php8.x-glslang`, `php8.x-zts-glslang` | glslang's C API bound 1:1 and compiled in: GLSL and HLSL compiled to SPIR-V |
 | [parallel](https://github.com/krakjoe/parallel) | 1.2.16 | `php8.x-zts-parallel` | Threads for PHP, by Joe Watkins. Built from its own repository, and for the thread-safe PHP only, which it requires |
 
 All are out for every release, CPU and PHP series below, with the thread-safe PHP itself as `php8.x-zts` and `php8.x-zts-dev`.
@@ -196,6 +197,7 @@ Nothing about an extension is kept in this repository. A build reads it from the
 | `composer.json`: `name`, `description` | the package's homepage on GitHub and its description |
 | `composer.json`: `require` entries named `ext-*` | dependencies. On the system PHP, `ext-curl` becomes `php8.4-curl` unless that PHP has curl compiled in. The thread-safe PHP is one package, so it has to have the extension compiled in, and the build stops if it does not |
 | `composer.json`: `extra.venusian.system.apt.build` | the packages installed before the build, such as `libcurl4-openssl-dev` |
+| `composer.json` field `extra.venusian.system.apt.runtime` | Additional packages installed with the extension, such as GStreamer plugins loaded dynamically. Linked libraries are detected automatically. |
 | `composer.json`: `extra.venusian.system.apt.test` | the packages installed for the test suite alone, after each PHP has reported the extension loaded. Where they include `xvfb`, the suite runs under `xvfb-run`, for an extension whose tests open windows |
 | `LICENSE` | the package's copyright file |
 | `composer.json` entries in `require-dev` named `ext-*` | Missing test extensions come from the signed APT repository for each PHP variant. They stay out of the runtime dependencies. |

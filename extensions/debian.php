@@ -51,6 +51,8 @@ foreach (array_keys($composer['require'] ?? []) as $requirement) {
 }
 
 $buildDepends = $composer['extra']['venusian']['system']['apt']['build'] ?? [];
+// Plugins loaded at run time are invisible to dpkg-shlibdeps.
+$runtime = $composer['extra']['venusian']['system']['apt']['runtime'] ?? [];
 $buildDependsLine = implode(', ', ['debhelper-compat (= 13)', 'dh-php', ...$buildDepends]);
 
 // The extensions compiled into a PHP, as package name parts: "Zend OPcache" is zend-opcache
@@ -85,7 +87,7 @@ foreach ($phps as $php) {
         fwrite(STDERR, "php{$php} has no ".implode(', ', $missing).", which {$extension} requires\n");
         exit(1);
     }
-    $depends = implode(', ', ['${misc:Depends}', '${php:Depends}', '${shlibs:Depends}', ...array_map(
+    $depends = implode(', ', ['${misc:Depends}', '${php:Depends}', '${shlibs:Depends}', ...$runtime, ...array_map(
         fn (string $requirement): string => "php{$php}-{$requirement}",
         $missing,
     )]);
