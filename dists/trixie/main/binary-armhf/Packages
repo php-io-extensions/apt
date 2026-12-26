@@ -430,7 +430,7 @@ Description: PHP bindings of POSIX descriptors, paths, processes and termios, wi
 
 Package: php8.4-qt
 Source: php-qt
-Version: 0.12.1-1+deb13
+Version: 0.12.2-1+deb13
 Architecture: armhf
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 728
@@ -438,11 +438,11 @@ Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.4), libgcc-s1 (
 Homepage: https://github.com/php-io-extensions/qt
 Priority: optional
 Section: php
-Filename: pool/main/p/php-qt/php8.4-qt_0.12.1-1+deb13_armhf.deb
-Size: 185660
-SHA256: dd2603fbec7be619947f117228c00ed20095dc9e3e9bb2cddcab7ff0fb071167
-SHA1: 108608c6f460a3114b33e7cc644da4525781edb3
-MD5sum: 01e8c12b7946d8af8eb3a5dcf6802792
+Filename: pool/main/p/php-qt/php8.4-qt_0.12.2-1+deb13_armhf.deb
+Size: 188020
+SHA256: 3d66eb6d3045865457083a25c71906111e084a164cf658c6babda8b171e32f77
+SHA1: 308c8f803587de238c28d9d7bf030efddef43309
+MD5sum: 3368d182de909be9a5cdb854f2086179
 Description: 1:1 PHP bindings of Qt 6 as classes named after their C++ counterparts, for PHP 8.4
  The qt extension, compiled for PHP 8.4 and enabled on install.
 
@@ -991,7 +991,7 @@ Description: PHP bindings of POSIX descriptors, paths, processes and termios, wi
 
 Package: php8.4-zts-qt
 Source: php-qt
-Version: 0.12.1-1+deb13
+Version: 0.12.2-1+deb13
 Architecture: armhf
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 727
@@ -999,11 +999,11 @@ Depends: phpapi-20240924-zts, libc6 (>= 2.4), libgcc-s1 (>= 3.5), libqt6core6t64
 Homepage: https://github.com/php-io-extensions/qt
 Priority: optional
 Section: php
-Filename: pool/main/p/php-qt/php8.4-zts-qt_0.12.1-1+deb13_armhf.deb
-Size: 185800
-SHA256: f96b39612106f7729e0d07531bbd3ad6dbac6667b5dd7c58c70437054cce1093
-SHA1: e6be9869c4fc75bacbb3112390494709060a86cc
-MD5sum: 75e691f5351bfbc9f76d4acad9b7b174
+Filename: pool/main/p/php-qt/php8.4-zts-qt_0.12.2-1+deb13_armhf.deb
+Size: 188364
+SHA256: 204ef6c6c293001f13f4e619e8d5d5b33cac2de12af258240287770a14ea7dbe
+SHA1: 822feb6508acbdb9a025216c5259eb7432f896b6
+MD5sum: 389226ba272159c2f118159fd8c81a5b
 Description: 1:1 PHP bindings of Qt 6 as classes named after their C++ counterparts, for PHP 8.4, thread safe (ZTS)
  The qt extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
@@ -1493,7 +1493,7 @@ Description: PHP bindings of POSIX descriptors, paths, processes and termios, wi
 
 Package: php8.5-qt
 Source: php-qt
-Version: 0.12.1-1+deb13
+Version: 0.12.2-1+deb13
 Architecture: armhf
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 728
@@ -1501,11 +1501,11 @@ Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.4), libgcc-s1 (
 Homepage: https://github.com/php-io-extensions/qt
 Priority: optional
 Section: php
-Filename: pool/main/p/php-qt/php8.5-qt_0.12.1-1+deb13_armhf.deb
-Size: 185864
-SHA256: ae72e2880f3a58d14e81da0aa5d92d0c12b1b2437895fd377cc44308c2d92102
-SHA1: 624e5970ced670b4cfab7bc546e3b77462a0c502
-MD5sum: bd877ac0bc494afe8f5bebef666bc116
+Filename: pool/main/p/php-qt/php8.5-qt_0.12.2-1+deb13_armhf.deb
+Size: 188168
+SHA256: 2a0344f2d7eafee407829e1e4461c04a6e3251ee5b2c66d0fda6c38c981780c4
+SHA1: b1a9b9d0daab97ce483dde2aaf17c7166b5ed3b6
+MD5sum: ae85f8aba508199333f9aa08729b4d0d
 Description: 1:1 PHP bindings of Qt 6 as classes named after their C++ counterparts, for PHP 8.5
  The qt extension, compiled for PHP 8.5 and enabled on install.
 
@@ -2054,7 +2054,7 @@ Description: PHP bindings of POSIX descriptors, paths, processes and termios, wi
 
 Package: php8.5-zts-qt
 Source: php-qt
-Version: 0.12.1-1+deb13
+Version: 0.12.2-1+deb13
 Architecture: armhf
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 727
@@ -2062,11 +2062,11 @@ Depends: phpapi-20250925-zts, libc6 (>= 2.4), libgcc-s1 (>= 3.5), libqt6core6t64
 Homepage: https://github.com/php-io-extensions/qt
 Priority: optional
 Section: php
-Filename: pool/main/p/php-qt/php8.5-zts-qt_0.12.1-1+deb13_armhf.deb
-Size: 185760
-SHA256: f86269a04ee5d7855dac61dfd1901e76a64b153038d37c0aff8a2dcecc9dc7b1
-SHA1: 174d31b125e25e881b1824255c544fa7bbb3e9c9
-MD5sum: 7d943e43edd99c4b8ce97434bf8be856
+Filename: pool/main/p/php-qt/php8.5-zts-qt_0.12.2-1+deb13_armhf.deb
+Size: 187988
+SHA256: fc88718ba6750c275a80517f118203e04369bcd6c9f44fc0808c033610fbfdd6
+SHA1: 42e21fc85d5d351bdfda276afe31d53c48d5de57
+MD5sum: e6b740414dd6fdd77097462810d9a0f9
 Description: 1:1 PHP bindings of Qt 6 as classes named after their C++ counterparts, for PHP 8.5, thread safe (ZTS)
  The qt extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
@@ -2556,7 +2556,7 @@ Description: PHP bindings of POSIX descriptors, paths, processes and termios, wi
 
 Package: php8.6-qt
 Source: php-qt
-Version: 0.12.1-1+deb13
+Version: 0.12.2-1+deb13
 Architecture: armhf
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 728
@@ -2564,11 +2564,11 @@ Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.4), libgcc-s1 (
 Homepage: https://github.com/php-io-extensions/qt
 Priority: optional
 Section: php
-Filename: pool/main/p/php-qt/php8.6-qt_0.12.1-1+deb13_armhf.deb
-Size: 185388
-SHA256: 756dcea96834e3a038310bfae2fbd0d1d88b7d3197a37e72b021d02d9516569c
-SHA1: ab06e6c8c9666cb46b2bca4f45046e19ecdd5e35
-MD5sum: 87b97105c96d4ef080e4d75074cba3f5
+Filename: pool/main/p/php-qt/php8.6-qt_0.12.2-1+deb13_armhf.deb
+Size: 187716
+SHA256: 4768493a77bd4ba515a4d92c093dcc34738f13717183e1fe0d9b243ab0554916
+SHA1: 0f782827a61110bb8d0755e31fcb08d9e6eb04d3
+MD5sum: 49d993d84459fdd8b4a15e6cfb3c3aab
 Description: 1:1 PHP bindings of Qt 6 as classes named after their C++ counterparts, for PHP 8.6
  The qt extension, compiled for PHP 8.6 and enabled on install.
 
@@ -3117,7 +3117,7 @@ Description: PHP bindings of POSIX descriptors, paths, processes and termios, wi
 
 Package: php8.6-zts-qt
 Source: php-qt
-Version: 0.12.1-1+deb13
+Version: 0.12.2-1+deb13
 Architecture: armhf
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 727
@@ -3125,11 +3125,11 @@ Depends: phpapi-20261112-zts, libc6 (>= 2.4), libgcc-s1 (>= 3.5), libqt6core6t64
 Homepage: https://github.com/php-io-extensions/qt
 Priority: optional
 Section: php
-Filename: pool/main/p/php-qt/php8.6-zts-qt_0.12.1-1+deb13_armhf.deb
-Size: 185160
-SHA256: c9451f1472614d534011b94906b357de0655eeb6a287486ddd6069d6bdd12b41
-SHA1: afb4683ef6b118fb33ce2a8ab934539c93a18f80
-MD5sum: 0bd86f1ed87630dac3fd99586f005ba5
+Filename: pool/main/p/php-qt/php8.6-zts-qt_0.12.2-1+deb13_armhf.deb
+Size: 187364
+SHA256: ee179f0fc5d6b2b558f07a1824f00e971fc33f16ec741a23e1b7001307524dba
+SHA1: ac0de5a6b4797be91165f18d2269c6404c8fbc8a
+MD5sum: 6603c3b3f7429a00bfcf60aae0b1c460
 Description: 1:1 PHP bindings of Qt 6 as classes named after their C++ counterparts, for PHP 8.6, thread safe (ZTS)
  The qt extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
