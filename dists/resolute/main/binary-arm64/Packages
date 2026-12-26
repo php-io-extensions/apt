@@ -34,6 +34,24 @@ MD5sum: 7836ecff10316c2e153db5ffc138b050
 Description: 1:1 PHP bindings of Box2D 3.3.0, with the library compiled into the extension, for PHP 8.4
  The box2d extension, compiled for PHP 8.4 and enabled on install.
 
+Package: php8.4-box3d
+Source: php-box3d
+Version: 0.12.0-1+ubuntu26.04
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 2201
+Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.43)
+Homepage: https://github.com/php-io-extensions/box3d
+Priority: optional
+Section: php
+Filename: pool/main/p/php-box3d/php8.4-box3d_0.12.0-1+ubuntu26.04_arm64.deb
+Size: 731458
+SHA256: eb7345ba176e0673fd5a37de78e3125e4d13e2fd8628ac28989d3375b9193037
+SHA1: 8ba68933a9cd6b2259a08a65996594844a561ccb
+MD5sum: dd9ba8deffe2cfa7a32d83cd27987dbc
+Description: 1:1 PHP bindings of Box3D main (0.2.0), with the library compiled into the extension, for PHP 8.4
+ The box3d extension, compiled for PHP 8.4 and enabled on install.
+
 Package: php8.4-cairo
 Source: php-cairo
 Version: 0.12.0-1+ubuntu26.04
@@ -539,6 +557,24 @@ SHA1: c8c5f4e1af4228a0ca0d165e456224bef17c18d7
 MD5sum: 1e48e305a85beeff6d5eb8b13bbc0121
 Description: 1:1 PHP bindings of Box2D 3.3.0, with the library compiled into the extension, for PHP 8.4, thread safe (ZTS)
  The box2d extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
+
+Package: php8.4-zts-box3d
+Source: php-box3d
+Version: 0.12.0-1+ubuntu26.04
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 2200
+Depends: phpapi-20240924-zts, libc6 (>= 2.43)
+Homepage: https://github.com/php-io-extensions/box3d
+Priority: optional
+Section: php
+Filename: pool/main/p/php-box3d/php8.4-zts-box3d_0.12.0-1+ubuntu26.04_arm64.deb
+Size: 729996
+SHA256: 3868ec46633548ab708721b173866beaf61b69300f2def2c0fe2093ce30569e8
+SHA1: 8d093ab4fac78a06ad16351925b13112461d10ea
+MD5sum: 2b30f780d1709c1c24530fbc31abda8d
+Description: 1:1 PHP bindings of Box3D main (0.2.0), with the library compiled into the extension, for PHP 8.4, thread safe (ZTS)
+ The box3d extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
 Package: php8.4-zts-cairo
 Source: php-cairo
@@ -1061,6 +1097,24 @@ MD5sum: 831811305e5f0216bd167282729fc03c
 Description: 1:1 PHP bindings of Box2D 3.3.0, with the library compiled into the extension, for PHP 8.5
  The box2d extension, compiled for PHP 8.5 and enabled on install.
 
+Package: php8.5-box3d
+Source: php-box3d
+Version: 0.12.0-1+ubuntu26.04
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 2201
+Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.43)
+Homepage: https://github.com/php-io-extensions/box3d
+Priority: optional
+Section: php
+Filename: pool/main/p/php-box3d/php8.5-box3d_0.12.0-1+ubuntu26.04_arm64.deb
+Size: 731132
+SHA256: 4834da9f4133a4305d3cd612a694ca9b40093ed3cfcb2632237bfaffabfd0a74
+SHA1: 6bd2a4724e84c6be6f5f56a464c89e90e6601fac
+MD5sum: de067cfebe45a58a9ad1b5eb8b724be3
+Description: 1:1 PHP bindings of Box3D main (0.2.0), with the library compiled into the extension, for PHP 8.5
+ The box3d extension, compiled for PHP 8.5 and enabled on install.
+
 Package: php8.5-cairo
 Source: php-cairo
 Version: 0.12.0-1+ubuntu26.04
@@ -1566,6 +1620,24 @@ SHA1: 571827ab2cfaa550e30136e2aac4aa6588e20918
 MD5sum: 400d9c093c625e18ae919893c87d3cbd
 Description: 1:1 PHP bindings of Box2D 3.3.0, with the library compiled into the extension, for PHP 8.5, thread safe (ZTS)
  The box2d extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
+
+Package: php8.5-zts-box3d
+Source: php-box3d
+Version: 0.12.0-1+ubuntu26.04
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 2200
+Depends: phpapi-20250925-zts, libc6 (>= 2.43)
+Homepage: https://github.com/php-io-extensions/box3d
+Priority: optional
+Section: php
+Filename: pool/main/p/php-box3d/php8.5-zts-box3d_0.12.0-1+ubuntu26.04_arm64.deb
+Size: 730378
+SHA256: d97f3fb8b39cbc99108688914a056534614f57b0c14f7ac1ba86c085c5302732
+SHA1: 4d39969fff80d947be15e61eb7d1c27c4362a71b
+MD5sum: 1389bb99df875ecc3d7751c9e8241aa2
+Description: 1:1 PHP bindings of Box3D main (0.2.0), with the library compiled into the extension, for PHP 8.5, thread safe (ZTS)
+ The box3d extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
 Package: php8.5-zts-cairo
 Source: php-cairo
@@ -2088,6 +2160,24 @@ MD5sum: afba7a93475bf10705c9ed95a18fdd0e
 Description: 1:1 PHP bindings of Box2D 3.3.0, with the library compiled into the extension, for PHP 8.6
  The box2d extension, compiled for PHP 8.6 and enabled on install.
 
+Package: php8.6-box3d
+Source: php-box3d
+Version: 0.12.0-1+ubuntu26.04
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 2201
+Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.43)
+Homepage: https://github.com/php-io-extensions/box3d
+Priority: optional
+Section: php
+Filename: pool/main/p/php-box3d/php8.6-box3d_0.12.0-1+ubuntu26.04_arm64.deb
+Size: 735580
+SHA256: 768bf805ee63a17f0e2894408e4bd0474b3bc6d9aaf6aa1cab9014a0f626b0e6
+SHA1: fc7b934b7fd8bc567c0ba350d98a61b57b2415ba
+MD5sum: 483a917115ded1b7a331eb3ce2a27464
+Description: 1:1 PHP bindings of Box3D main (0.2.0), with the library compiled into the extension, for PHP 8.6
+ The box3d extension, compiled for PHP 8.6 and enabled on install.
+
 Package: php8.6-cairo
 Source: php-cairo
 Version: 0.12.0-1+ubuntu26.04
@@ -2593,6 +2683,24 @@ SHA1: a2e51b94d9bf237c152c79bdc0f701364a8c72cc
 MD5sum: c3574e313fd4c6358f1549cd35bdc324
 Description: 1:1 PHP bindings of Box2D 3.3.0, with the library compiled into the extension, for PHP 8.6, thread safe (ZTS)
  The box2d extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
+
+Package: php8.6-zts-box3d
+Source: php-box3d
+Version: 0.12.0-1+ubuntu26.04
+Architecture: arm64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 2200
+Depends: phpapi-20261112-zts, libc6 (>= 2.43)
+Homepage: https://github.com/php-io-extensions/box3d
+Priority: optional
+Section: php
+Filename: pool/main/p/php-box3d/php8.6-zts-box3d_0.12.0-1+ubuntu26.04_arm64.deb
+Size: 734716
+SHA256: 6c8369205685bab7d9e4c5843ba1128be1b2b68ee148e222cb4793c80610615f
+SHA1: a7607f02013135de758d55b1af92195af8d54d55
+MD5sum: faed09abb33059a8f7f98c2893acbac4
+Description: 1:1 PHP bindings of Box3D main (0.2.0), with the library compiled into the extension, for PHP 8.6, thread safe (ZTS)
+ The box3d extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
 Package: php8.6-zts-cairo
 Source: php-cairo
