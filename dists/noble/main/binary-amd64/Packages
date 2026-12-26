@@ -513,7 +513,7 @@ Description: 1:1 PHP bindings of the system's pixman (0.42.2 or newer), the pixe
 
 Package: php8.4-posi
 Source: php-posi
-Version: 0.12.0-1+ubuntu24.04
+Version: 0.12.1-1+ubuntu24.04
 Architecture: amd64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 109
@@ -521,11 +521,11 @@ Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.34), php8.4-pos
 Homepage: https://github.com/php-io-extensions/posi
 Priority: optional
 Section: php
-Filename: pool/main/p/php-posi/php8.4-posi_0.12.0-1+ubuntu24.04_amd64.deb
-Size: 27192
-SHA256: 16ebcdea89781dd18e68490f3b5aa4d9a6d5632de98346ee3fc673e2cf7da50f
-SHA1: 1d1f7deef815aa483ba98af1a869f02371bfa58c
-MD5sum: 5e38483e0cc2404095507c4dc14a15cc
+Filename: pool/main/p/php-posi/php8.4-posi_0.12.1-1+ubuntu24.04_amd64.deb
+Size: 27188
+SHA256: f57ba58907993edd001b5171898f29f9f74ae98f625cea8c1278f4e5296be008
+SHA1: 2571e38d9880deb6ca6e6f93bc510c86877fd23d
+MD5sum: 80214ad51d00dadbd9ee9f9e0f3246a4
 Description: PHP bindings of POSIX descriptors, paths, processes and termios, with native buffers for ioctl() structs, for PHP 8.4
  The posi extension, compiled for PHP 8.4 and enabled on install.
 
@@ -1074,7 +1074,7 @@ Description: 1:1 PHP bindings of the system's pixman (0.42.2 or newer), the pixe
 
 Package: php8.4-zts-posi
 Source: php-posi
-Version: 0.12.0-1+ubuntu24.04
+Version: 0.12.1-1+ubuntu24.04
 Architecture: amd64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 112
@@ -1082,11 +1082,11 @@ Depends: phpapi-20240924-zts, libc6 (>= 2.34)
 Homepage: https://github.com/php-io-extensions/posi
 Priority: optional
 Section: php
-Filename: pool/main/p/php-posi/php8.4-zts-posi_0.12.0-1+ubuntu24.04_amd64.deb
-Size: 27892
-SHA256: b5fced3c2e0c7b51fbde8b0e008acb33b32006294b0b27857bb964b1930eb5a8
-SHA1: 68df0ed2481f8ff46d268727621ce573c845087a
-MD5sum: 747c40003cf8e906c3e66ed9a5cee6d7
+Filename: pool/main/p/php-posi/php8.4-zts-posi_0.12.1-1+ubuntu24.04_amd64.deb
+Size: 27870
+SHA256: d0cddbfefe5c2898111bd4ccfa9f30ec5bec0c67808a90948fff60e33a273df1
+SHA1: be8e48b95f1301d13a9fc91b00f879ed375a2c56
+MD5sum: 227076711b24380db228f86dd5c0eb79
 Description: PHP bindings of POSIX descriptors, paths, processes and termios, with native buffers for ioctl() structs, for PHP 8.4, thread safe (ZTS)
  The posi extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
@@ -1576,7 +1576,7 @@ Description: 1:1 PHP bindings of the system's pixman (0.42.2 or newer), the pixe
 
 Package: php8.5-posi
 Source: php-posi
-Version: 0.12.0-1+ubuntu24.04
+Version: 0.12.1-1+ubuntu24.04
 Architecture: amd64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 109
@@ -1584,11 +1584,11 @@ Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.34), php8.5-pos
 Homepage: https://github.com/php-io-extensions/posi
 Priority: optional
 Section: php
-Filename: pool/main/p/php-posi/php8.5-posi_0.12.0-1+ubuntu24.04_amd64.deb
-Size: 27478
-SHA256: ad88cbe5b5ff9fd2d1f531c15168a2ffa9b5ae02597381ebebc497f4b6e0b6b3
-SHA1: e725b5f36bb4fdb994c789665a8f7c3e756cd0a6
-MD5sum: 48e7967007b7101da68ab146ed6e04e8
+Filename: pool/main/p/php-posi/php8.5-posi_0.12.1-1+ubuntu24.04_amd64.deb
+Size: 27470
+SHA256: 5033fb0da1394da5a4c0937433e3ee0a4b428d7ce608f5e993120308f4249522
+SHA1: 8c9d482464eb8bef9a78acb332b980c0739a78ee
+MD5sum: 23e59f9e82c1bcf258c4a469a3e8311d
 Description: PHP bindings of POSIX descriptors, paths, processes and termios, with native buffers for ioctl() structs, for PHP 8.5
  The posi extension, compiled for PHP 8.5 and enabled on install.
 
@@ -2137,7 +2137,7 @@ Description: 1:1 PHP bindings of the system's pixman (0.42.2 or newer), the pixe
 
 Package: php8.5-zts-posi
 Source: php-posi
-Version: 0.12.0-1+ubuntu24.04
+Version: 0.12.1-1+ubuntu24.04
 Architecture: amd64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 112
@@ -2145,11 +2145,11 @@ Depends: phpapi-20250925-zts, libc6 (>= 2.34)
 Homepage: https://github.com/php-io-extensions/posi
 Priority: optional
 Section: php
-Filename: pool/main/p/php-posi/php8.5-zts-posi_0.12.0-1+ubuntu24.04_amd64.deb
-Size: 27876
-SHA256: af4228be6244593ac6d0c8eb5fab927cb3cd5e05aef00a08d0149c26c8e4dc59
-SHA1: a732ec1e741636c46cf51f9f9555574ea2986fa2
-MD5sum: 28837d744005abcc0e24e5fc429c01f5
+Filename: pool/main/p/php-posi/php8.5-zts-posi_0.12.1-1+ubuntu24.04_amd64.deb
+Size: 27936
+SHA256: 2ae7c718e46132f1ee74f2febf5265cc32fa6f306c8b957de599303f01dcbd03
+SHA1: b356b91a63f92b8b2f13d5f9769c16ceb53187b4
+MD5sum: 5f874321e1558109c46dffe5062ced94
 Description: PHP bindings of POSIX descriptors, paths, processes and termios, with native buffers for ioctl() structs, for PHP 8.5, thread safe (ZTS)
  The posi extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
@@ -2639,7 +2639,7 @@ Description: 1:1 PHP bindings of the system's pixman (0.42.2 or newer), the pixe
 
 Package: php8.6-posi
 Source: php-posi
-Version: 0.12.0-1+ubuntu24.04
+Version: 0.12.1-1+ubuntu24.04
 Architecture: amd64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 109
@@ -2647,11 +2647,11 @@ Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.34), php8.6-pos
 Homepage: https://github.com/php-io-extensions/posi
 Priority: optional
 Section: php
-Filename: pool/main/p/php-posi/php8.6-posi_0.12.0-1+ubuntu24.04_amd64.deb
-Size: 27282
-SHA256: 6adb9cb8d094f772890f43ff5f94c55695caa8ae02f76058dd80b662d098949e
-SHA1: 6ffe895ff3a622028f8c47f6c25c6fecf9005ab9
-MD5sum: 9acbadbb969dfb4269c109e9a4b8f21d
+Filename: pool/main/p/php-posi/php8.6-posi_0.12.1-1+ubuntu24.04_amd64.deb
+Size: 27276
+SHA256: 98a4aaa0ea47db608fecf765f8433144c48b6c07602d817d30b53c55933d39c9
+SHA1: 607f84f3c7ab87e12eb1c9aa0b4505194be8830c
+MD5sum: 54bf73d74e22ec70b67f18c6f17fd653
 Description: PHP bindings of POSIX descriptors, paths, processes and termios, with native buffers for ioctl() structs, for PHP 8.6
  The posi extension, compiled for PHP 8.6 and enabled on install.
 
@@ -3200,7 +3200,7 @@ Description: 1:1 PHP bindings of the system's pixman (0.42.2 or newer), the pixe
 
 Package: php8.6-zts-posi
 Source: php-posi
-Version: 0.12.0-1+ubuntu24.04
+Version: 0.12.1-1+ubuntu24.04
 Architecture: amd64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 112
@@ -3208,11 +3208,11 @@ Depends: phpapi-20261112-zts, libc6 (>= 2.34)
 Homepage: https://github.com/php-io-extensions/posi
 Priority: optional
 Section: php
-Filename: pool/main/p/php-posi/php8.6-zts-posi_0.12.0-1+ubuntu24.04_amd64.deb
+Filename: pool/main/p/php-posi/php8.6-zts-posi_0.12.1-1+ubuntu24.04_amd64.deb
 Size: 27808
-SHA256: 0c3a7395f0d6732945a58df7d30af89649d60341884127e753e55db150b2a655
-SHA1: dba31e6f8e48fc17d5c9ab6da615e075fdfe37c9
-MD5sum: ac096c50dcfbc6ad03fc38780c7953fd
+SHA256: 360bcd2b29251fb72a7452cc6bf314226768abb378a363c47c011cf88faa4fed
+SHA1: 7a7442793ec8ed37d92f8751a6bbf90c312885e3
+MD5sum: a0a39addae366ae6c5d20543fdb88c23
 Description: PHP bindings of POSIX descriptors, paths, processes and termios, with native buffers for ioctl() structs, for PHP 8.6, thread safe (ZTS)
  The posi extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 

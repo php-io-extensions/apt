@@ -412,7 +412,7 @@ Description: 1:1 PHP bindings of the system's pixman (0.42.2 or newer), the pixe
 
 Package: php8.4-posi
 Source: php-posi
-Version: 0.12.0-1+deb13
+Version: 0.12.1-1+deb13
 Architecture: armhf
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 88
@@ -420,11 +420,11 @@ Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.34), php8.4-pos
 Homepage: https://github.com/php-io-extensions/posi
 Priority: optional
 Section: php
-Filename: pool/main/p/php-posi/php8.4-posi_0.12.0-1+deb13_armhf.deb
-Size: 21056
-SHA256: 0371bf575086b7ef35d8f843ede2dc22de6e3ee56bfd8682de9af79e81522e57
-SHA1: a40f41b9989df55268e060ef88033531c8593bfa
-MD5sum: 0acfd762ab05261da343068b56548fea
+Filename: pool/main/p/php-posi/php8.4-posi_0.12.1-1+deb13_armhf.deb
+Size: 21068
+SHA256: f01088d9d0d375e1f593337b7a8ec58bf4e9c75998b83f69efb2477347d0e21a
+SHA1: 611bfe344a319fd148cc969d7c02fb66d5e5095b
+MD5sum: 7b5b0ab26f308f2f86206258c10032be
 Description: PHP bindings of POSIX descriptors, paths, processes and termios, with native buffers for ioctl() structs, for PHP 8.4
  The posi extension, compiled for PHP 8.4 and enabled on install.
 
@@ -973,7 +973,7 @@ Description: 1:1 PHP bindings of the system's pixman (0.42.2 or newer), the pixe
 
 Package: php8.4-zts-posi
 Source: php-posi
-Version: 0.12.0-1+deb13
+Version: 0.12.1-1+deb13
 Architecture: armhf
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 87
@@ -981,11 +981,11 @@ Depends: phpapi-20240924-zts, libc6 (>= 2.34)
 Homepage: https://github.com/php-io-extensions/posi
 Priority: optional
 Section: php
-Filename: pool/main/p/php-posi/php8.4-zts-posi_0.12.0-1+deb13_armhf.deb
+Filename: pool/main/p/php-posi/php8.4-zts-posi_0.12.1-1+deb13_armhf.deb
 Size: 22032
-SHA256: 4d3900e30376c3326e895e0e6bb9771ba0317038344574c142a6fbbd513fd693
-SHA1: fb25d98c48639e92bb231ade6952795abaa2282d
-MD5sum: 282a4b4272453d774999fa340565a424
+SHA256: 0ad6df548aa07d663f94b6ef418133e11049499918d0be63124967ca58cbc7fb
+SHA1: 1bc886df88efbc40a4514ab976daa1c82ef73bed
+MD5sum: 2483e4df1a7cf87de6583f067bfbbd49
 Description: PHP bindings of POSIX descriptors, paths, processes and termios, with native buffers for ioctl() structs, for PHP 8.4, thread safe (ZTS)
  The posi extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
@@ -1475,7 +1475,7 @@ Description: 1:1 PHP bindings of the system's pixman (0.42.2 or newer), the pixe
 
 Package: php8.5-posi
 Source: php-posi
-Version: 0.12.0-1+deb13
+Version: 0.12.1-1+deb13
 Architecture: armhf
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 88
@@ -1483,11 +1483,11 @@ Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.34), php8.5-pos
 Homepage: https://github.com/php-io-extensions/posi
 Priority: optional
 Section: php
-Filename: pool/main/p/php-posi/php8.5-posi_0.12.0-1+deb13_armhf.deb
-Size: 21044
-SHA256: 1c2dbba9fc38e4707d0a630ec3f7eca2a01f85cb45809bf497dcf2818a390ac5
-SHA1: e0233fbe42a1994f01be6e718e4207cf4784b5dd
-MD5sum: e0dc1ce977b92a160995826d36d07f54
+Filename: pool/main/p/php-posi/php8.5-posi_0.12.1-1+deb13_armhf.deb
+Size: 21040
+SHA256: 17b7b0ee09f13226423a43d789f6b394a17b961517d6840907caccc932881ae0
+SHA1: da1c61b34af319e677db6202d98c57b7af5748fb
+MD5sum: 04b970af3922ffae4d9b1578fbc70ca5
 Description: PHP bindings of POSIX descriptors, paths, processes and termios, with native buffers for ioctl() structs, for PHP 8.5
  The posi extension, compiled for PHP 8.5 and enabled on install.
 
@@ -2036,7 +2036,7 @@ Description: 1:1 PHP bindings of the system's pixman (0.42.2 or newer), the pixe
 
 Package: php8.5-zts-posi
 Source: php-posi
-Version: 0.12.0-1+deb13
+Version: 0.12.1-1+deb13
 Architecture: armhf
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 87
@@ -2044,11 +2044,11 @@ Depends: phpapi-20250925-zts, libc6 (>= 2.34)
 Homepage: https://github.com/php-io-extensions/posi
 Priority: optional
 Section: php
-Filename: pool/main/p/php-posi/php8.5-zts-posi_0.12.0-1+deb13_armhf.deb
-Size: 22048
-SHA256: 12d375606b8b320c90d448851354b50af06e2573aa4c2f8bb61d7bbe76890d1c
-SHA1: 34e36196c9aa3d45f2f9b7bd58f21afcfc22b5d5
-MD5sum: e8b34c7037648b86902d6b9e5808e638
+Filename: pool/main/p/php-posi/php8.5-zts-posi_0.12.1-1+deb13_armhf.deb
+Size: 22032
+SHA256: 3cd749974fbc5149e3c181ee038ba404d4763641cda1ede8c4b4e2b3cdc6a156
+SHA1: f8dcc1138bcfbd76fc6878fd0aab0858352753ae
+MD5sum: 33da3a56f050cc355b409ab06f576cce
 Description: PHP bindings of POSIX descriptors, paths, processes and termios, with native buffers for ioctl() structs, for PHP 8.5, thread safe (ZTS)
  The posi extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
@@ -2538,7 +2538,7 @@ Description: 1:1 PHP bindings of the system's pixman (0.42.2 or newer), the pixe
 
 Package: php8.6-posi
 Source: php-posi
-Version: 0.12.0-1+deb13
+Version: 0.12.1-1+deb13
 Architecture: armhf
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 88
@@ -2546,11 +2546,11 @@ Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.34), php8.6-pos
 Homepage: https://github.com/php-io-extensions/posi
 Priority: optional
 Section: php
-Filename: pool/main/p/php-posi/php8.6-posi_0.12.0-1+deb13_armhf.deb
-Size: 21068
-SHA256: 0a8308ac7c26ec6d3e1f8f707474a9453deb083edb550ae4360ee1888c290e74
-SHA1: f49f81721cf5d752cf429ce94f4829ea4c712baf
-MD5sum: 0942c537e40cc9d28b58422ec29c228f
+Filename: pool/main/p/php-posi/php8.6-posi_0.12.1-1+deb13_armhf.deb
+Size: 21056
+SHA256: c965e98d0373152ce092cebcb794d107e002b92cbf892eedd8812bf11f601d6b
+SHA1: 383e15d51a3105bbb3b399140307983536790376
+MD5sum: 9f6c4772b60291946cecf4819238f6f5
 Description: PHP bindings of POSIX descriptors, paths, processes and termios, with native buffers for ioctl() structs, for PHP 8.6
  The posi extension, compiled for PHP 8.6 and enabled on install.
 
@@ -3099,7 +3099,7 @@ Description: 1:1 PHP bindings of the system's pixman (0.42.2 or newer), the pixe
 
 Package: php8.6-zts-posi
 Source: php-posi
-Version: 0.12.0-1+deb13
+Version: 0.12.1-1+deb13
 Architecture: armhf
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 87
@@ -3107,11 +3107,11 @@ Depends: phpapi-20261112-zts, libc6 (>= 2.34)
 Homepage: https://github.com/php-io-extensions/posi
 Priority: optional
 Section: php
-Filename: pool/main/p/php-posi/php8.6-zts-posi_0.12.0-1+deb13_armhf.deb
-Size: 21920
-SHA256: c7345a9166cb42e28e7c12e29458eee5d62dd481903c7f8c68ba63a6101a2ab0
-SHA1: a20aa3d789e73a892eb5fb538c7fd4dc3ae9b64b
-MD5sum: c4c8a664eb7ee74ada03793c27d9dd42
+Filename: pool/main/p/php-posi/php8.6-zts-posi_0.12.1-1+deb13_armhf.deb
+Size: 21940
+SHA256: 9391f5b70b18d5c8b528997435447890e866f6c52b4e30860499f348b0514566
+SHA1: 69575fd8ad871b618bf6c522bc1cd241996081a5
+MD5sum: b6981cadfed03738464913d8a0d81b2f
 Description: PHP bindings of POSIX descriptors, paths, processes and termios, with native buffers for ioctl() structs, for PHP 8.6, thread safe (ZTS)
  The posi extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
