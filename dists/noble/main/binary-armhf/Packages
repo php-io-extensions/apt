@@ -405,7 +405,7 @@ Description: 1:1 PHP bindings of GTK 4 and the GLib main loop it runs on, as fun
 
 Package: php8.4-lvgl
 Source: php-lvgl
-Version: 0.12.0-1+ubuntu24.04
+Version: 0.12.1-1+ubuntu24.04
 Architecture: armhf
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 852
@@ -413,11 +413,11 @@ Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.38), libfreetyp
 Homepage: https://github.com/php-io-extensions/lvgl
 Priority: optional
 Section: php
-Filename: pool/main/p/php-lvgl/php8.4-lvgl_0.12.0-1+ubuntu24.04_armhf.deb
-Size: 455280
-SHA256: d983ed4be3cf6d5c70df75c6982bd1e4f3f215e39beb030127102e583e636a0d
-SHA1: 847538b635d1a0cf521f8cff89ffa94fa46c5cbc
-MD5sum: a10efffb34c2ada20c0b21b890fbac7b
+Filename: pool/main/p/php-lvgl/php8.4-lvgl_0.12.1-1+ubuntu24.04_armhf.deb
+Size: 455422
+SHA256: 8bbf44ae551149f955a99b7ead71748443293771a70f821a5b7fbcad613824b4
+SHA1: e81bc18cc94048caca18c8f50d81810d11e8af37
+MD5sum: 7d50c6d6870461ea01ce7e19014374b6
 Description: 1:1 PHP bindings of LVGL 9.6.0, an embedded graphics library (displays with caller-owned buffers, flush callbacks and partial refresh, the software renderer's draw calls, vector graphics through its internal ThorVG, draw buffers, colors and the canvas widget), compiled into the extension, for PHP 8.4
  The lvgl extension, compiled for PHP 8.4 and enabled on install.
 
@@ -948,7 +948,7 @@ Description: 1:1 PHP bindings of GTK 4 and the GLib main loop it runs on, as fun
 
 Package: php8.4-zts-lvgl
 Source: php-lvgl
-Version: 0.12.0-1+ubuntu24.04
+Version: 0.12.1-1+ubuntu24.04
 Architecture: armhf
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 855
@@ -956,11 +956,11 @@ Depends: phpapi-20240924-zts, libc6 (>= 2.38), libfreetype6 (>= 2.9.1), libjpeg8
 Homepage: https://github.com/php-io-extensions/lvgl
 Priority: optional
 Section: php
-Filename: pool/main/p/php-lvgl/php8.4-zts-lvgl_0.12.0-1+ubuntu24.04_armhf.deb
-Size: 456370
-SHA256: 781fe1c187188e42c337688b4be56884be31255fd3f7381351998e97bfbdd62f
-SHA1: c1576132c10e8f306a89c23740b056b1718868b6
-MD5sum: 4bc3cf81839de196838f46a57eaee2a7
+Filename: pool/main/p/php-lvgl/php8.4-zts-lvgl_0.12.1-1+ubuntu24.04_armhf.deb
+Size: 456418
+SHA256: 954bb1c7accdefc088113e1e03700ac71378fe226732dc00085148387d000126
+SHA1: c223884f4488bbca10a921a16b862dae71b33600
+MD5sum: ca95ef0e28c6ca14c73274839b119078
 Description: 1:1 PHP bindings of LVGL 9.6.0, an embedded graphics library (displays with caller-owned buffers, flush callbacks and partial refresh, the software renderer's draw calls, vector graphics through its internal ThorVG, draw buffers, colors and the canvas widget), compiled into the extension, for PHP 8.4, thread safe (ZTS)
  The lvgl extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
@@ -1468,7 +1468,7 @@ Description: 1:1 PHP bindings of GTK 4 and the GLib main loop it runs on, as fun
 
 Package: php8.5-lvgl
 Source: php-lvgl
-Version: 0.12.0-1+ubuntu24.04
+Version: 0.12.1-1+ubuntu24.04
 Architecture: armhf
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 852
@@ -1476,11 +1476,11 @@ Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.38), libfreetyp
 Homepage: https://github.com/php-io-extensions/lvgl
 Priority: optional
 Section: php
-Filename: pool/main/p/php-lvgl/php8.5-lvgl_0.12.0-1+ubuntu24.04_armhf.deb
-Size: 455592
-SHA256: a03106c60fbc5decf64fb2c7cb33b2f7b66596a51587239a7c76603a01e476a5
-SHA1: 18c5da4b5e543072c3b3e87f22eff394da12f41d
-MD5sum: 92588410c0fa225cf82084ecdbac9a1b
+Filename: pool/main/p/php-lvgl/php8.5-lvgl_0.12.1-1+ubuntu24.04_armhf.deb
+Size: 455630
+SHA256: ed134e847232d9ccb0dbab2b997e9e9f63af66e0850aa7f4b105825e24883e76
+SHA1: 61f64363ad451995a7852c3b488f0c26f242ede8
+MD5sum: 0488aab773fbdefeb623dd00e1e7e67c
 Description: 1:1 PHP bindings of LVGL 9.6.0, an embedded graphics library (displays with caller-owned buffers, flush callbacks and partial refresh, the software renderer's draw calls, vector graphics through its internal ThorVG, draw buffers, colors and the canvas widget), compiled into the extension, for PHP 8.5
  The lvgl extension, compiled for PHP 8.5 and enabled on install.
 
@@ -2011,7 +2011,7 @@ Description: 1:1 PHP bindings of GTK 4 and the GLib main loop it runs on, as fun
 
 Package: php8.5-zts-lvgl
 Source: php-lvgl
-Version: 0.12.0-1+ubuntu24.04
+Version: 0.12.1-1+ubuntu24.04
 Architecture: armhf
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 851
@@ -2019,11 +2019,11 @@ Depends: phpapi-20250925-zts, libc6 (>= 2.38), libfreetype6 (>= 2.9.1), libjpeg8
 Homepage: https://github.com/php-io-extensions/lvgl
 Priority: optional
 Section: php
-Filename: pool/main/p/php-lvgl/php8.5-zts-lvgl_0.12.0-1+ubuntu24.04_armhf.deb
-Size: 456398
-SHA256: ba36b416c4b257bcd4a628a8f925c69dbcb5db4cde703bd16fe6034eaad6c27b
-SHA1: 27038bfbbbe8910718d1f003f2790789c05738e8
-MD5sum: 606c3e0bab8e2a5efed3257633e66b06
+Filename: pool/main/p/php-lvgl/php8.5-zts-lvgl_0.12.1-1+ubuntu24.04_armhf.deb
+Size: 456372
+SHA256: eb2f6d744e6452e8471e84c9122fc51714d8bab8698b9c3e30720916c0508a08
+SHA1: b1a7bbbc6579b571fd4a679054a505ea2b328648
+MD5sum: 2dcfee2cb7358974a8226f314cfe9ede
 Description: 1:1 PHP bindings of LVGL 9.6.0, an embedded graphics library (displays with caller-owned buffers, flush callbacks and partial refresh, the software renderer's draw calls, vector graphics through its internal ThorVG, draw buffers, colors and the canvas widget), compiled into the extension, for PHP 8.5, thread safe (ZTS)
  The lvgl extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
@@ -2531,7 +2531,7 @@ Description: 1:1 PHP bindings of GTK 4 and the GLib main loop it runs on, as fun
 
 Package: php8.6-lvgl
 Source: php-lvgl
-Version: 0.12.0-1+ubuntu24.04
+Version: 0.12.1-1+ubuntu24.04
 Architecture: armhf
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 852
@@ -2539,11 +2539,11 @@ Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.38), libfreetyp
 Homepage: https://github.com/php-io-extensions/lvgl
 Priority: optional
 Section: php
-Filename: pool/main/p/php-lvgl/php8.6-lvgl_0.12.0-1+ubuntu24.04_armhf.deb
-Size: 455368
-SHA256: 6c978b76413793fe2f91a6cf546f0ae22a086906de6918cbfff4c40209330e93
-SHA1: 1bcf5aa147524c5ee1e67693451fa573addcdcba
-MD5sum: 8d72618bee6fb64232c3471d45e572cf
+Filename: pool/main/p/php-lvgl/php8.6-lvgl_0.12.1-1+ubuntu24.04_armhf.deb
+Size: 455600
+SHA256: e9a08508e25cf1620a68d4904e1119ef020ef6486beabd8da8faa1567d70dc48
+SHA1: 955e32c36acaa8e5608d9da739660c844bb1dbc8
+MD5sum: 5c1d36612fa8f915bea60b7168998357
 Description: 1:1 PHP bindings of LVGL 9.6.0, an embedded graphics library (displays with caller-owned buffers, flush callbacks and partial refresh, the software renderer's draw calls, vector graphics through its internal ThorVG, draw buffers, colors and the canvas widget), compiled into the extension, for PHP 8.6
  The lvgl extension, compiled for PHP 8.6 and enabled on install.
 
@@ -3074,7 +3074,7 @@ Description: 1:1 PHP bindings of GTK 4 and the GLib main loop it runs on, as fun
 
 Package: php8.6-zts-lvgl
 Source: php-lvgl
-Version: 0.12.0-1+ubuntu24.04
+Version: 0.12.1-1+ubuntu24.04
 Architecture: armhf
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 855
@@ -3082,11 +3082,11 @@ Depends: phpapi-20261112-zts, libc6 (>= 2.38), libfreetype6 (>= 2.9.1), libjpeg8
 Homepage: https://github.com/php-io-extensions/lvgl
 Priority: optional
 Section: php
-Filename: pool/main/p/php-lvgl/php8.6-zts-lvgl_0.12.0-1+ubuntu24.04_armhf.deb
-Size: 456116
-SHA256: c7bd62031886238105a6d00f603ab3fc842d948090bdfc4ef6f7980780848428
-SHA1: ed25e1958da20b9604dc1e00096ea46c871a6115
-MD5sum: 8bf547c1466d9532e8acff31776ed70d
+Filename: pool/main/p/php-lvgl/php8.6-zts-lvgl_0.12.1-1+ubuntu24.04_armhf.deb
+Size: 455872
+SHA256: 5a349421aaad2abc7c1e135389b8c785918f03980e7cce6072bdb788e8ac880b
+SHA1: 5368a7f241673717c65d0cba919492fcbcd2ac9f
+MD5sum: 50d47c3b2a2bd4ad8b6b9ece990a1d69
 Description: 1:1 PHP bindings of LVGL 9.6.0, an embedded graphics library (displays with caller-owned buffers, flush callbacks and partial refresh, the software renderer's draw calls, vector graphics through its internal ThorVG, draw buffers, colors and the canvas widget), compiled into the extension, for PHP 8.6, thread safe (ZTS)
  The lvgl extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
