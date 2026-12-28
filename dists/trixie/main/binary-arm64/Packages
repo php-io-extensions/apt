@@ -232,7 +232,7 @@ Description: 1:1 PHP bindings of GLFW 3.4 for staged windows: monitors and video
 
 Package: php8.4-glslang
 Source: php-glslang
-Version: 0.12.0-1+deb13
+Version: 0.12.1-1+deb13
 Architecture: arm64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 7712
@@ -240,11 +240,11 @@ Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.38), libstdc++6
 Homepage: https://github.com/php-io-extensions/glslang
 Priority: optional
 Section: php
-Filename: pool/main/p/php-glslang/php8.4-glslang_0.12.0-1+deb13_arm64.deb
-Size: 2003760
-SHA256: 25ccf85e64850c07423de284f7695b9110bac9e105d5ab273b7187566b2af7af
-SHA1: 0c5723659cb4d973668e238b54d8c9718dbf6629
-MD5sum: 173c8da4ff219e99ac7ec399ef4e4eee
+Filename: pool/main/p/php-glslang/php8.4-glslang_0.12.1-1+deb13_arm64.deb
+Size: 2001228
+SHA256: 539cfc47fc0efa84bfb82f4eaddb348377d32dfee921b2ae95581be28fe5b8e2
+SHA1: 486391d7d1eb0d20acf9ef61a8170a78ac6c2cc8
+MD5sum: 9c63b97f466758ee2d8c217e5f4ac728
 Description: 1:1 PHP bindings of glslang's C API: GLSL and HLSL compiled to SPIR-V, for PHP 8.4
  The glslang extension, compiled for PHP 8.4 and enabled on install.
 
@@ -775,7 +775,7 @@ Description: 1:1 PHP bindings of GLFW 3.4 for staged windows: monitors and video
 
 Package: php8.4-zts-glslang
 Source: php-glslang
-Version: 0.12.0-1+deb13
+Version: 0.12.1-1+deb13
 Architecture: arm64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 7647
@@ -783,11 +783,11 @@ Depends: phpapi-20240924-zts, libc6 (>= 2.38), libstdc++6 (>= 13.1)
 Homepage: https://github.com/php-io-extensions/glslang
 Priority: optional
 Section: php
-Filename: pool/main/p/php-glslang/php8.4-zts-glslang_0.12.0-1+deb13_arm64.deb
-Size: 2001716
-SHA256: 62af446cabee9b6a7fabb9cc750638df1c315ef5cf615d69fa7d0cd03a4cb703
-SHA1: dab4309d831756919188ecd7fc72631de8635692
-MD5sum: 8e522c0e54164edb6f58d61869154e2c
+Filename: pool/main/p/php-glslang/php8.4-zts-glslang_0.12.1-1+deb13_arm64.deb
+Size: 2004104
+SHA256: 30f7415d7f52e0e319a086133caf9c3f784c3b73dc89ec1484b75272184dc707
+SHA1: 04e8b52c057644f7f09990a92316f0cee40f5e41
+MD5sum: a90aefa3eeafd479f54d481133717019
 Description: 1:1 PHP bindings of glslang's C API: GLSL and HLSL compiled to SPIR-V, for PHP 8.4, thread safe (ZTS)
  The glslang extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
@@ -1295,7 +1295,7 @@ Description: 1:1 PHP bindings of GLFW 3.4 for staged windows: monitors and video
 
 Package: php8.5-glslang
 Source: php-glslang
-Version: 0.12.0-1+deb13
+Version: 0.12.1-1+deb13
 Architecture: arm64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 7712
@@ -1303,11 +1303,11 @@ Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.38), libstdc++6
 Homepage: https://github.com/php-io-extensions/glslang
 Priority: optional
 Section: php
-Filename: pool/main/p/php-glslang/php8.5-glslang_0.12.0-1+deb13_arm64.deb
-Size: 2001748
-SHA256: 21d73a2b0a36fd3cd0da92ac84203a91944f74191f5cb8758b8aa9be928f9795
-SHA1: 77204ea167290ee5d3f63e07636b8c5239c3790c
-MD5sum: a8ade9f4f34a33e3de6bae8220b13219
+Filename: pool/main/p/php-glslang/php8.5-glslang_0.12.1-1+deb13_arm64.deb
+Size: 2001580
+SHA256: fa2fcbacbb50e86705e8609dad587795d99fafa659602871626970057796881a
+SHA1: 5921585637dfe472f65100fe37981000ddd500b5
+MD5sum: 017ea62ff721859cf41fa69981ae0d79
 Description: 1:1 PHP bindings of glslang's C API: GLSL and HLSL compiled to SPIR-V, for PHP 8.5
  The glslang extension, compiled for PHP 8.5 and enabled on install.
 
@@ -1838,7 +1838,7 @@ Description: 1:1 PHP bindings of GLFW 3.4 for staged windows: monitors and video
 
 Package: php8.5-zts-glslang
 Source: php-glslang
-Version: 0.12.0-1+deb13
+Version: 0.12.1-1+deb13
 Architecture: arm64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 7711
@@ -1846,11 +1846,11 @@ Depends: phpapi-20250925-zts, libc6 (>= 2.38), libstdc++6 (>= 13.1)
 Homepage: https://github.com/php-io-extensions/glslang
 Priority: optional
 Section: php
-Filename: pool/main/p/php-glslang/php8.5-zts-glslang_0.12.0-1+deb13_arm64.deb
-Size: 2004224
-SHA256: e2645d6f8eac8f2b3663391cd68aa72206c6ca6a5dd563d0ea8b61f312bc40ff
-SHA1: 29cac0b883e9ac8b11cbcc0c95d5e04c743583ee
-MD5sum: e776cb63c310fc26160039688d10cac7
+Filename: pool/main/p/php-glslang/php8.5-zts-glslang_0.12.1-1+deb13_arm64.deb
+Size: 2001516
+SHA256: 8623485ad74bc80edf4d6ba575f37fe7f9b351865522802ecd735905937fddde
+SHA1: 7963b3a84faaad4950dcb40e168303a9d10c3e2b
+MD5sum: 3a11fbd2043695385c29b6b33faaf9ac
 Description: 1:1 PHP bindings of glslang's C API: GLSL and HLSL compiled to SPIR-V, for PHP 8.5, thread safe (ZTS)
  The glslang extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
@@ -2358,7 +2358,7 @@ Description: 1:1 PHP bindings of GLFW 3.4 for staged windows: monitors and video
 
 Package: php8.6-glslang
 Source: php-glslang
-Version: 0.12.0-1+deb13
+Version: 0.12.1-1+deb13
 Architecture: arm64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 7648
@@ -2366,11 +2366,11 @@ Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.38), libstdc++6
 Homepage: https://github.com/php-io-extensions/glslang
 Priority: optional
 Section: php
-Filename: pool/main/p/php-glslang/php8.6-glslang_0.12.0-1+deb13_arm64.deb
-Size: 2000540
-SHA256: b36bc0ac75b983d4d71065ca57a76f400a6b2fe557a46f57cba309acc4fb8ba3
-SHA1: 6dbdd56dada54c865c554ca446e79b26db51aa90
-MD5sum: 8c80b0fb464558b7b793cc2c4198517a
+Filename: pool/main/p/php-glslang/php8.6-glslang_0.12.1-1+deb13_arm64.deb
+Size: 2000984
+SHA256: 096387c15ece850f2bebd90ee2ed8813713d980b47c604bcae9a10a8393fd2ea
+SHA1: 83e5a9c954a86cc6b785a383cc23215710b07abe
+MD5sum: d1b9d0ecb66719cdd63e35b511fa7d74
 Description: 1:1 PHP bindings of glslang's C API: GLSL and HLSL compiled to SPIR-V, for PHP 8.6
  The glslang extension, compiled for PHP 8.6 and enabled on install.
 
@@ -2901,7 +2901,7 @@ Description: 1:1 PHP bindings of GLFW 3.4 for staged windows: monitors and video
 
 Package: php8.6-zts-glslang
 Source: php-glslang
-Version: 0.12.0-1+deb13
+Version: 0.12.1-1+deb13
 Architecture: arm64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 7711
@@ -2909,11 +2909,11 @@ Depends: phpapi-20261112-zts, libc6 (>= 2.38), libstdc++6 (>= 13.1)
 Homepage: https://github.com/php-io-extensions/glslang
 Priority: optional
 Section: php
-Filename: pool/main/p/php-glslang/php8.6-zts-glslang_0.12.0-1+deb13_arm64.deb
-Size: 2004380
-SHA256: 9ff33e0d575365b56090dacd1a168501f459d7d1cc42164ff18e0ddb105c50e2
-SHA1: ff7d13b0c7b83e52827e3895d33ecd088473c204
-MD5sum: 08855334ff449c8ce5dadc363b307e19
+Filename: pool/main/p/php-glslang/php8.6-zts-glslang_0.12.1-1+deb13_arm64.deb
+Size: 2001420
+SHA256: 5362c7faeede29008cb3dd5e9d9271958cb53438d09cdf440cb3858ef4ea51e0
+SHA1: 49a6db42a73542de8c3a87bcd1f694c8a7c7c255
+MD5sum: 60bb91c20abecf8c925c95ef18e286c4
 Description: 1:1 PHP bindings of glslang's C API: GLSL and HLSL compiled to SPIR-V, for PHP 8.6, thread safe (ZTS)
  The glslang extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
