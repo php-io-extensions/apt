@@ -315,7 +315,7 @@ Description: PHP bindings of libftdi1: FTDI USB devices, MPSSE, async transfers 
 
 Package: php8.4-glfw
 Source: php-glfw
-Version: 0.12.0-1+ubuntu24.04
+Version: 0.12.1-1+ubuntu24.04
 Architecture: arm64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 217
@@ -323,11 +323,11 @@ Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.17), libglfw3 (
 Homepage: https://github.com/php-io-extensions/glfw
 Priority: optional
 Section: php
-Filename: pool/main/p/php-glfw/php8.4-glfw_0.12.0-1+ubuntu24.04_arm64.deb
-Size: 39852
-SHA256: 160d9aa8ca2a78acff7a1866327fdf1e16073fd452ff5e15359042b55f131b10
-SHA1: b960aeb8e99f5b139c222a94330ee45a3b8cf3ea
-MD5sum: 681b50ddb1360ce6e6c6f0f8e52f886a
+Filename: pool/main/p/php-glfw/php8.4-glfw_0.12.1-1+ubuntu24.04_arm64.deb
+Size: 39432
+SHA256: 08d43768ef5430f9bade0344716a1dd30924ec2debc2d4cd2e28a8355b952569
+SHA1: 7c1b3fdc3115e342824c40c51e105daa0df08171
+MD5sum: ea0f9427501ccef8c419f3999f58a919
 Description: 1:1 PHP bindings of GLFW 3.4 for staged windows: monitors and video modes, windows, hints, attributes and callbacks, events, contexts, Vulkan surfaces and native handles, for PHP 8.4
  The glfw extension, compiled for PHP 8.4 and enabled on install.
 
@@ -858,7 +858,7 @@ Description: PHP bindings of libftdi1: FTDI USB devices, MPSSE, async transfers 
 
 Package: php8.4-zts-glfw
 Source: php-glfw
-Version: 0.12.0-1+ubuntu24.04
+Version: 0.12.1-1+ubuntu24.04
 Architecture: arm64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 216
@@ -866,11 +866,11 @@ Depends: phpapi-20240924-zts, libc6 (>= 2.17), libglfw3 (>= 3.4)
 Homepage: https://github.com/php-io-extensions/glfw
 Priority: optional
 Section: php
-Filename: pool/main/p/php-glfw/php8.4-zts-glfw_0.12.0-1+ubuntu24.04_arm64.deb
-Size: 40108
-SHA256: 1162349e93037dd121af5e032a82e459c7c8c273bcb5012151d2d224a349b432
-SHA1: ce1dcf55f2d2aeb600c3ad092f6317260b4eda77
-MD5sum: 366be0a9361b79b6a2c2fd1be8ac3076
+Filename: pool/main/p/php-glfw/php8.4-zts-glfw_0.12.1-1+ubuntu24.04_arm64.deb
+Size: 40398
+SHA256: e725f05837836a1bffc185f062c35e216c85491853b91871f4ec3b52cf5c0239
+SHA1: 3a2b87b5a86cf0d5a451dca077286ec4189183f5
+MD5sum: fca0ac5c4be0f42b7a718898a0d7b416
 Description: 1:1 PHP bindings of GLFW 3.4 for staged windows: monitors and video modes, windows, hints, attributes and callbacks, events, contexts, Vulkan surfaces and native handles, for PHP 8.4, thread safe (ZTS)
  The glfw extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
@@ -1378,7 +1378,7 @@ Description: PHP bindings of libftdi1: FTDI USB devices, MPSSE, async transfers 
 
 Package: php8.5-glfw
 Source: php-glfw
-Version: 0.12.0-1+ubuntu24.04
+Version: 0.12.1-1+ubuntu24.04
 Architecture: arm64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 217
@@ -1386,11 +1386,11 @@ Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.17), libglfw3 (
 Homepage: https://github.com/php-io-extensions/glfw
 Priority: optional
 Section: php
-Filename: pool/main/p/php-glfw/php8.5-glfw_0.12.0-1+ubuntu24.04_arm64.deb
-Size: 39834
-SHA256: a544b47ab9007c0042880afb1d7060fcf807cbba045274a05c688d254cf12d74
-SHA1: 869ceb2c3cf38f9b48e19ab6d2ae99fcef032d61
-MD5sum: 58b5a5bd2eb9046f8e4fd38bcf266fb8
+Filename: pool/main/p/php-glfw/php8.5-glfw_0.12.1-1+ubuntu24.04_arm64.deb
+Size: 39686
+SHA256: 7c56ae579595b9651900587ca7479613eeb3e98ada29a4cc304c90a250f2bb7b
+SHA1: 425a0d669ea504a0d60a1ecae3a90453409bc4b4
+MD5sum: 88f22eaf3f59c2171edbb7bb79ced280
 Description: 1:1 PHP bindings of GLFW 3.4 for staged windows: monitors and video modes, windows, hints, attributes and callbacks, events, contexts, Vulkan surfaces and native handles, for PHP 8.5
  The glfw extension, compiled for PHP 8.5 and enabled on install.
 
@@ -1921,7 +1921,7 @@ Description: PHP bindings of libftdi1: FTDI USB devices, MPSSE, async transfers 
 
 Package: php8.5-zts-glfw
 Source: php-glfw
-Version: 0.12.0-1+ubuntu24.04
+Version: 0.12.1-1+ubuntu24.04
 Architecture: arm64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 216
@@ -1929,11 +1929,11 @@ Depends: phpapi-20250925-zts, libc6 (>= 2.17), libglfw3 (>= 3.4)
 Homepage: https://github.com/php-io-extensions/glfw
 Priority: optional
 Section: php
-Filename: pool/main/p/php-glfw/php8.5-zts-glfw_0.12.0-1+ubuntu24.04_arm64.deb
-Size: 40066
-SHA256: 3879ccfa88fccc4f363df7c673c2d85a17fa10c9daae5aacac89eefa709f8050
-SHA1: d5f751816a7fd5c630a40289e089ef2107184cf7
-MD5sum: 91c7bb06d32786f253b726f07671e619
+Filename: pool/main/p/php-glfw/php8.5-zts-glfw_0.12.1-1+ubuntu24.04_arm64.deb
+Size: 40048
+SHA256: b189fe62905070a7846d8a3819970f4d9ea5c4a62afe898edc80fec0b44eb148
+SHA1: 8c24e221f072fbbd03776e09cff1cd78ff8d39b3
+MD5sum: 49923d22e4f4c309178b84f35c9be449
 Description: 1:1 PHP bindings of GLFW 3.4 for staged windows: monitors and video modes, windows, hints, attributes and callbacks, events, contexts, Vulkan surfaces and native handles, for PHP 8.5, thread safe (ZTS)
  The glfw extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
@@ -2441,7 +2441,7 @@ Description: PHP bindings of libftdi1: FTDI USB devices, MPSSE, async transfers 
 
 Package: php8.6-glfw
 Source: php-glfw
-Version: 0.12.0-1+ubuntu24.04
+Version: 0.12.1-1+ubuntu24.04
 Architecture: arm64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 217
@@ -2449,11 +2449,11 @@ Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.17), libglfw3 (
 Homepage: https://github.com/php-io-extensions/glfw
 Priority: optional
 Section: php
-Filename: pool/main/p/php-glfw/php8.6-glfw_0.12.0-1+ubuntu24.04_arm64.deb
-Size: 40582
-SHA256: 397b7d689e74025f6f51ab2edcdf27a4ab74fd5e796087e93affd05cb45c05ac
-SHA1: e366218180c870702aac2fe90c89b116447d171f
-MD5sum: 062a6cb943012af5b7451346fc33c13f
+Filename: pool/main/p/php-glfw/php8.6-glfw_0.12.1-1+ubuntu24.04_arm64.deb
+Size: 40434
+SHA256: 6c737a8b3a6c223af6cdab7834644ee7df02d32552971071e0a29d74e1bf86fd
+SHA1: 8b9d4dfc08a985690bd41e07a2e9557af50202c7
+MD5sum: 718ecc92ad114d2ecdb68bc4592ee21e
 Description: 1:1 PHP bindings of GLFW 3.4 for staged windows: monitors and video modes, windows, hints, attributes and callbacks, events, contexts, Vulkan surfaces and native handles, for PHP 8.6
  The glfw extension, compiled for PHP 8.6 and enabled on install.
 
@@ -2984,7 +2984,7 @@ Description: PHP bindings of libftdi1: FTDI USB devices, MPSSE, async transfers 
 
 Package: php8.6-zts-glfw
 Source: php-glfw
-Version: 0.12.0-1+ubuntu24.04
+Version: 0.12.1-1+ubuntu24.04
 Architecture: arm64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 216
@@ -2992,11 +2992,11 @@ Depends: phpapi-20261112-zts, libc6 (>= 2.17), libglfw3 (>= 3.4)
 Homepage: https://github.com/php-io-extensions/glfw
 Priority: optional
 Section: php
-Filename: pool/main/p/php-glfw/php8.6-zts-glfw_0.12.0-1+ubuntu24.04_arm64.deb
-Size: 40246
-SHA256: ab41f1acbb4308c8ca55f2010a8e29eeb3b4795deeb705e51bc8def72fa35117
-SHA1: 1ef830558a24b732955c3b446cae370b6655d680
-MD5sum: f4d485a87c73d0607a6f9494473f7513
+Filename: pool/main/p/php-glfw/php8.6-zts-glfw_0.12.1-1+ubuntu24.04_arm64.deb
+Size: 40154
+SHA256: 7a4f89e539526d9e01f81f0a34a55a71171198bd586d92434deb4a02614e5138
+SHA1: 843c2539a58a469279741de1b20f56785eb66528
+MD5sum: 1fbb90c2335d1c3d51f25307f23f0f9c
 Description: 1:1 PHP bindings of GLFW 3.4 for staged windows: monitors and video modes, windows, hints, attributes and callbacks, events, contexts, Vulkan surfaces and native handles, for PHP 8.6, thread safe (ZTS)
  The glfw extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
