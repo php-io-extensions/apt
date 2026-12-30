@@ -7,7 +7,7 @@
 [![Releases](https://img.shields.io/badge/releases-Debian_13_|_Ubuntu_24.04_|_Ubuntu_26.04-a80030?style=flat-square&logo=debian&logoColor=white)](releases)
 [![CPUs](https://img.shields.io/badge/CPUs-amd64_|_arm64_|_armhf-blue?style=flat-square)](#what-is-published)
 [![PHP](https://img.shields.io/badge/PHP-8.4_|_8.5_|_8.6-777bb4?style=flat-square&logo=php&logoColor=white)](php-zts/versions)
-[![Extensions](https://img.shields.io/badge/extensions-26_published-2ea44f?style=flat-square)](#what-is-published)
+[![Extensions](https://img.shields.io/badge/extensions-28_published-2ea44f?style=flat-square)](#what-is-published)
 </div>
 
 Every php-io-extension is a C extension. [PIE](https://github.com/php/pie) installs one by compiling it on the machine it will run on, which means a compiler, the PHP headers and the library's development files on every machine, and another build for every update.
@@ -20,7 +20,7 @@ sudo apt install php8.4-[extension]
 
 The module arrives built, with its `.ini` in place and enabled, and `apt upgrade` brings new versions.
 
-The repository also ships a **thread-safe PHP**. Debian, Ubuntu and packages.sury.org package no ZTS build, and extensions such as `parallel` need one. `php8.4-zts`, `php8.5-zts` and `php8.6-zts` are built here and install beside the system PHP without replacing it. Every extension is published for both.
+The repository also ships a **thread-safe PHP**. Debian, Ubuntu and packages.sury.org package no ZTS build, and extensions such as `parallel` need one. `php8.4-zts`, `php8.5-zts` and `php8.6-zts` are built here and install beside the system PHP without replacing it. All listed extensions except `parallel` are published for both. `parallel` requires ZTS.
 
 ## What is published
 
@@ -28,28 +28,30 @@ The repository also ships a **thread-safe PHP**. Debian, Ubuntu and packages.sur
 |---|---|---|---|---|
 | [epoll](https://github.com/php-io-extensions/epoll) | 0.12.1 | `php8.x-epoll`, `php8.x-zts-epoll` | Linux `epoll(7)` bindings as global PHP functions | Event loops |
 | [multicurl](https://github.com/php-io-extensions/multicurl) | 0.12.0 | `php8.x-multicurl`, `php8.x-zts-multicurl` | libcurl's multi socket API bound 1:1 into PHP on top of ext-curl handles | Networking, event loops |
-| [posi](https://github.com/php-io-extensions/posi) | 0.12.0 | `php8.x-posi`, `php8.x-zts-posi` | POSIX descriptors, paths, processes and termios, with native buffers for `ioctl()` structs | System, hardware |
+| [posi](https://github.com/php-io-extensions/posi) | 0.12.1 | `php8.x-posi`, `php8.x-zts-posi` | POSIX descriptors, paths, processes and termios, with native buffers for `ioctl()` structs | System, hardware |
 | [chardev](https://github.com/php-io-extensions/chardev) | 0.12.0 | `php8.x-chardev`, `php8.x-zts-chardev` | Linux character device requests that have no library, bound 1:1: spidev, i2c-dev, fbdev, dma-heap and dma-buf | Hardware |
 | [gpiod](https://github.com/php-io-extensions/gpiod) | 0.12.0 | `php8.x-gpiod`, `php8.x-zts-gpiod` | libgpiod 2.2 bound 1:1 and compiled in: GPIO lines, their settings and edge events | Hardware |
 | [ftdi](https://github.com/php-io-extensions/ftdi) | 0.12.0 | `php8.x-ftdi`, `php8.x-zts-ftdi` | libftdi1 bound into PHP: FTDI USB devices, MPSSE, async transfers and EEPROM | Hardware |
-| [glslang](https://github.com/php-io-extensions/glslang) | 0.12.0 | `php8.x-glslang`, `php8.x-zts-glslang` | glslang's C API bound 1:1 and compiled in: GLSL and HLSL compiled to SPIR-V | Shaders, GPU |
+| [glslang](https://github.com/php-io-extensions/glslang) | 0.12.1 | `php8.x-glslang`, `php8.x-zts-glslang` | glslang's C API bound 1:1 and compiled in: GLSL and HLSL compiled to SPIR-V | Shaders, GPU |
 | [drm](https://github.com/php-io-extensions/drm) | 0.12.0 | `php8.x-drm`, `php8.x-zts-drm` | libdrm's mode setting bound 1:1: connectors, modes, dumb buffers and framebuffers | Displays, hardware |
 | [evdev](https://github.com/php-io-extensions/evdev) | 0.12.0 | `php8.x-evdev`, `php8.x-zts-evdev` | libevdev bound 1:1: Linux evdev devices and uinput | Input, hardware |
 | [blend2d](https://github.com/php-io-extensions/blend2d) | 0.12.1 | `php8.x-blend2d`, `php8.x-zts-blend2d` | Blend2D 0.22.0's C API bound 1:1 and compiled in: a 2D vector engine with JIT-compiled pipelines, text, image codecs and multi-threaded rendering | 2D graphics |
 | [freetype](https://github.com/php-io-extensions/freetype) | 0.12.0 | `php8.x-freetype`, `php8.x-zts-freetype` | FreeType 2 bound 1:1: faces, sizes, SFNT tables, glyph loading and rendering | Fonts and text |
 | [fontconfig](https://github.com/php-io-extensions/fontconfig) | 0.12.1 | `php8.x-fontconfig`, `php8.x-zts-fontconfig` | fontconfig bound 1:1: configuration, patterns, matching, sorting, listing, charsets, langsets and caches, and the fcfreetype calls when ext-freetype is loaded | Fonts and text |
+| [pango](https://github.com/php-io-extensions/pango) | 0.12.0 | `php8.x-pango`, `php8.x-zts-pango` | Pango bindings for font selection, text layout, glyphs and drawing with PangoCairo | Fonts and text |
 | [pixman](https://github.com/php-io-extensions/pixman) | 0.12.0 | `php8.x-pixman`, `php8.x-zts-pixman` | pixman (0.42.2 or newer) bound 1:1, the pixel-manipulation library under cairo | 2D graphics |
 | [cairo](https://github.com/php-io-extensions/cairo) | 0.12.0 | `php8.x-cairo`, `php8.x-zts-cairo` | cairo (1.18.0 or newer) bound 1:1 | 2D graphics |
-| [lvgl](https://github.com/php-io-extensions/lvgl) | 0.12.0 | `php8.x-lvgl`, `php8.x-zts-lvgl` | LVGL 9.6.0 bound 1:1 and compiled in: displays with caller-owned buffers, the software renderer's draw calls, vector graphics and the canvas widget | UI, 2D graphics |
-| [gtk](https://github.com/php-io-extensions/gtk) | 0.12.0 | `php8.x-gtk`, `php8.x-zts-gtk` | GTK 4 and the GLib main loop it runs on, bound 1:1 as functions and classes named after their C counterparts | UI, windowing |
-| [qt](https://github.com/php-io-extensions/qt) | 0.12.1 | `php8.x-qt`, `php8.x-zts-qt` | Qt 6 bound 1:1 as classes named after their C++ counterparts, with Multimedia and WebEngine | UI, windowing, media |
+| [lvgl](https://github.com/php-io-extensions/lvgl) | 0.12.1 | `php8.x-lvgl`, `php8.x-zts-lvgl` | LVGL 9.6.0 bound 1:1 and compiled in: displays with caller-owned buffers, the software renderer's draw calls, vector graphics and the canvas widget | UI, 2D graphics |
+| [gtk](https://github.com/php-io-extensions/gtk) | 0.12.1 | `php8.x-gtk`, `php8.x-zts-gtk` | GTK 4 and the GLib main loop it runs on, bound 1:1 as functions and classes named after their C counterparts | UI, windowing |
+| [qt](https://github.com/php-io-extensions/qt) | 0.12.2 | `php8.x-qt`, `php8.x-zts-qt` | Qt 6 bound 1:1 as classes named after their C++ counterparts, with Multimedia and WebEngine | UI, windowing, media |
 | [glfw](https://github.com/php-io-extensions/glfw) | 0.12.0 | `php8.x-glfw`, `php8.x-zts-glfw` | GLFW 3.4 bound 1:1: monitors, windows, hints, callbacks, events, contexts, Vulkan surfaces and native handles. On noble it installs `libglfw3` 3.4 from this repository, newer than Ubuntu's | Windowing, input |
-| [open-gl](https://github.com/php-io-extensions/open-gl) | 0.12.0 | `php8.x-opengl`, `php8.x-zts-opengl` | The OpenGL 4.1 core / OpenGL ES 3 calls both dialects share, bound 1:1, with EGL on Linux | GPU, 3D graphics |
+| [opengl](https://github.com/php-io-extensions/opengl) | 0.12.0 | `php8.x-opengl`, `php8.x-zts-opengl` | The OpenGL 4.1 core / OpenGL ES 3 calls both dialects share, bound 1:1, with EGL on Linux | GPU, 3D graphics |
 | [vulkan](https://github.com/php-io-extensions/vulkan) | 0.12.0 | `php8.x-vulkan`, `php8.x-zts-vulkan` | Vulkan bound 1:1: devices, memory, pipelines, commands, swapchains and the Linux dmabuf export | GPU, 3D graphics |
 | [spirv-cross](https://github.com/php-io-extensions/spirv-cross) | 0.12.0 | `php8.x-spirv-cross`, `php8.x-zts-spirv-cross` | SPIRV-Cross's C API bound 1:1: SPIR-V reflected and cross-compiled to MSL, GLSL and HLSL | Shaders, GPU |
 | [gstreamer](https://github.com/php-io-extensions/gstreamer) | 0.12.0 | `php8.x-gstreamer`, `php8.x-zts-gstreamer` | GStreamer 1.24 bound 1:1: core, app, video, audio and pbutils. Installs the base and good plugins with it | Audio, video |
 | [miniaudio](https://github.com/php-io-extensions/miniaudio) | 0.12.0 | `php8.x-miniaudio`, `php8.x-zts-miniaudio` | miniaudio 0.11.26 bound 1:1 and compiled in, over ALSA, PulseAudio and JACK | Audio |
 | [box2d](https://github.com/php-io-extensions/box2d) | 0.12.0 | `php8.x-box2d`, `php8.x-zts-box2d` | Box2D 3.3.0 bound 1:1 and compiled in | Physics |
+| [box3d](https://github.com/php-io-extensions/box3d) | 0.12.0 | `php8.x-box3d`, `php8.x-zts-box3d` | Box3D 0.2.0 bindings with the library compiled into the extension | Physics |
 | [yuv](https://github.com/php-io-extensions/yuv) | 0.12.0 | `php8.x-yuv`, `php8.x-zts-yuv` | libyuv bound 1:1, plane pointers as integer addresses. On noble it installs `libyuv0` from this repository, newer than Ubuntu's | Video |
 | [parallel](https://github.com/krakjoe/parallel) | 1.2.16 | `php8.x-zts-parallel` | Threads for PHP, by Joe Watkins. Built from its own repository, and for the thread-safe PHP only, which it requires | Concurrency |
 
@@ -193,9 +195,9 @@ Every build of `php8.4-zts` compiles and loads an extension this way before its 
 ## How a package gets here
 
 1. A version tag is pushed in an extension's repository, which asks this repository to build that tag.
-2. One build runs per release, PHP series and CPU: 27 with three of each. `amd64` builds run on x86 machines; `arm64` and `armhf` run on `arm64` machines, `armhf` under an emulator only where the CPU does not run 32-bit ARM code itself.
-3. Each build compiles the extension twice in a clean image of the release, against the system PHP and against the thread-safe PHP.
-4. The two packages are installed into a second clean image. Each PHP has to report the extension loaded with nothing else done, and then the extension's own Pest suite has to pass on both.
+2. Nine build jobs run in parallel, one for each combination of release and CPU. `amd64` builds run on x86 machines; `arm64` and `armhf` run on `arm64` machines, `armhf` under an emulator only where the CPU does not run 32-bit ARM code itself.
+3. Each job builds the PHP series in [`php-zts/versions`](php-zts/versions) in order. For each series it builds the extension in a clean image against thread-safe PHP and, when available, the system PHP.
+4. For each series, the job installs the resulting packages in a second clean image, checks that the extension loads automatically and runs the extension’s test suite on each built variant. If a series fails, the job tries the remaining series before reporting failure. Each successful job uploads one artifact containing all its packages.
 5. Only if every build passed, the new packages join the published ones, the lists are signed, the packages are installed once more from the signed repository itself, and the result is pushed.
 
 A failure anywhere stops the release. Nothing of it is published.

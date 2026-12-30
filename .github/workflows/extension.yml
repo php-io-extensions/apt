@@ -27,7 +27,6 @@ jobs:
     name: Plan
     runs-on: ubuntu-24.04
     outputs:
-      series: ${{ steps.read.outputs.series }}
       releases: ${{ steps.read.outputs.releases }}
       repository: ${{ steps.read.outputs.repository }}
     steps:
@@ -41,21 +40,19 @@ jobs:
             grep -qx "$release" <<< "$listed" || { echo "$release is not listed in releases" >&2; exit 1; }
           done
           json() { awk '{ printf "%s\"%s\"", (NR > 1 ? "," : ""), $1 }'; }
-          echo "series=[$(json < php-zts/versions)]" >> "$GITHUB_OUTPUT"
           echo "releases=[$(tr ' ' '\n' <<< "${RELEASES:-$listed}" | grep . | json)]" >> "$GITHUB_OUTPUT"
           # An extension kept outside this organization is listed in extensions/upstream with its repository
           upstream="$(awk -v extension="$EXTENSION" '$1 == extension { print $2 }' extensions/upstream)"
           echo "repository=${upstream:-$GITHUB_REPOSITORY_OWNER/$EXTENSION}" >> "$GITHUB_OUTPUT"
 
   build:
-    name: ${{ matrix.release }} PHP ${{ matrix.series }} ${{ matrix.arch }}
+    name: ${{ matrix.release }} ${{ matrix.arch }}
     needs: plan
     runs-on: ${{ matrix.arch == 'amd64' && 'ubuntu-24.04' || 'ubuntu-24.04-arm' }}
     strategy:
       fail-fast: false
       matrix:
         release: ${{ fromJSON(needs.plan.outputs.releases) }}
-        series: ${{ fromJSON(needs.plan.outputs.series) }}
         arch: [amd64, arm64, armhf]
     steps:
       - uses: actions/checkout@v4
@@ -82,11 +79,26 @@ jobs:
           DOCKER_CONTEXT_NAME: default
           EXTENSION_SOURCE: ${{ github.workspace }}/source
           RELEASE: ${{ matrix.release }}
-        run: ./extensions/build.sh "$EXTENSION" "${{ matrix.series }}" "${{ matrix.arch }}"
+          ARCH: ${{ matrix.arch }}
+        run: |
+          versions="$(awk 'NF { print $1 }' php-zts/versions)"
+          [ -n "$versions" ] || { echo "No PHP series listed" >&2; exit 1; }
+          failed=""
+          for series in $versions; do
+            echo "::group::Build and test PHP $series"
+            if ! ./extensions/build.sh "$EXTENSION" "$series" "$ARCH"; then
+              failed="$failed $series"
+            fi
+            echo "::endgroup::"
+          done
+          if [ -n "$failed" ]; then
+            echo "::error::Build or tests failed for PHP$failed"
+            exit 1
+          fi
 
       - uses: actions/upload-artifact@v4
         with:
-          name: packages-${{ matrix.release }}-${{ matrix.series }}-${{ matrix.arch }}
+          name: packages-${{ matrix.release }}-${{ matrix.arch }}
           path: dist/${{ matrix.release }}/*.deb
           if-no-files-found: error
 
