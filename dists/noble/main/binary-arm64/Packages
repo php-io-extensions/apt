@@ -387,7 +387,7 @@ Description: 1:1 PHP bindings of GStreamer 1.24: gstreamer, gstreamer-app, gstre
 
 Package: php8.4-gtk
 Source: php-gtk
-Version: 0.12.1-1+ubuntu24.04
+Version: 0.12.2-1+ubuntu24.04
 Architecture: arm64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 729
@@ -395,11 +395,11 @@ Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.17), libcairo2 
 Homepage: https://github.com/php-io-extensions/gtk
 Priority: optional
 Section: php
-Filename: pool/main/p/php-gtk/php8.4-gtk_0.12.1-1+ubuntu24.04_arm64.deb
-Size: 127280
-SHA256: 5ad4860b665e21a7e9600101c0d0229642d092c7ae676964f727c8c2820b50e2
-SHA1: 32ccf027314e443d83de215b2f4ba46f3e94edaa
-MD5sum: eaddd435f191f054f0155315ab0f0768
+Filename: pool/main/p/php-gtk/php8.4-gtk_0.12.2-1+ubuntu24.04_arm64.deb
+Size: 129104
+SHA256: f2f78a41c5281a5db0a7b7f54a5953145ca0327f82216b4466d45b849bddaf5a
+SHA1: 01d3dadb8114455587dd5174cab01393408dbb14
+MD5sum: 9fc23b390d3cd250535bec414c024ca4
 Description: 1:1 PHP bindings of GTK 4 and the GLib main loop it runs on, as functions and classes named after their C counterparts, for PHP 8.4
  The gtk extension, compiled for PHP 8.4 and enabled on install.
 
@@ -930,7 +930,7 @@ Description: 1:1 PHP bindings of GStreamer 1.24: gstreamer, gstreamer-app, gstre
 
 Package: php8.4-zts-gtk
 Source: php-gtk
-Version: 0.12.1-1+ubuntu24.04
+Version: 0.12.2-1+ubuntu24.04
 Architecture: arm64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 728
@@ -938,11 +938,11 @@ Depends: phpapi-20240924-zts, libc6 (>= 2.17), libcairo2 (>= 1.10.0), libglib2.0
 Homepage: https://github.com/php-io-extensions/gtk
 Priority: optional
 Section: php
-Filename: pool/main/p/php-gtk/php8.4-zts-gtk_0.12.1-1+ubuntu24.04_arm64.deb
-Size: 127466
-SHA256: 10fcf7f208cc622c14cf46d7bb9f833efb8a2c67fc48463882a2ff847d90e245
-SHA1: 25435b6939206261065f8ec65673f6afe8b415c1
-MD5sum: 4f220bddb826d6ef4878bbc770002115
+Filename: pool/main/p/php-gtk/php8.4-zts-gtk_0.12.2-1+ubuntu24.04_arm64.deb
+Size: 128850
+SHA256: f95e4179d5cae44fb2c3ee43d7f0ed8f3a9ec013cb435d7250f7474bdae0abab
+SHA1: 674072580bd1f564ae0157f066f6130faa27973d
+MD5sum: 7af0c0dab74f4aeb1cb4bd834cf632e1
 Description: 1:1 PHP bindings of GTK 4 and the GLib main loop it runs on, as functions and classes named after their C counterparts, for PHP 8.4, thread safe (ZTS)
  The gtk extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
@@ -1450,7 +1450,7 @@ Description: 1:1 PHP bindings of GStreamer 1.24: gstreamer, gstreamer-app, gstre
 
 Package: php8.5-gtk
 Source: php-gtk
-Version: 0.12.1-1+ubuntu24.04
+Version: 0.12.2-1+ubuntu24.04
 Architecture: arm64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 729
@@ -1458,11 +1458,11 @@ Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.17), libcairo2 
 Homepage: https://github.com/php-io-extensions/gtk
 Priority: optional
 Section: php
-Filename: pool/main/p/php-gtk/php8.5-gtk_0.12.1-1+ubuntu24.04_arm64.deb
-Size: 129266
-SHA256: 559061346f7da1da3fd9d75efab45c2f91431ea52433c7c92fa829d9e773117a
-SHA1: 720e6a4cf73c4319980ef40d86d9833782a30b0c
-MD5sum: a58919f4c351013ecaec323be38d833f
+Filename: pool/main/p/php-gtk/php8.5-gtk_0.12.2-1+ubuntu24.04_arm64.deb
+Size: 130444
+SHA256: 9df1d484fa484b52fb485f0d437a383399b2741a0737ea5a4ba60a42092c38b6
+SHA1: 3c89a497a3d860e34332ceba3818a56c82b98282
+MD5sum: 0672e4f85c2a46fcaaa2e54d7ab72289
 Description: 1:1 PHP bindings of GTK 4 and the GLib main loop it runs on, as functions and classes named after their C counterparts, for PHP 8.5
  The gtk extension, compiled for PHP 8.5 and enabled on install.
 
@@ -1993,7 +1993,7 @@ Description: 1:1 PHP bindings of GStreamer 1.24: gstreamer, gstreamer-app, gstre
 
 Package: php8.5-zts-gtk
 Source: php-gtk
-Version: 0.12.1-1+ubuntu24.04
+Version: 0.12.2-1+ubuntu24.04
 Architecture: arm64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 728
@@ -2001,11 +2001,11 @@ Depends: phpapi-20250925-zts, libc6 (>= 2.17), libcairo2 (>= 1.10.0), libglib2.0
 Homepage: https://github.com/php-io-extensions/gtk
 Priority: optional
 Section: php
-Filename: pool/main/p/php-gtk/php8.5-zts-gtk_0.12.1-1+ubuntu24.04_arm64.deb
-Size: 128712
-SHA256: bf15f6122947219a17f949568ca180e75c720b83b25789320047762185f6c532
-SHA1: 3ae1186f6fa6c39e3028194d884288777685ea45
-MD5sum: 3e58ab2754b90ff530465b883646fd54
+Filename: pool/main/p/php-gtk/php8.5-zts-gtk_0.12.2-1+ubuntu24.04_arm64.deb
+Size: 130180
+SHA256: 8bcd06b40bab7f6871247d6fc4b2a7914dbfe8f846da34ce90afcfb9fd74506c
+SHA1: f98eab02805851817501c3ce065210134880fa67
+MD5sum: 7d7e325dc036d4a1e123a551eb1cec1d
 Description: 1:1 PHP bindings of GTK 4 and the GLib main loop it runs on, as functions and classes named after their C counterparts, for PHP 8.5, thread safe (ZTS)
  The gtk extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
@@ -2513,7 +2513,7 @@ Description: 1:1 PHP bindings of GStreamer 1.24: gstreamer, gstreamer-app, gstre
 
 Package: php8.6-gtk
 Source: php-gtk
-Version: 0.12.1-1+ubuntu24.04
+Version: 0.12.2-1+ubuntu24.04
 Architecture: arm64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 729
@@ -2521,11 +2521,11 @@ Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.17), libcairo2 
 Homepage: https://github.com/php-io-extensions/gtk
 Priority: optional
 Section: php
-Filename: pool/main/p/php-gtk/php8.6-gtk_0.12.1-1+ubuntu24.04_arm64.deb
-Size: 130394
-SHA256: db5f29d82cfb1e0f00d9f6095b7548a9e0b43ef3c3369a07df4cfd27d928208f
-SHA1: 98f60315a860f8aaa4b151708d8c529d1f84a50a
-MD5sum: 7bb2d8458cca08b20296ad53c81a0ff3
+Filename: pool/main/p/php-gtk/php8.6-gtk_0.12.2-1+ubuntu24.04_arm64.deb
+Size: 131290
+SHA256: e1d7821547af8d189682b5f91f3d39086cf12ddf9ad8478c4252761a6cebb2a1
+SHA1: 933ce5f9c772e070f864a7c5eaaa5783d7c38132
+MD5sum: 3a602c1c793a93724b848504839ddec2
 Description: 1:1 PHP bindings of GTK 4 and the GLib main loop it runs on, as functions and classes named after their C counterparts, for PHP 8.6
  The gtk extension, compiled for PHP 8.6 and enabled on install.
 
@@ -3056,7 +3056,7 @@ Description: 1:1 PHP bindings of GStreamer 1.24: gstreamer, gstreamer-app, gstre
 
 Package: php8.6-zts-gtk
 Source: php-gtk
-Version: 0.12.1-1+ubuntu24.04
+Version: 0.12.2-1+ubuntu24.04
 Architecture: arm64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 728
@@ -3064,11 +3064,11 @@ Depends: phpapi-20261112-zts, libc6 (>= 2.17), libcairo2 (>= 1.10.0), libglib2.0
 Homepage: https://github.com/php-io-extensions/gtk
 Priority: optional
 Section: php
-Filename: pool/main/p/php-gtk/php8.6-zts-gtk_0.12.1-1+ubuntu24.04_arm64.deb
-Size: 129000
-SHA256: fcf2c6dd975aff0b4b4dd377beb93ca9d6a50deaa1de6047c363c857f449d40d
-SHA1: 4c2406285dd2ac00d49daa48a9153bc5f3d010a6
-MD5sum: a737fc5e6d3eabaac85acc46f2c0a899
+Filename: pool/main/p/php-gtk/php8.6-zts-gtk_0.12.2-1+ubuntu24.04_arm64.deb
+Size: 130418
+SHA256: 7d2e63c12fecea1e23fe1dd5dde7e4cbb748f93623174f794a61309251c0e53d
+SHA1: 1255e56113dc6b9de64b19c056209634dfb510b1
+MD5sum: a6fa16e34a8612f8f5975aaacbcab2b1
 Description: 1:1 PHP bindings of GTK 4 and the GLib main loop it runs on, as functions and classes named after their C counterparts, for PHP 8.6, thread safe (ZTS)
  The gtk extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
