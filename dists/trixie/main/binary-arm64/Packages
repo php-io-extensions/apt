@@ -430,19 +430,19 @@ Description: PHP bindings of POSIX descriptors, paths, processes and termios, wi
 
 Package: php8.4-qt
 Source: php-qt
-Version: 0.12.2-1+deb13
+Version: 0.12.3-1+deb13
 Architecture: arm64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
-Installed-Size: 1177
+Installed-Size: 1241
 Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.17), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.8.2), libqt6multimedia6 (>= 6.6.1), libqt6multimediawidgets6 (>= 6.6.1), libqt6openglwidgets6 (>= 6.1.2), libqt6webenginecore6 (>= 6.6.0), libqt6webenginecore6-bin (>= 6.6.0), libqt6webenginewidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 5)
 Homepage: https://github.com/php-io-extensions/qt
 Priority: optional
 Section: php
-Filename: pool/main/p/php-qt/php8.4-qt_0.12.2-1+deb13_arm64.deb
-Size: 205412
-SHA256: 6025f165a58b23eb6741be2e04c09bad59803d75871b509a8f084ad423282e56
-SHA1: 3702acb7a0d4e44ddbfe25b37d92e85af5dccd7f
-MD5sum: be085639fbdbf95de230700a23b8f428
+Filename: pool/main/p/php-qt/php8.4-qt_0.12.3-1+deb13_arm64.deb
+Size: 210872
+SHA256: a607e3af2075c3f136ffe966ca95370c9bb8e05e4959e24c2ce1054ccb35b226
+SHA1: 35e778590b34068aaf6b4138881216f6804fbebb
+MD5sum: a1363966110902c882eb3c9f31b5806a
 Description: 1:1 PHP bindings of Qt 6 as classes named after their C++ counterparts, for PHP 8.4
  The qt extension, compiled for PHP 8.4 and enabled on install.
 
@@ -991,19 +991,19 @@ Description: PHP bindings of POSIX descriptors, paths, processes and termios, wi
 
 Package: php8.4-zts-qt
 Source: php-qt
-Version: 0.12.2-1+deb13
+Version: 0.12.3-1+deb13
 Architecture: arm64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
-Installed-Size: 1176
+Installed-Size: 1240
 Depends: phpapi-20240924-zts, libc6 (>= 2.17), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.8.2), libqt6multimedia6 (>= 6.6.1), libqt6multimediawidgets6 (>= 6.6.1), libqt6openglwidgets6 (>= 6.1.2), libqt6webenginecore6 (>= 6.6.0), libqt6webenginecore6-bin (>= 6.6.0), libqt6webenginewidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 5)
 Homepage: https://github.com/php-io-extensions/qt
 Priority: optional
 Section: php
-Filename: pool/main/p/php-qt/php8.4-zts-qt_0.12.2-1+deb13_arm64.deb
-Size: 204380
-SHA256: 7cb30a5f450bdc5a77b42417a93f9974dedbf03c7bab6811b2004757e3b6c23e
-SHA1: d20ba92ac7f089e1d07ee4f9c55f3021e0310240
-MD5sum: 20771adfda9e227fe46031a3c69cee4d
+Filename: pool/main/p/php-qt/php8.4-zts-qt_0.12.3-1+deb13_arm64.deb
+Size: 211752
+SHA256: faf4e3eb2eea56d4791e5030147f086c65a526a04f9968b59082759b22ca8048
+SHA1: 6375f31bd9d2f44966ff2f9a662bda657c4ef6f4
+MD5sum: aa1fc6b6317648a1304af024b8aa4f5b
 Description: 1:1 PHP bindings of Qt 6 as classes named after their C++ counterparts, for PHP 8.4, thread safe (ZTS)
  The qt extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
@@ -1493,7 +1493,7 @@ Description: PHP bindings of POSIX descriptors, paths, processes and termios, wi
 
 Package: php8.5-qt
 Source: php-qt
-Version: 0.12.2-1+deb13
+Version: 0.12.3-1+deb13
 Architecture: arm64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 1177
@@ -1501,11 +1501,11 @@ Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.17), libgcc-s1 
 Homepage: https://github.com/php-io-extensions/qt
 Priority: optional
 Section: php
-Filename: pool/main/p/php-qt/php8.5-qt_0.12.2-1+deb13_arm64.deb
-Size: 204132
-SHA256: 41c14de47cb4af3ed6c7e24ac3c015cc7b38bf210fd79f835c3a9e99a8a3eea5
-SHA1: cdeefa341fc03e2adf43e338dde3debf32d3bd9a
-MD5sum: 822a9a0e29e0909e3a2955de97aa7f4d
+Filename: pool/main/p/php-qt/php8.5-qt_0.12.3-1+deb13_arm64.deb
+Size: 211448
+SHA256: f2b48af5cd87fc7adc58a1b53b97ff8e7740673919603a9223b2ff497abb3014
+SHA1: c66eb5c8b412093b1417385ad0656fe89f37547a
+MD5sum: 4c15f321bd4329fd236ed4aacc04402f
 Description: 1:1 PHP bindings of Qt 6 as classes named after their C++ counterparts, for PHP 8.5
  The qt extension, compiled for PHP 8.5 and enabled on install.
 
@@ -2054,7 +2054,7 @@ Description: PHP bindings of POSIX descriptors, paths, processes and termios, wi
 
 Package: php8.5-zts-qt
 Source: php-qt
-Version: 0.12.2-1+deb13
+Version: 0.12.3-1+deb13
 Architecture: arm64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 1176
@@ -2062,11 +2062,11 @@ Depends: phpapi-20250925-zts, libc6 (>= 2.17), libgcc-s1 (>= 3.0), libqt6core6t6
 Homepage: https://github.com/php-io-extensions/qt
 Priority: optional
 Section: php
-Filename: pool/main/p/php-qt/php8.5-zts-qt_0.12.2-1+deb13_arm64.deb
-Size: 204868
-SHA256: bc76881c9b451f2d89535d98395504d521a89038cd9e6d66d29f8dad35096378
-SHA1: 6ea918690070756b9de2e35977b96cc60f6aeb1f
-MD5sum: 2558f3ff6d947ddbf58dc5bdec8e75e9
+Filename: pool/main/p/php-qt/php8.5-zts-qt_0.12.3-1+deb13_arm64.deb
+Size: 210712
+SHA256: 2edb871abd66b6bdee1786eb0a5ee197d8b484988de09d06deabb952a3214b6d
+SHA1: 5bef6f149c20e2bbe14d23ab58738b3d76a414d8
+MD5sum: 13bd0bc475f0d83c2612d5b2650a1069
 Description: 1:1 PHP bindings of Qt 6 as classes named after their C++ counterparts, for PHP 8.5, thread safe (ZTS)
  The qt extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
@@ -2556,19 +2556,19 @@ Description: PHP bindings of POSIX descriptors, paths, processes and termios, wi
 
 Package: php8.6-qt
 Source: php-qt
-Version: 0.12.2-1+deb13
+Version: 0.12.3-1+deb13
 Architecture: arm64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
-Installed-Size: 1177
+Installed-Size: 1241
 Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.17), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.8.2), libqt6multimedia6 (>= 6.6.1), libqt6multimediawidgets6 (>= 6.6.1), libqt6openglwidgets6 (>= 6.1.2), libqt6webenginecore6 (>= 6.6.0), libqt6webenginecore6-bin (>= 6.6.0), libqt6webenginewidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 5)
 Homepage: https://github.com/php-io-extensions/qt
 Priority: optional
 Section: php
-Filename: pool/main/p/php-qt/php8.6-qt_0.12.2-1+deb13_arm64.deb
-Size: 205532
-SHA256: e912508211b22d328c3df156d07cdff722f69c012cddbc4b8498ba761ae6f33c
-SHA1: 19613dda6f38445f319d6d1692d61b0f6f8ca7db
-MD5sum: 03b686f4bcdcf25d937d02f19e422d45
+Filename: pool/main/p/php-qt/php8.6-qt_0.12.3-1+deb13_arm64.deb
+Size: 213688
+SHA256: 72903e1b378c26670bd29de3ed58a903702d7e1254780816f2edaad320fe92b7
+SHA1: 430001b424562b9829432f10b2ea597602dbd634
+MD5sum: 443271c7c451f24661550097ebea0a81
 Description: 1:1 PHP bindings of Qt 6 as classes named after their C++ counterparts, for PHP 8.6
  The qt extension, compiled for PHP 8.6 and enabled on install.
 
@@ -3117,19 +3117,19 @@ Description: PHP bindings of POSIX descriptors, paths, processes and termios, wi
 
 Package: php8.6-zts-qt
 Source: php-qt
-Version: 0.12.2-1+deb13
+Version: 0.12.3-1+deb13
 Architecture: arm64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
-Installed-Size: 1176
+Installed-Size: 1240
 Depends: phpapi-20261112-zts, libc6 (>= 2.17), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.8.2), libqt6multimedia6 (>= 6.6.1), libqt6multimediawidgets6 (>= 6.6.1), libqt6openglwidgets6 (>= 6.1.2), libqt6webenginecore6 (>= 6.6.0), libqt6webenginecore6-bin (>= 6.6.0), libqt6webenginewidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 5)
 Homepage: https://github.com/php-io-extensions/qt
 Priority: optional
 Section: php
-Filename: pool/main/p/php-qt/php8.6-zts-qt_0.12.2-1+deb13_arm64.deb
-Size: 205320
-SHA256: b0b36fa742019b875feabaae8b96ca41d7db8983a353fdfbdec3a7e9fc97466a
-SHA1: 9bc7404ae9d3c330657ac2b956e72abe5c862a61
-MD5sum: 8830b00dbd3e8eac280c69695888d2a0
+Filename: pool/main/p/php-qt/php8.6-zts-qt_0.12.3-1+deb13_arm64.deb
+Size: 213040
+SHA256: 27f6d3ab8afe5287af9a632ca7eb698117aef47d45c5e398015c31458f37cd32
+SHA1: 345c4ec1a584d2763ef07ceb6c00ae922b42662d
+MD5sum: 9f58267fbc4a2cad29c85ec23bc03d7b
 Description: 1:1 PHP bindings of Qt 6 as classes named after their C++ counterparts, for PHP 8.6, thread safe (ZTS)
  The qt extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 

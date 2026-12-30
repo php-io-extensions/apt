@@ -430,19 +430,19 @@ Description: PHP bindings of POSIX descriptors, paths, processes and termios, wi
 
 Package: php8.4-qt
 Source: php-qt
-Version: 0.12.2-1+ubuntu26.04
+Version: 0.12.3-1+ubuntu26.04
 Architecture: amd64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
-Installed-Size: 1113
+Installed-Size: 1149
 Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.14), libgcc-s1 (>= 3.3.1), libqt6core6t64 (>= 6.10.2), libqt6gui6 (>= 6.8.2), libqt6multimedia6 (>= 6.6.1), libqt6multimediawidgets6 (>= 6.6.1), libqt6openglwidgets6 (>= 6.1.2), libqt6webenginecore6 (>= 6.10.2), libqt6webenginecore6-bin (>= 6.10.2), libqt6webenginewidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 5)
 Homepage: https://github.com/php-io-extensions/qt
 Priority: optional
 Section: php
-Filename: pool/main/p/php-qt/php8.4-qt_0.12.2-1+ubuntu26.04_amd64.deb
-Size: 252148
-SHA256: 51dd5e1750e7e0a31ea2842c56253bd0408a53d71fcbce85ea3e35edafb1cd62
-SHA1: 7f6dcea80b65f46e6f2335aeb805ccad409c6cbe
-MD5sum: 4fd6834fc7b6011ef240aed417cd4bd7
+Filename: pool/main/p/php-qt/php8.4-qt_0.12.3-1+ubuntu26.04_amd64.deb
+Size: 260626
+SHA256: 80ccce6ac2a6eb1da9897bcdf38623aa605a2174bba44cb9de12bcf0690211ff
+SHA1: 9e45d7d4abc4f323767fdf4ddd2b9b22c03b19bb
+MD5sum: ab7d9955301993c431e93af300ef3d54
 Description: 1:1 PHP bindings of Qt 6 as classes named after their C++ counterparts, for PHP 8.4
  The qt extension, compiled for PHP 8.4 and enabled on install.
 
@@ -991,19 +991,19 @@ Description: PHP bindings of POSIX descriptors, paths, processes and termios, wi
 
 Package: php8.4-zts-qt
 Source: php-qt
-Version: 0.12.2-1+ubuntu26.04
+Version: 0.12.3-1+ubuntu26.04
 Architecture: amd64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
-Installed-Size: 1112
+Installed-Size: 1148
 Depends: phpapi-20240924-zts, libc6 (>= 2.14), libgcc-s1 (>= 3.3.1), libqt6core6t64 (>= 6.10.2), libqt6gui6 (>= 6.8.2), libqt6multimedia6 (>= 6.6.1), libqt6multimediawidgets6 (>= 6.6.1), libqt6openglwidgets6 (>= 6.1.2), libqt6webenginecore6 (>= 6.10.2), libqt6webenginecore6-bin (>= 6.10.2), libqt6webenginewidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 5)
 Homepage: https://github.com/php-io-extensions/qt
 Priority: optional
 Section: php
-Filename: pool/main/p/php-qt/php8.4-zts-qt_0.12.2-1+ubuntu26.04_amd64.deb
-Size: 252026
-SHA256: e29050041faa79aef59b8e91085e9b88cb876354e35c088d51d220fb724ec2ce
-SHA1: e8b50dc3143defe7d6e17446e015d21345d5c7c6
-MD5sum: 1afba8ffe8941fb7045ff945c205d767
+Filename: pool/main/p/php-qt/php8.4-zts-qt_0.12.3-1+ubuntu26.04_amd64.deb
+Size: 261140
+SHA256: 37467af4c1d447b2614046ddd506e3f55e0a75d28adaa10777ff4d0555530107
+SHA1: f16daf2d8999037e30e76810b5d124e12cc2b0ed
+MD5sum: a06768bee20bac58d2368321b5d1d452
 Description: 1:1 PHP bindings of Qt 6 as classes named after their C++ counterparts, for PHP 8.4, thread safe (ZTS)
  The qt extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
@@ -1493,19 +1493,19 @@ Description: PHP bindings of POSIX descriptors, paths, processes and termios, wi
 
 Package: php8.5-qt
 Source: php-qt
-Version: 0.12.2-1+ubuntu26.04
+Version: 0.12.3-1+ubuntu26.04
 Architecture: amd64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
-Installed-Size: 1113
+Installed-Size: 1149
 Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.14), libgcc-s1 (>= 3.3.1), libqt6core6t64 (>= 6.10.2), libqt6gui6 (>= 6.8.2), libqt6multimedia6 (>= 6.6.1), libqt6multimediawidgets6 (>= 6.6.1), libqt6openglwidgets6 (>= 6.1.2), libqt6webenginecore6 (>= 6.10.2), libqt6webenginecore6-bin (>= 6.10.2), libqt6webenginewidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 5)
 Homepage: https://github.com/php-io-extensions/qt
 Priority: optional
 Section: php
-Filename: pool/main/p/php-qt/php8.5-qt_0.12.2-1+ubuntu26.04_amd64.deb
-Size: 252152
-SHA256: b75c58c2407507f9dbe2a4fbe6bcad721ee6fbb989b19e38ce0574e315f98072
-SHA1: c8ac887305878f6b5775c74f94d5234923df4226
-MD5sum: ab569b3e7bb425e5eab514210cd6ec9a
+Filename: pool/main/p/php-qt/php8.5-qt_0.12.3-1+ubuntu26.04_amd64.deb
+Size: 260634
+SHA256: dc6ab83e644923745c4eb6ebab715b02302d19147ebfa85bad04f7fff6edd686
+SHA1: 451328f97d2dba98f70b8cf5ee4337435f3bfefc
+MD5sum: 0bca80138177103bfab1b29d4cfeda88
 Description: 1:1 PHP bindings of Qt 6 as classes named after their C++ counterparts, for PHP 8.5
  The qt extension, compiled for PHP 8.5 and enabled on install.
 
@@ -2054,19 +2054,19 @@ Description: PHP bindings of POSIX descriptors, paths, processes and termios, wi
 
 Package: php8.5-zts-qt
 Source: php-qt
-Version: 0.12.2-1+ubuntu26.04
+Version: 0.12.3-1+ubuntu26.04
 Architecture: amd64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
-Installed-Size: 1112
+Installed-Size: 1148
 Depends: phpapi-20250925-zts, libc6 (>= 2.14), libgcc-s1 (>= 3.3.1), libqt6core6t64 (>= 6.10.2), libqt6gui6 (>= 6.8.2), libqt6multimedia6 (>= 6.6.1), libqt6multimediawidgets6 (>= 6.6.1), libqt6openglwidgets6 (>= 6.1.2), libqt6webenginecore6 (>= 6.10.2), libqt6webenginecore6-bin (>= 6.10.2), libqt6webenginewidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 5)
 Homepage: https://github.com/php-io-extensions/qt
 Priority: optional
 Section: php
-Filename: pool/main/p/php-qt/php8.5-zts-qt_0.12.2-1+ubuntu26.04_amd64.deb
-Size: 251758
-SHA256: a15c6409234d6fdc6ec7e4c93de4895444dd476498565a13f9d11842ada378f6
-SHA1: 8bbf394a7303f0976d5a2922ea82ac8ecc9908cd
-MD5sum: 400b3e39a042d03a9bf7411ea01dad8d
+Filename: pool/main/p/php-qt/php8.5-zts-qt_0.12.3-1+ubuntu26.04_amd64.deb
+Size: 261148
+SHA256: 40b9d5d92aea6c0e1128fe593c4e22cb46b68b971e8ea1e29d63f03c53f12e40
+SHA1: 20d834d4e099a8771b5059d9062fef8b62de833c
+MD5sum: 47356f9f250247b6f30fc76e4bfb2586
 Description: 1:1 PHP bindings of Qt 6 as classes named after their C++ counterparts, for PHP 8.5, thread safe (ZTS)
  The qt extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
@@ -2556,19 +2556,19 @@ Description: PHP bindings of POSIX descriptors, paths, processes and termios, wi
 
 Package: php8.6-qt
 Source: php-qt
-Version: 0.12.2-1+ubuntu26.04
+Version: 0.12.3-1+ubuntu26.04
 Architecture: amd64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
-Installed-Size: 1125
+Installed-Size: 1165
 Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.14), libgcc-s1 (>= 3.3.1), libqt6core6t64 (>= 6.10.2), libqt6gui6 (>= 6.8.2), libqt6multimedia6 (>= 6.6.1), libqt6multimediawidgets6 (>= 6.6.1), libqt6openglwidgets6 (>= 6.1.2), libqt6webenginecore6 (>= 6.10.2), libqt6webenginecore6-bin (>= 6.10.2), libqt6webenginewidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 5)
 Homepage: https://github.com/php-io-extensions/qt
 Priority: optional
 Section: php
-Filename: pool/main/p/php-qt/php8.6-qt_0.12.2-1+ubuntu26.04_amd64.deb
-Size: 253854
-SHA256: 47ccdb0c1850b6738a1e231ed188f13cfe598edc7ad2ab919794f4a67344b9ac
-SHA1: abd3ae221633c062028ef3b051b0aaa5d96757f9
-MD5sum: 0dce522e49d9e8423ecc5765b96c8865
+Filename: pool/main/p/php-qt/php8.6-qt_0.12.3-1+ubuntu26.04_amd64.deb
+Size: 262172
+SHA256: f4c1ef9c2959dd47dba457cd561ca27700f1919115f4317858c15017da00aec6
+SHA1: 1089f2f09acbcfd7a42b9813c2a20dd807cac9ae
+MD5sum: 9d58c810de721f1e3764b9b02b275163
 Description: 1:1 PHP bindings of Qt 6 as classes named after their C++ counterparts, for PHP 8.6
  The qt extension, compiled for PHP 8.6 and enabled on install.
 
@@ -3117,19 +3117,19 @@ Description: PHP bindings of POSIX descriptors, paths, processes and termios, wi
 
 Package: php8.6-zts-qt
 Source: php-qt
-Version: 0.12.2-1+ubuntu26.04
+Version: 0.12.3-1+ubuntu26.04
 Architecture: amd64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
-Installed-Size: 1124
+Installed-Size: 1164
 Depends: phpapi-20261112-zts, libc6 (>= 2.14), libgcc-s1 (>= 3.3.1), libqt6core6t64 (>= 6.10.2), libqt6gui6 (>= 6.8.2), libqt6multimedia6 (>= 6.6.1), libqt6multimediawidgets6 (>= 6.6.1), libqt6openglwidgets6 (>= 6.1.2), libqt6webenginecore6 (>= 6.10.2), libqt6webenginecore6-bin (>= 6.10.2), libqt6webenginewidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 5)
 Homepage: https://github.com/php-io-extensions/qt
 Priority: optional
 Section: php
-Filename: pool/main/p/php-qt/php8.6-zts-qt_0.12.2-1+ubuntu26.04_amd64.deb
-Size: 254046
-SHA256: db8fb9d5eaac1941d118be6d06321561d0237d75228c09089599f2d9159c23e2
-SHA1: e60a90f5b5a9939db93fdc8ac602501ccf814b0a
-MD5sum: 05c82f36ef85d7bcfafc624f9cace211
+Filename: pool/main/p/php-qt/php8.6-zts-qt_0.12.3-1+ubuntu26.04_amd64.deb
+Size: 261976
+SHA256: 0ff90cea3e7fc9647895c8007f23831353d13fc5656d4e76dbbf33019bf9beb6
+SHA1: c95856fe2b97e4cc556079db867e9f9fe910ae6c
+MD5sum: b740d24af8e35a409bc47e422b92f6f7
 Description: 1:1 PHP bindings of Qt 6 as classes named after their C++ counterparts, for PHP 8.6, thread safe (ZTS)
  The qt extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
