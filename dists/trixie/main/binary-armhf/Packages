@@ -36,7 +36,7 @@ Description: 1:1 PHP bindings of Box2D 3.3.0, with the library compiled into the
 
 Package: php8.4-box3d
 Source: php-box3d
-Version: 0.12.0-1+deb13
+Version: 0.12.1-1+deb13
 Architecture: armhf
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 1624
@@ -44,11 +44,11 @@ Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.38)
 Homepage: https://github.com/php-io-extensions/box3d
 Priority: optional
 Section: php
-Filename: pool/main/p/php-box3d/php8.4-box3d_0.12.0-1+deb13_armhf.deb
-Size: 636860
-SHA256: 70182c2cf9b5df8ee48d1a8fa42e44077585a304c83bf8e4fd0c0b8f309d6199
-SHA1: 5ca224bd7ea1d612b6a07b02a809ae75590b2d4a
-MD5sum: 4bf7ff31277a7be00b4e4bcc7f22c8c7
+Filename: pool/main/p/php-box3d/php8.4-box3d_0.12.1-1+deb13_armhf.deb
+Size: 636960
+SHA256: f127cb8621080b1fdb5a1ac1b67527453da4ccc9cd7bebac118646e05e26636a
+SHA1: e5ea1bdd39f5006c4ffb8e101765d555f92088a5
+MD5sum: 50f76111dae16a8f89f0e98a40eb9e1a
 Description: 1:1 PHP bindings of Box3D main (0.2.0), with the library compiled into the extension, for PHP 8.4
  The box3d extension, compiled for PHP 8.4 and enabled on install.
 
@@ -560,7 +560,7 @@ Description: 1:1 PHP bindings of Box2D 3.3.0, with the library compiled into the
 
 Package: php8.4-zts-box3d
 Source: php-box3d
-Version: 0.12.0-1+deb13
+Version: 0.12.1-1+deb13
 Architecture: armhf
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 1623
@@ -568,11 +568,11 @@ Depends: phpapi-20240924-zts, libc6 (>= 2.38)
 Homepage: https://github.com/php-io-extensions/box3d
 Priority: optional
 Section: php
-Filename: pool/main/p/php-box3d/php8.4-zts-box3d_0.12.0-1+deb13_armhf.deb
-Size: 637092
-SHA256: f37ef48ad2bc07a6a2d1051438d40b3d5c7a11f7df825609c88b8719f42d4b39
-SHA1: d36dee8b173f7cdbc475216a7a9dbc202bb106ba
-MD5sum: 802cb22160fa2c0ec66f0947d5cf1b66
+Filename: pool/main/p/php-box3d/php8.4-zts-box3d_0.12.1-1+deb13_armhf.deb
+Size: 637016
+SHA256: 93e386a5fa37db1e515a49c5591f18b6a32079865052cd9129832453129a4346
+SHA1: 66993ec56780b60ddf2ffb41ef424cfa1d712472
+MD5sum: 17118ed5d432d28cb50e608bf5cf5a4e
 Description: 1:1 PHP bindings of Box3D main (0.2.0), with the library compiled into the extension, for PHP 8.4, thread safe (ZTS)
  The box3d extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
@@ -1099,7 +1099,7 @@ Description: 1:1 PHP bindings of Box2D 3.3.0, with the library compiled into the
 
 Package: php8.5-box3d
 Source: php-box3d
-Version: 0.12.0-1+deb13
+Version: 0.12.1-1+deb13
 Architecture: armhf
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 1624
@@ -1107,11 +1107,11 @@ Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.38)
 Homepage: https://github.com/php-io-extensions/box3d
 Priority: optional
 Section: php
-Filename: pool/main/p/php-box3d/php8.5-box3d_0.12.0-1+deb13_armhf.deb
-Size: 636956
-SHA256: 1167ef231fd21972341c25ec5ee5c590ab5e17cfa9057f41baeeb65777520218
-SHA1: 9db99a5b608796fbcdd21dfbe4e6620f06a6d63b
-MD5sum: d9f2d6955a883e49679150e33b67232a
+Filename: pool/main/p/php-box3d/php8.5-box3d_0.12.1-1+deb13_armhf.deb
+Size: 636968
+SHA256: 23263d498c37f764d290439c6258752fd5493608501487ff616c588201407107
+SHA1: 6588ae51662a53d9298712de02706d753173ecaf
+MD5sum: 2419bb594eb51bc55bdc5a4e0dccfd49
 Description: 1:1 PHP bindings of Box3D main (0.2.0), with the library compiled into the extension, for PHP 8.5
  The box3d extension, compiled for PHP 8.5 and enabled on install.
 
@@ -1623,7 +1623,7 @@ Description: 1:1 PHP bindings of Box2D 3.3.0, with the library compiled into the
 
 Package: php8.5-zts-box3d
 Source: php-box3d
-Version: 0.12.0-1+deb13
+Version: 0.12.1-1+deb13
 Architecture: armhf
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 1623
@@ -1631,11 +1631,11 @@ Depends: phpapi-20250925-zts, libc6 (>= 2.38)
 Homepage: https://github.com/php-io-extensions/box3d
 Priority: optional
 Section: php
-Filename: pool/main/p/php-box3d/php8.5-zts-box3d_0.12.0-1+deb13_armhf.deb
-Size: 637056
-SHA256: 4f8c012cda0d260362325a68b6252ef87d5f82ca747190538ab97543c2cf8900
-SHA1: 0fc4ecce77ac0f242a14adf39e5f46557475d001
-MD5sum: 83953ec14f242022d7dc415515594a59
+Filename: pool/main/p/php-box3d/php8.5-zts-box3d_0.12.1-1+deb13_armhf.deb
+Size: 637060
+SHA256: 1ebcd2de9d91ac10e24aa19464eaeaaffda4c8601303904498d0c4739003ef71
+SHA1: 943a1175405792ffa190ac8b94aa5a5f0e65f05b
+MD5sum: f788453420d86d07e7b78e6c84f60929
 Description: 1:1 PHP bindings of Box3D main (0.2.0), with the library compiled into the extension, for PHP 8.5, thread safe (ZTS)
  The box3d extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
@@ -2162,7 +2162,7 @@ Description: 1:1 PHP bindings of Box2D 3.3.0, with the library compiled into the
 
 Package: php8.6-box3d
 Source: php-box3d
-Version: 0.12.0-1+deb13
+Version: 0.12.1-1+deb13
 Architecture: armhf
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 1624
@@ -2170,11 +2170,11 @@ Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.38)
 Homepage: https://github.com/php-io-extensions/box3d
 Priority: optional
 Section: php
-Filename: pool/main/p/php-box3d/php8.6-box3d_0.12.0-1+deb13_armhf.deb
-Size: 636224
-SHA256: a0a9adf6594bfffc851d02d1012d2e4c394aa66cf2424cb669b5f07576fadb5b
-SHA1: 6fda1762d9d90e9351f23a94ed4ebddca37cf389
-MD5sum: ce232d2e64d2a72c50d8a5f4fec93bdb
+Filename: pool/main/p/php-box3d/php8.6-box3d_0.12.1-1+deb13_armhf.deb
+Size: 636052
+SHA256: 389dde343d708edefbd27689394403a9929dbf71942c35504c60b614fe4cd583
+SHA1: edd066fce1efb2714caebe7e14f14c6df89212d3
+MD5sum: 1a3b76daf465d4e0e181f27727ee15c3
 Description: 1:1 PHP bindings of Box3D main (0.2.0), with the library compiled into the extension, for PHP 8.6
  The box3d extension, compiled for PHP 8.6 and enabled on install.
 
@@ -2686,7 +2686,7 @@ Description: 1:1 PHP bindings of Box2D 3.3.0, with the library compiled into the
 
 Package: php8.6-zts-box3d
 Source: php-box3d
-Version: 0.12.0-1+deb13
+Version: 0.12.1-1+deb13
 Architecture: armhf
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 1623
@@ -2694,11 +2694,11 @@ Depends: phpapi-20261112-zts, libc6 (>= 2.38)
 Homepage: https://github.com/php-io-extensions/box3d
 Priority: optional
 Section: php
-Filename: pool/main/p/php-box3d/php8.6-zts-box3d_0.12.0-1+deb13_armhf.deb
-Size: 635908
-SHA256: 263829fb3675b2774d2f081a179633ec82ac0e3bff56ee94ff48d490c09d62d5
-SHA1: 35f0511c3f694fc8dce50764a5f2e10ec609931a
-MD5sum: 0c94f028387d2c2f18bb3f657da31bb7
+Filename: pool/main/p/php-box3d/php8.6-zts-box3d_0.12.1-1+deb13_armhf.deb
+Size: 635900
+SHA256: 5c39ce3068c3cce1367a9c88b4914028ab3be6d243eb7d45b232f25acea1fbf4
+SHA1: 062b653157992a90bfb7a24e8e67d733c4010550
+MD5sum: fb92b7a365a175c0fab8f27d47b43daa
 Description: 1:1 PHP bindings of Box3D main (0.2.0), with the library compiled into the extension, for PHP 8.6, thread safe (ZTS)
  The box3d extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
