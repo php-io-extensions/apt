@@ -466,19 +466,19 @@ Description: 1:1 PHP bindings of SPIRV-Cross's C API: SPIR-V reflected and cross
 
 Package: php8.4-vulkan
 Source: php-vulkan
-Version: 0.12.0-1+deb13
+Version: 0.12.1-1+deb13
 Architecture: armhf
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 472
-Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.4), libvulkan1 (>= 1.2.131.2)
+Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.34)
 Homepage: https://github.com/php-io-extensions/vulkan
 Priority: optional
 Section: php
-Filename: pool/main/p/php-vulkan/php8.4-vulkan_0.12.0-1+deb13_armhf.deb
-Size: 116812
-SHA256: ba1e567acdcda0c97c7c03624c86b8b46e6c3e523c9e01050411948235d9f207
-SHA1: d2eb4f7db29b02a7bcee4a1fb929bf6e62c01b22
-MD5sum: 5c20658aa5135ffa0b03d994eab67f1e
+Filename: pool/main/p/php-vulkan/php8.4-vulkan_0.12.1-1+deb13_armhf.deb
+Size: 117544
+SHA256: 85d38d1ccc323425ca3ba761c35377f801be58af280ed6d5cb4d760c36367c93
+SHA1: d8ac70a5d3942b47a63211f19bed268fc1f920f3
+MD5sum: 5898a0b58ca29aab942abf9b62346399
 Description: 1:1 PHP bindings of Vulkan: devices, memory, pipelines, commands, swapchains and the Linux dmabuf export, for PHP 8.4
  The vulkan extension, compiled for PHP 8.4 and enabled on install.
 
@@ -1027,19 +1027,19 @@ Description: 1:1 PHP bindings of SPIRV-Cross's C API: SPIR-V reflected and cross
 
 Package: php8.4-zts-vulkan
 Source: php-vulkan
-Version: 0.12.0-1+deb13
+Version: 0.12.1-1+deb13
 Architecture: armhf
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 471
-Depends: phpapi-20240924-zts, libc6 (>= 2.4), libvulkan1 (>= 1.2.131.2)
+Depends: phpapi-20240924-zts, libc6 (>= 2.34)
 Homepage: https://github.com/php-io-extensions/vulkan
 Priority: optional
 Section: php
-Filename: pool/main/p/php-vulkan/php8.4-zts-vulkan_0.12.0-1+deb13_armhf.deb
-Size: 117400
-SHA256: e28d1ec3bbf07e741f6b2c46a6d87e26077fbfe53f1e0d63761bf4d40135c60c
-SHA1: 31ebde9256123ce206078bad5d4c25d912b8fe2d
-MD5sum: cf711defd52ee25b6f76bc51b8443efc
+Filename: pool/main/p/php-vulkan/php8.4-zts-vulkan_0.12.1-1+deb13_armhf.deb
+Size: 117608
+SHA256: 2c576c4360b35e719484685ab0d90f9b55ebe71040bee3b0aab1629b9b00f82e
+SHA1: cd8f32802d7b74c48b7cd3c8f0b15a7689bf49ec
+MD5sum: 40e5d627e27cdfbe75cd66d67c0afcbd
 Description: 1:1 PHP bindings of Vulkan: devices, memory, pipelines, commands, swapchains and the Linux dmabuf export, for PHP 8.4, thread safe (ZTS)
  The vulkan extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
@@ -1529,19 +1529,19 @@ Description: 1:1 PHP bindings of SPIRV-Cross's C API: SPIR-V reflected and cross
 
 Package: php8.5-vulkan
 Source: php-vulkan
-Version: 0.12.0-1+deb13
+Version: 0.12.1-1+deb13
 Architecture: armhf
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 472
-Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.4), libvulkan1 (>= 1.2.131.2)
+Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.34)
 Homepage: https://github.com/php-io-extensions/vulkan
 Priority: optional
 Section: php
-Filename: pool/main/p/php-vulkan/php8.5-vulkan_0.12.0-1+deb13_armhf.deb
-Size: 116776
-SHA256: ed3a60e337fc9dea74b1e83dcd04bd2d68a1a8a61041972ed320184ed23c00e0
-SHA1: b713e7e489c751c23a98577379bea6e5686d861c
-MD5sum: 399f60d6eb3c4b5324b89113251cd3fe
+Filename: pool/main/p/php-vulkan/php8.5-vulkan_0.12.1-1+deb13_armhf.deb
+Size: 117844
+SHA256: 1479d9890817c9eecbd8cf9ddbd671d0bef596d454d8e06e9878a642727b463c
+SHA1: 7fd9c612e485e31276cffe5e71e26d37908ae97e
+MD5sum: 32976fbee7aedc4419f1891b9543ad43
 Description: 1:1 PHP bindings of Vulkan: devices, memory, pipelines, commands, swapchains and the Linux dmabuf export, for PHP 8.5
  The vulkan extension, compiled for PHP 8.5 and enabled on install.
 
@@ -2090,19 +2090,19 @@ Description: 1:1 PHP bindings of SPIRV-Cross's C API: SPIR-V reflected and cross
 
 Package: php8.5-zts-vulkan
 Source: php-vulkan
-Version: 0.12.0-1+deb13
+Version: 0.12.1-1+deb13
 Architecture: armhf
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 471
-Depends: phpapi-20250925-zts, libc6 (>= 2.4), libvulkan1 (>= 1.2.131.2)
+Depends: phpapi-20250925-zts, libc6 (>= 2.34)
 Homepage: https://github.com/php-io-extensions/vulkan
 Priority: optional
 Section: php
-Filename: pool/main/p/php-vulkan/php8.5-zts-vulkan_0.12.0-1+deb13_armhf.deb
-Size: 116892
-SHA256: 09773cedc903e06c6cc25e69d9c0ddcbb807fdbb8ebd4c366ea3f0d71d4543cb
-SHA1: 65c0efcbb5a34e941812357cd318aed1d61d5020
-MD5sum: 30baf5a81b9aae011562b14c2f7afae3
+Filename: pool/main/p/php-vulkan/php8.5-zts-vulkan_0.12.1-1+deb13_armhf.deb
+Size: 117624
+SHA256: 0300c2026052e70f0257a0b6b7cf54ffd817d5917a50b357e081d09098e6d6e9
+SHA1: 0a6efee17f22c4053504841999fb1826ec80b7e2
+MD5sum: dd76ee51242e62959534471727ebb3c4
 Description: 1:1 PHP bindings of Vulkan: devices, memory, pipelines, commands, swapchains and the Linux dmabuf export, for PHP 8.5, thread safe (ZTS)
  The vulkan extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
@@ -2592,19 +2592,19 @@ Description: 1:1 PHP bindings of SPIRV-Cross's C API: SPIR-V reflected and cross
 
 Package: php8.6-vulkan
 Source: php-vulkan
-Version: 0.12.0-1+deb13
+Version: 0.12.1-1+deb13
 Architecture: armhf
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 472
-Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.4), libvulkan1 (>= 1.2.131.2)
+Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.34)
 Homepage: https://github.com/php-io-extensions/vulkan
 Priority: optional
 Section: php
-Filename: pool/main/p/php-vulkan/php8.6-vulkan_0.12.0-1+deb13_armhf.deb
-Size: 116892
-SHA256: 769c368a131e36a42d3c96584f143b754bcffb150562e88f569a9e194dd60db4
-SHA1: 575fda9c26d86defa60ad288eac50aa2ed615a68
-MD5sum: 3c45f3d6cf925c5bb5199bc6420e37e3
+Filename: pool/main/p/php-vulkan/php8.6-vulkan_0.12.1-1+deb13_armhf.deb
+Size: 117592
+SHA256: a878f3565e39ab46a78b55c6098f32011880b66a216b31a901877e584eaf7d74
+SHA1: cd433e064f408b446dfed15574a5177a293487c2
+MD5sum: 84f990f52c28892a39d5911295404979
 Description: 1:1 PHP bindings of Vulkan: devices, memory, pipelines, commands, swapchains and the Linux dmabuf export, for PHP 8.6
  The vulkan extension, compiled for PHP 8.6 and enabled on install.
 
@@ -3153,19 +3153,19 @@ Description: 1:1 PHP bindings of SPIRV-Cross's C API: SPIR-V reflected and cross
 
 Package: php8.6-zts-vulkan
 Source: php-vulkan
-Version: 0.12.0-1+deb13
+Version: 0.12.1-1+deb13
 Architecture: armhf
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 471
-Depends: phpapi-20261112-zts, libc6 (>= 2.4), libvulkan1 (>= 1.2.131.2)
+Depends: phpapi-20261112-zts, libc6 (>= 2.34)
 Homepage: https://github.com/php-io-extensions/vulkan
 Priority: optional
 Section: php
-Filename: pool/main/p/php-vulkan/php8.6-zts-vulkan_0.12.0-1+deb13_armhf.deb
-Size: 116800
-SHA256: 56e3ef550917d3a82ef7b3f124fdba51ae26ce61d5b7479ae2efeedbca856cba
-SHA1: 970e13c6ace9655c2a6e8fda0b755096576f519d
-MD5sum: 64d0ed5e1ac1eba5b4c427b67a754509
+Filename: pool/main/p/php-vulkan/php8.6-zts-vulkan_0.12.1-1+deb13_armhf.deb
+Size: 117320
+SHA256: 9ef6df09c973d15e67f5652a3b758f46420a12ac54dc449e4d16823ab6a36ec6
+SHA1: 26e16cc141fe2173efb27005efca9e3cf88d01a8
+MD5sum: f6cd563a5a7838d33f9e3a67fa879760
 Description: 1:1 PHP bindings of Vulkan: devices, memory, pipelines, commands, swapchains and the Linux dmabuf export, for PHP 8.6, thread safe (ZTS)
  The vulkan extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
