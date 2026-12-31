@@ -376,7 +376,7 @@ Description: 1:1 PHP bindings of the OpenGL 4.1 core / OpenGL ES 3 calls both di
 
 Package: php8.4-pango
 Source: php-pango
-Version: 0.12.0-1+ubuntu26.04
+Version: 0.12.1-1+ubuntu26.04
 Architecture: amd64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 341
@@ -384,11 +384,11 @@ Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.14), libglib2.0
 Homepage: https://github.com/php-io-extensions/pango
 Priority: optional
 Section: php
-Filename: pool/main/p/php-pango/php8.4-pango_0.12.0-1+ubuntu26.04_amd64.deb
-Size: 68204
-SHA256: 4cfe5c802373bee34c1d841a456251aeac909bef66d4ca72b6cc4433f33b8a3b
-SHA1: 12eb8566032a86144558f9beba58c911b1bd7729
-MD5sum: 4fed6c1293ca4511d728942eaeb3dc55
+Filename: pool/main/p/php-pango/php8.4-pango_0.12.1-1+ubuntu26.04_amd64.deb
+Size: 68224
+SHA256: 8f6f890befa88641fb094a945e118df8c99750364ce3efecc81b925927aa1a0a
+SHA1: c7fd6a4375362572fa2962150222084f609f9d3e
+MD5sum: cb015e1336dbfd7e3dca1f227ff1e39b
 Description: 1:1 PHP bindings of Pango: font maps, contexts, fonts, layouts, glyph strings, attributes and pangocairo drawing; cairo, fontconfig and HarfBuzz objects cross as addresses, for PHP 8.4
  The pango extension, compiled for PHP 8.4 and enabled on install.
 
@@ -919,7 +919,7 @@ Description: 1:1 PHP bindings of the OpenGL 4.1 core / OpenGL ES 3 calls both di
 
 Package: php8.4-zts-pango
 Source: php-pango
-Version: 0.12.0-1+ubuntu26.04
+Version: 0.12.1-1+ubuntu26.04
 Architecture: amd64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 344
@@ -927,11 +927,11 @@ Depends: phpapi-20240924-zts, libc6 (>= 2.14), libglib2.0-0t64 (>= 2.12.0), libp
 Homepage: https://github.com/php-io-extensions/pango
 Priority: optional
 Section: php
-Filename: pool/main/p/php-pango/php8.4-zts-pango_0.12.0-1+ubuntu26.04_amd64.deb
+Filename: pool/main/p/php-pango/php8.4-zts-pango_0.12.1-1+ubuntu26.04_amd64.deb
 Size: 68556
-SHA256: 2a6baf25fa6b3931cb60c214ed8d022fff13517c8b0b36c84f5072d6fd9031ca
-SHA1: 0898853fa253bf94a03fbbab33265d7987fa16df
-MD5sum: 3bf28b1ec171f607b05fc86de31307c7
+SHA256: 1c1386b2fd6412fe65dabb008abdff4ccbefeca03a619a5b889428ab0307f2c9
+SHA1: 74b00058c98bc2f3f27915dcf686dd4bde0becf6
+MD5sum: 9df942407a48bfb277b4d1fa027102a8
 Description: 1:1 PHP bindings of Pango: font maps, contexts, fonts, layouts, glyph strings, attributes and pangocairo drawing; cairo, fontconfig and HarfBuzz objects cross as addresses, for PHP 8.4, thread safe (ZTS)
  The pango extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
@@ -1439,7 +1439,7 @@ Description: 1:1 PHP bindings of the OpenGL 4.1 core / OpenGL ES 3 calls both di
 
 Package: php8.5-pango
 Source: php-pango
-Version: 0.12.0-1+ubuntu26.04
+Version: 0.12.1-1+ubuntu26.04
 Architecture: amd64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 341
@@ -1447,11 +1447,11 @@ Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.14), libglib2.0
 Homepage: https://github.com/php-io-extensions/pango
 Priority: optional
 Section: php
-Filename: pool/main/p/php-pango/php8.5-pango_0.12.0-1+ubuntu26.04_amd64.deb
-Size: 68400
-SHA256: 93e6642ba6815b633354cc0a5dcd8793e9c9bb4b0a64c03f2d549ad6e4cc9993
-SHA1: 2a40a69ca195219cd0ff37b208bac39b345149d1
-MD5sum: b66833c83b800069d42fa69d2a9b0869
+Filename: pool/main/p/php-pango/php8.5-pango_0.12.1-1+ubuntu26.04_amd64.deb
+Size: 68160
+SHA256: 58c25e255b1a2def9ca3eec9f6e82a0b1478f17a8dc69c425812f5412def210e
+SHA1: 7ff9edb5a57957f6d57cf249cdcbbb4fe42ac101
+MD5sum: f519680fce45d32c30806cfa680ccf14
 Description: 1:1 PHP bindings of Pango: font maps, contexts, fonts, layouts, glyph strings, attributes and pangocairo drawing; cairo, fontconfig and HarfBuzz objects cross as addresses, for PHP 8.5
  The pango extension, compiled for PHP 8.5 and enabled on install.
 
@@ -1982,7 +1982,7 @@ Description: 1:1 PHP bindings of the OpenGL 4.1 core / OpenGL ES 3 calls both di
 
 Package: php8.5-zts-pango
 Source: php-pango
-Version: 0.12.0-1+ubuntu26.04
+Version: 0.12.1-1+ubuntu26.04
 Architecture: amd64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 344
@@ -1990,11 +1990,11 @@ Depends: phpapi-20250925-zts, libc6 (>= 2.14), libglib2.0-0t64 (>= 2.12.0), libp
 Homepage: https://github.com/php-io-extensions/pango
 Priority: optional
 Section: php
-Filename: pool/main/p/php-pango/php8.5-zts-pango_0.12.0-1+ubuntu26.04_amd64.deb
-Size: 68820
-SHA256: 788d3f87b751bb0120f1c09a801005ddb72836e36c49d49be37f2ebd68119ac4
-SHA1: c38643b20fadf35c4fd412aef822bf1d5fbd1ccd
-MD5sum: 962738b09f9fde3ab3d4e1e51593b86b
+Filename: pool/main/p/php-pango/php8.5-zts-pango_0.12.1-1+ubuntu26.04_amd64.deb
+Size: 68772
+SHA256: 08240924a082e52d3fd6c9807db607aca665d8210ae6f2992ec93ccc6f8b82d0
+SHA1: 0a044d0f4aaae74fd9ff73c6fe6c8b8d587fdcfd
+MD5sum: 09884832c01da53dc05a4882b6d3a631
 Description: 1:1 PHP bindings of Pango: font maps, contexts, fonts, layouts, glyph strings, attributes and pangocairo drawing; cairo, fontconfig and HarfBuzz objects cross as addresses, for PHP 8.5, thread safe (ZTS)
  The pango extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
@@ -2502,7 +2502,7 @@ Description: 1:1 PHP bindings of the OpenGL 4.1 core / OpenGL ES 3 calls both di
 
 Package: php8.6-pango
 Source: php-pango
-Version: 0.12.0-1+ubuntu26.04
+Version: 0.12.1-1+ubuntu26.04
 Architecture: amd64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 345
@@ -2510,11 +2510,11 @@ Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.14), libglib2.0
 Homepage: https://github.com/php-io-extensions/pango
 Priority: optional
 Section: php
-Filename: pool/main/p/php-pango/php8.6-pango_0.12.0-1+ubuntu26.04_amd64.deb
-Size: 68910
-SHA256: e937a3e63519c9c6d9c4ba4664b7c10f502d942de2d0d7466c06131439da3be1
-SHA1: 47e811038927745e910ae1b4d8718cf9ce61462c
-MD5sum: 5fc52bb991eea748faeb13c79e5466b0
+Filename: pool/main/p/php-pango/php8.6-pango_0.12.1-1+ubuntu26.04_amd64.deb
+Size: 68894
+SHA256: a40b4c02f126e2ea522a435c4538cf40aaee8cdb0aaf34e45e1e930ed3d1612c
+SHA1: d0138d6e3319f8d276211f21ccc2f0c9b398a763
+MD5sum: 5c0d974f41e2de204551f9fe7359889c
 Description: 1:1 PHP bindings of Pango: font maps, contexts, fonts, layouts, glyph strings, attributes and pangocairo drawing; cairo, fontconfig and HarfBuzz objects cross as addresses, for PHP 8.6
  The pango extension, compiled for PHP 8.6 and enabled on install.
 
@@ -3045,7 +3045,7 @@ Description: 1:1 PHP bindings of the OpenGL 4.1 core / OpenGL ES 3 calls both di
 
 Package: php8.6-zts-pango
 Source: php-pango
-Version: 0.12.0-1+ubuntu26.04
+Version: 0.12.1-1+ubuntu26.04
 Architecture: amd64
 Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
 Installed-Size: 344
@@ -3053,11 +3053,11 @@ Depends: phpapi-20261112-zts, libc6 (>= 2.14), libglib2.0-0t64 (>= 2.12.0), libp
 Homepage: https://github.com/php-io-extensions/pango
 Priority: optional
 Section: php
-Filename: pool/main/p/php-pango/php8.6-zts-pango_0.12.0-1+ubuntu26.04_amd64.deb
-Size: 68742
-SHA256: 0e7a7475129b5238ec07e43fe8bc2eb732811932dde6bfab2ad83c23ca4752de
-SHA1: fe850a74965834eb026a37c78ba13924f9729fb3
-MD5sum: bd07ea47e6b2422e08ee3234fd1fcd95
+Filename: pool/main/p/php-pango/php8.6-zts-pango_0.12.1-1+ubuntu26.04_amd64.deb
+Size: 68766
+SHA256: 4ecc045c77c9ea22aa41ee9c9d3491b1441067be6fc6d0f82aa086809302bc81
+SHA1: d6dfd3da0f68f4dfae468ca6a1d40edf78052f0c
+MD5sum: fff76cb69d508a21910a8ab43770f928
 Description: 1:1 PHP bindings of Pango: font maps, contexts, fonts, layouts, glyph strings, attributes and pangocairo drawing; cairo, fontconfig and HarfBuzz objects cross as addresses, for PHP 8.6, thread safe (ZTS)
  The pango extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
