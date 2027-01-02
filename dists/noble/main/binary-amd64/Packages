@@ -403,6 +403,24 @@ MD5sum: a5e4054734775ca48099708ac186e5fd
 Description: 1:1 PHP bindings of GTK 4 and the GLib main loop it runs on, as functions and classes named after their C counterparts, for PHP 8.4
  The gtk extension, compiled for PHP 8.4 and enabled on install.
 
+Package: php8.4-harfbuzz
+Source: php-harfbuzz
+Version: 0.12.0-1+ubuntu24.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 1255
+Depends: php-common (>= 1:7.0+33~), phpapi-20240924, libc6 (>= 2.35), libcairo2 (>= 1.7.2), libfreetype6 (>= 2.11.1)
+Homepage: https://github.com/php-io-extensions/harfbuzz
+Priority: optional
+Section: php
+Filename: pool/main/p/php-harfbuzz/php8.4-harfbuzz_0.12.0-1+ubuntu24.04_amd64.deb
+Size: 500958
+SHA256: 14c5d8ec2013f4e29f7b5bb8c2f577252711370288771670f5da85d628c7b88f
+SHA1: 2fb121e80da8ebd6d522a69078d6f33441e0c4ab
+MD5sum: aed8e04ce5940c2b6f4d67e7e81b3b35
+Description: 1:1 PHP bindings of HarfBuzz: text shaping into positioned glyphs, with HarfBuzz's own font loading, hb-ft over ext-freetype faces when it is loaded, and glyphs encoded for a graphics card to draw. HarfBuzz 15.2.0 is compiled in, for PHP 8.4
+ The harfbuzz extension, compiled for PHP 8.4 and enabled on install.
+
 Package: php8.4-lvgl
 Source: php-lvgl
 Version: 0.12.1-1+ubuntu24.04
@@ -946,6 +964,24 @@ MD5sum: 899a5945d1a9f6a06c9e07b683c282cc
 Description: 1:1 PHP bindings of GTK 4 and the GLib main loop it runs on, as functions and classes named after their C counterparts, for PHP 8.4, thread safe (ZTS)
  The gtk extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
 
+Package: php8.4-zts-harfbuzz
+Source: php-harfbuzz
+Version: 0.12.0-1+ubuntu24.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 1254
+Depends: phpapi-20240924-zts, libc6 (>= 2.35), libcairo2 (>= 1.7.2), libfreetype6 (>= 2.11.1)
+Homepage: https://github.com/php-io-extensions/harfbuzz
+Priority: optional
+Section: php
+Filename: pool/main/p/php-harfbuzz/php8.4-zts-harfbuzz_0.12.0-1+ubuntu24.04_amd64.deb
+Size: 500490
+SHA256: c102514758d928496e616d426c2ae29f953c416ecb2384f3ad41c6ed0225332c
+SHA1: e295d0cf62643bef914cba1ae6351633a2739f66
+MD5sum: 4fa609b3428e3f14d851977d00d94149
+Description: 1:1 PHP bindings of HarfBuzz: text shaping into positioned glyphs, with HarfBuzz's own font loading, hb-ft over ext-freetype faces when it is loaded, and glyphs encoded for a graphics card to draw. HarfBuzz 15.2.0 is compiled in, for PHP 8.4, thread safe (ZTS)
+ The harfbuzz extension, compiled for PHP 8.4, thread safe (ZTS) and enabled on install.
+
 Package: php8.4-zts-lvgl
 Source: php-lvgl
 Version: 0.12.1-1+ubuntu24.04
@@ -1465,6 +1501,24 @@ SHA1: 586510d7467b4d7a7e21b58375853bbe2bd235ac
 MD5sum: 044a7d21f633aacc1959182fe08310b8
 Description: 1:1 PHP bindings of GTK 4 and the GLib main loop it runs on, as functions and classes named after their C counterparts, for PHP 8.5
  The gtk extension, compiled for PHP 8.5 and enabled on install.
+
+Package: php8.5-harfbuzz
+Source: php-harfbuzz
+Version: 0.12.0-1+ubuntu24.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 1255
+Depends: php-common (>= 1:7.0+33~), phpapi-20250925, libc6 (>= 2.35), libcairo2 (>= 1.7.2), libfreetype6 (>= 2.11.1)
+Homepage: https://github.com/php-io-extensions/harfbuzz
+Priority: optional
+Section: php
+Filename: pool/main/p/php-harfbuzz/php8.5-harfbuzz_0.12.0-1+ubuntu24.04_amd64.deb
+Size: 500972
+SHA256: c5d06e3a429652783c3b9e4008259952a63b925e98e6586bebe928d7896b860a
+SHA1: b2053179e58a92907574d5d96a7331133c7d0a07
+MD5sum: fe3d4806970cb99d5527f42eda56c786
+Description: 1:1 PHP bindings of HarfBuzz: text shaping into positioned glyphs, with HarfBuzz's own font loading, hb-ft over ext-freetype faces when it is loaded, and glyphs encoded for a graphics card to draw. HarfBuzz 15.2.0 is compiled in, for PHP 8.5
+ The harfbuzz extension, compiled for PHP 8.5 and enabled on install.
 
 Package: php8.5-lvgl
 Source: php-lvgl
@@ -2009,6 +2063,24 @@ MD5sum: 8108d4fbbe4109c57fbef5d6967a241f
 Description: 1:1 PHP bindings of GTK 4 and the GLib main loop it runs on, as functions and classes named after their C counterparts, for PHP 8.5, thread safe (ZTS)
  The gtk extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
 
+Package: php8.5-zts-harfbuzz
+Source: php-harfbuzz
+Version: 0.12.0-1+ubuntu24.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 1254
+Depends: phpapi-20250925-zts, libc6 (>= 2.35), libcairo2 (>= 1.7.2), libfreetype6 (>= 2.11.1)
+Homepage: https://github.com/php-io-extensions/harfbuzz
+Priority: optional
+Section: php
+Filename: pool/main/p/php-harfbuzz/php8.5-zts-harfbuzz_0.12.0-1+ubuntu24.04_amd64.deb
+Size: 500400
+SHA256: 94380935995506afe5fd72f6287bf169eb574d95920b43d6619c270f2278de22
+SHA1: 8be9383a0bdff33a3e71f92c69c8f920df54b10c
+MD5sum: 287fb954d2478dda54e0302144bf8aac
+Description: 1:1 PHP bindings of HarfBuzz: text shaping into positioned glyphs, with HarfBuzz's own font loading, hb-ft over ext-freetype faces when it is loaded, and glyphs encoded for a graphics card to draw. HarfBuzz 15.2.0 is compiled in, for PHP 8.5, thread safe (ZTS)
+ The harfbuzz extension, compiled for PHP 8.5, thread safe (ZTS) and enabled on install.
+
 Package: php8.5-zts-lvgl
 Source: php-lvgl
 Version: 0.12.1-1+ubuntu24.04
@@ -2528,6 +2600,24 @@ SHA1: c572335012fbdc03122874cb624fbc226f69712d
 MD5sum: 07f8c53f092cda26ac78a6fb28b0f397
 Description: 1:1 PHP bindings of GTK 4 and the GLib main loop it runs on, as functions and classes named after their C counterparts, for PHP 8.6
  The gtk extension, compiled for PHP 8.6 and enabled on install.
+
+Package: php8.6-harfbuzz
+Source: php-harfbuzz
+Version: 0.12.0-1+ubuntu24.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 1255
+Depends: php-common (>= 1:7.0+33~), phpapi-20261112, libc6 (>= 2.35), libcairo2 (>= 1.7.2), libfreetype6 (>= 2.11.1)
+Homepage: https://github.com/php-io-extensions/harfbuzz
+Priority: optional
+Section: php
+Filename: pool/main/p/php-harfbuzz/php8.6-harfbuzz_0.12.0-1+ubuntu24.04_amd64.deb
+Size: 500998
+SHA256: 0265790eaa306910ccb9339562b88c310c941c84bf39a09d6432de80ef72624b
+SHA1: 30c41636d6135d7d8ae64597a2c25d503c8b99d7
+MD5sum: e4a745170a41eb6cbb43f2237d3e733e
+Description: 1:1 PHP bindings of HarfBuzz: text shaping into positioned glyphs, with HarfBuzz's own font loading, hb-ft over ext-freetype faces when it is loaded, and glyphs encoded for a graphics card to draw. HarfBuzz 15.2.0 is compiled in, for PHP 8.6
+ The harfbuzz extension, compiled for PHP 8.6 and enabled on install.
 
 Package: php8.6-lvgl
 Source: php-lvgl
@@ -3071,6 +3161,24 @@ SHA1: 182a47d2a104c81273268da9f2ffd7c8a502373f
 MD5sum: bba4ecae0ba7c126c963fa3661d7340b
 Description: 1:1 PHP bindings of GTK 4 and the GLib main loop it runs on, as functions and classes named after their C counterparts, for PHP 8.6, thread safe (ZTS)
  The gtk extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
+
+Package: php8.6-zts-harfbuzz
+Source: php-harfbuzz
+Version: 0.12.0-1+ubuntu24.04
+Architecture: amd64
+Maintainer: Project Saturn Studios LLC <info@projectsaturnstudios.com>
+Installed-Size: 1254
+Depends: phpapi-20261112-zts, libc6 (>= 2.35), libcairo2 (>= 1.7.2), libfreetype6 (>= 2.11.1)
+Homepage: https://github.com/php-io-extensions/harfbuzz
+Priority: optional
+Section: php
+Filename: pool/main/p/php-harfbuzz/php8.6-zts-harfbuzz_0.12.0-1+ubuntu24.04_amd64.deb
+Size: 500594
+SHA256: 2ff93dfa70b474cfcf4fed7bdce02f738f4430934501845224cd6508ab503cf7
+SHA1: 15f847ae8828593c0e9153e81ef42f5df28785e3
+MD5sum: 47bb548b87819e2018c285f1c389d917
+Description: 1:1 PHP bindings of HarfBuzz: text shaping into positioned glyphs, with HarfBuzz's own font loading, hb-ft over ext-freetype faces when it is loaded, and glyphs encoded for a graphics card to draw. HarfBuzz 15.2.0 is compiled in, for PHP 8.6, thread safe (ZTS)
+ The harfbuzz extension, compiled for PHP 8.6, thread safe (ZTS) and enabled on install.
 
 Package: php8.6-zts-lvgl
 Source: php-lvgl
